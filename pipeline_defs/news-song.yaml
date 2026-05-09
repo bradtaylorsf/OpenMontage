@@ -1,0 +1,296 @@
+name: news-song
+version: "1.0"
+description: >
+  Hybrid music-video + news-broadcast pipeline. BYO Suno-generated song about news
+  topics, plus a sources.yaml listing the news stories the song references. The
+  pipeline whisper-transcribes the song to derive timing (like music-video),
+  captures real publisher-page screenshots via playwright (like daily-news), and
+  composes a 9:16 vertical video that interweaves Imagen-generated lyric-depiction
+  art with real news screenshots on song-beat timing. Each episode opens with a
+  date card and includes lower-third source attribution on news scenes only.
+category: animation
+stability: beta
+default_checkpoint_policy: guided
+
+reference_input:
+  supported: true
+  analysis_depth: standard
+  analysis_tools:
+    - video_analyzer
+    - transcript_fetcher
+    - video_downloader
+    - scene_detect
+    - frame_sampler
+
+extensions:
+  custom_scripts: true
+  custom_playbooks: true
+  custom_skills: true
+  custom_tools: true
+
+required_skills:
+  - pipelines/news-song/executive-producer
+  - pipelines/news-song/idea-director
+  - pipelines/news-song/proposal-director
+  - pipelines/news-song/capture-director
+  - pipelines/news-song/script-director
+  - pipelines/news-song/scene-director
+  - pipelines/news-song/asset-director
+  - pipelines/news-song/edit-director
+  - pipelines/news-song/compose-director
+  - meta/reviewer
+  - meta/checkpoint-protocol
+
+orchestration:
+  mode: executive-producer
+  skill: pipelines/news-song/executive-producer
+  budget_default_usd: 6.00
+  max_revisions_per_stage: 3
+  max_send_backs: 3
+  max_wall_time_minutes: 60
+
+compatible_playbooks:
+  recommended:
+    - news-song
+  also_works:
+    - news-song-protest
+    - playful-hip-hop-explainer
+    - news-broadcast
+  custom_allowed: true
+
+stages:
+  # ── Idea — confirm song + lyrics + sources file + episode date ──
+  - name: idea
+    skill: pipelines/news-song/idea-director
+    produces:
+      - brief
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Song .mp3 path identified under music_library/news-song-YYYY-MM-DD/
+      - Lyrics file (.txt with [section] markers) identified alongside the .mp3
+      - sources.yaml file identified alongside the .mp3 — must include episode_date and stories[]
+      - Episode date confirmed (typically matches the music_library folder date)
+      - Recurring characters identified (paths to characters/<series>/<char>/)
+      - Show identity confirmed (date card title text)
+      - Each story.url is a DEEP article URL (not an index/landing/episode page) — flag for user replacement when a roundup URL is supplied for a single-story lyric beat. Index pages are only acceptable for multi-headline aggregator lyric moments. Government data sites (BLS, FRED) usually block headless browsers — use a news-article ABOUT the data instead.
+    success_criteria:
+      - Schema-valid brief artifact
+      - metadata.audio_path present and file exists
+      - metadata.lyrics_path present and file exists
+      - metadata.sources_path present and file exists
+      - metadata.episode_date matches sources.yaml.episode_date
+      - metadata.canvas = "1080x1920"
+
+  # ── Proposal — transcribe + audio energy + concept directions + sample-first ──
+  - name: proposal
+    skill: pipelines/news-song/proposal-director
+    required_artifacts_in:
+      - brief
+    produces:
+      - proposal_packet
+      - decision_log
+    tools_available:
+      - transcriber
+      - audio_energy
+      - video_analyzer
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Whisper transcription complete with word-level timestamps (medium.en min for music)
+      - Audio energy profile mapped, instrumental gaps identified between verses
+      - Section boundaries derived from music gaps (not guessed from lyrics)
+      - sources.yaml stories mapped to song sections (using stories[].notes hints if present)
+      - render_runtime LOCKED to "hyperframes" (recorded in decision_log)
+      - Sample-first sub-stage proposed when production estimate >$1 or >15min
+      - News-screenshot count tallied — stories with capture=video flagged as more expensive
+      - Cost estimate honest (Imagen $0.04/img + Kling $0.30/clip + Playwright $0)
+    success_criteria:
+      - Schema-valid proposal_packet artifact
+      - decision_log includes render_runtime_selection = hyperframes
+      - approval.status is "approved" before proceeding
+    sub_stages:
+      - name: sample
+        description: "15-20 second sample (date card + intro + first 4 verse lines + first news scene) end-to-end"
+        condition: "production_estimate_exceeds_100_cents_or_15min"
+        human_approval_default: true
+        tools_available: [image_selector, video_compose, audio_mixer, playwright_recording]
+        review_focus:
+          - "Sample uses the same playbook + characters that the full build will use"
+          - "Caption timing snaps to whisper word timestamps"
+          - "First news screenshot has correct lower-third banner format (publisher + headline + date)"
+          - "Date card opener formatted correctly"
+
+  # ── Capture — playwright screenshots/videos of all sources ──
+  - name: capture
+    skill: pipelines/news-song/capture-director
+    required_artifacts_in:
+      - brief
+      - proposal_packet
+    produces:
+      - capture_manifest
+    required_tools:
+      - playwright_recording
+    tools_available:
+      - playwright_recording
+    checkpoint_required: false
+    human_approval_default: false
+    review_focus:
+      - One screenshot (or short video) per story in sources.yaml
+      - Captures sized to 1080x1920 (full-frame vertical) or cropped to fit
+      - Failed loads (paywalled, geo-blocked, errored) flagged for asset stage
+      - Cookie banners / login walls handled or flagged
+      - Captures saved under projects/news-songs/<date>/assets/screenshots/
+    success_criteria:
+      - capture_manifest.captures length matches brief.sources.stories length
+      - All capture files exist on disk
+
+  # ── Script — lyric-to-timing alignment + story slot mapping ──
+  - name: script
+    skill: pipelines/news-song/script-director
+    required_artifacts_in:
+      - proposal_packet
+      - capture_manifest
+    produces:
+      - script
+    optional_tools:
+      - transcriber
+    tools_available:
+      - transcriber
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Every lyric phrase has start/end times from whisper word timestamps
+      - News stories assigned to specific song sections per stories[].notes hints (or evenly distributed)
+      - Each news scene has duration 3-6 sec (long enough to read the lower-third)
+      - Per-section accent color assigned (one color per section)
+      - Beat-drop hype tags named after concepts (NOT generic VERSE 1/2/3)
+      - UPPERCASE on emphasis words; normal case on connectives
+      - Date card opener script defined (date string + episode title + show identity)
+    success_criteria:
+      - Schema-valid script artifact
+      - All caption groups have whisper-derived start/end times
+      - script.story_slots length matches capture_manifest.captures length
+
+  # ── Scene plan — interweave Imagen art + news screenshots by song timing ──
+  - name: scene_plan
+    skill: pipelines/news-song/scene-director
+    required_artifacts_in:
+      - script
+      - capture_manifest
+    optional_artifacts_in:
+      - proposal_packet
+    produces:
+      - scene_plan
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Date card scene placed at start (3 sec)
+      - Credit card scene placed at end (3-5 sec)
+      - News scenes flagged with type=news-screenshot (carry lower-third)
+      - Imagen art scenes flagged with type=lyric-art (no lower-third)
+      - Recurring character usage references characters/<series>/<char>/character_sheet.md verbatim block
+      - Hero scenes flagged for optional Kling image-to-video animation
+      - Caption-safe area (bottom 30%, top 10%) preserved in every scene composition
+      - Total duration matches song duration within 1 sec
+    success_criteria:
+      - Schema-valid scene_plan artifact
+      - Every scene has start/end times aligned to script
+      - News scenes count matches capture_manifest
+
+  # ── Assets — Imagen art for lyric scenes + (optional) Kling on hero shots ──
+  - name: assets
+    skill: pipelines/news-song/asset-director
+    required_artifacts_in:
+      - scene_plan
+      - script
+      - capture_manifest
+    produces:
+      - asset_manifest
+    optional_tools:
+      - image_selector
+      - video_selector
+      - higgsfield_video
+    tools_available:
+      - image_selector
+      - video_selector
+      - higgsfield_video
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Imagen prompts ONLY for lyric-art scenes — NEVER generate fake-news images
+      - Per-character verbatim description block reused identically across all character appearances
+      - NO hex codes / color spec text in Imagen prompts
+      - Caption-safe areas explicitly stated in every Imagen prompt
+      - Hero scenes optionally animated via Kling v2.1 Pro on Higgsfield
+      - News screenshots from capture stage are referenced as-is (not regenerated)
+      - Cost stays within proposal budget; cost reconciled in asset_manifest
+    success_criteria:
+      - Schema-valid asset_manifest artifact
+      - All referenced asset files exist on disk
+      - asset_manifest distinguishes lyric_art vs news_screenshot scene types
+
+  # ── Edit — HyperFrames composition design with mixed scene types ──
+  - name: edit
+    skill: pipelines/news-song/edit-director
+    required_artifacts_in:
+      - scene_plan
+      - asset_manifest
+    optional_artifacts_in:
+      - script
+    produces:
+      - edit_decisions
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - render_runtime = "hyperframes" (locked at proposal — silent swap is CRITICAL violation)
+      - Word-by-word caption animations use elastic.out on emphasis words
+      - White-flash transitions applied at major beat drops
+      - Beat-drop hype tags timed to land just before each section's first vocal
+      - Lower-third banner appears ONLY on news-screenshot scenes (slides up 0.3s after cut, slides down 0.25s before next)
+      - Lower-third banner format identical across all news scenes
+      - Date card opener scheduled at t=0 with 3-sec hold
+      - Credit card scheduled at end with source-list summary
+      - Bottom mask (220px solid + 180px gradient) and top mask (110px solid + 90px gradient) hide artifacts on Imagen scenes
+    success_criteria:
+      - Schema-valid edit_decisions artifact
+      - edit_decisions.render_runtime = "hyperframes"
+      - News-scene attribution overlays present in edit_decisions
+
+  # ── Compose — render via HyperFrames ──
+  - name: compose
+    skill: pipelines/news-song/compose-director
+    required_artifacts_in:
+      - edit_decisions
+      - asset_manifest
+    optional_artifacts_in:
+      - scene_plan
+    produces:
+      - render_report
+      - final_review
+    required_tools:
+      - video_compose
+    optional_tools:
+      - audio_mixer
+    tools_available:
+      - video_compose
+      - hyperframes_compose
+      - audio_mixer
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - HyperFrames lint + validate both pass before render (0 errors)
+      - Output duration matches song duration within 1 second
+      - 1080x1920 vertical, H.264 + AAC, 30fps
+      - Captions visually verified at 5+ sample timestamps (sync confirmed against vocal)
+      - News screenshots render without browser chrome (URL bar, scrollbar) unless intentional
+      - Lower-third banner format consistent across all news scenes
+      - Date card opener visible and matches brief.episode_date
+      - Hero scene Kling animations integrated cleanly
+    success_criteria:
+      - Schema-valid render_report artifact
+      - Output file exists and passes ffprobe validation
+      - self_review_completed is true with per-scene quality notes

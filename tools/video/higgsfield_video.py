@@ -81,16 +81,13 @@ class HiggsFieldVideo(BaseTool):
             "model": {
                 "type": "string",
                 "enum": [
-                    "seedance_2.0",
-                    "seedance_2.0_fast",
-                    "kling_3.0",
-                    "veo_3.1",
-                    "sora_2",
-                    "wan_2.5",
-                    "soul_cinema",
+                    "kling-video/v2.1/pro",
+                    "bytedance/seedance/v1/pro",
+                    "higgsfield-ai/dop/standard",
+                    "higgsfield-ai/dop/preview",
                 ],
-                "default": "seedance_2.0",
-                "description": "Underlying model. Defaults to Seedance 2.0 (preferred premium) — see .agents/skills/seedance-2-0/",
+                "default": "kling-video/v2.1/pro",
+                "description": "Higgsfield model path (used as URL segment). Account permissions vary — Kling v2.1 Pro is the most broadly available.",
             },
             "duration": {
                 "type": "string",
@@ -134,29 +131,24 @@ class HiggsFieldVideo(BaseTool):
         return ToolStatus.UNAVAILABLE
 
     def estimate_cost(self, inputs: dict[str, Any]) -> float:
-        model = inputs.get("model", "seedance_2.0")
+        model = inputs.get("model", "kling-video/v2.1/pro")
         duration = int(inputs.get("duration", "5"))
         # Approximate per-clip costs based on Higgsfield credit pricing.
-        # Seedance 2.0 on Higgsfield runs ~50-80 credits per 5s clip ≈ $0.50-$1.20.
+        # Pricing varies by Higgsfield plan — these are rough USD estimates per 5s clip.
         base_costs = {
-            "seedance_2.0": 0.80,
-            "seedance_2.0_fast": 0.50,
-            "kling_3.0": 0.10,
-            "wan_2.5": 0.10,
-            "veo_3.1": 0.50,
-            "sora_2": 0.50,
-            "soul_cinema": 0.15,
+            "kling-video/v2.1/pro": 0.30,
+            "bytedance/seedance/v1/pro": 0.50,
+            "higgsfield-ai/dop/standard": 0.20,
+            "higgsfield-ai/dop/preview": 0.15,
         }
-        base = base_costs.get(model, 0.15)
+        base = base_costs.get(model, 0.30)
         return base * (duration / 5)
 
     def estimate_runtime(self, inputs: dict[str, Any]) -> float:
-        model = inputs.get("model", "seedance_2.0")
-        if model in ("veo_3.1", "sora_2", "seedance_2.0"):
+        model = inputs.get("model", "kling-video/v2.1/pro")
+        if "seedance" in model:
             return 120.0
-        if model == "seedance_2.0_fast":
-            return 60.0
-        return 60.0
+        return 90.0
 
     def execute(self, inputs: dict[str, Any]) -> ToolResult:
         creds = self._get_credentials()
@@ -170,13 +162,13 @@ class HiggsFieldVideo(BaseTool):
 
         api_key, api_secret = creds
         start = time.time()
-        operation = inputs.get("operation", "text_to_video")
-        model = inputs.get("model", "kling_3.0")
+        operation = inputs.get("operation", "image_to_video")
+        model = inputs.get("model", "kling-video/v2.1/pro")
 
+        # Build payload — flat structure per Higgsfield docs:
+        # https://docs.higgsfield.ai/docs/guides/video
         payload: dict[str, Any] = {
             "prompt": inputs["prompt"],
-            "model": model,
-            "task": operation.replace("_", "-"),
         }
         if inputs.get("duration"):
             payload["duration"] = int(inputs["duration"])
@@ -185,24 +177,29 @@ class HiggsFieldVideo(BaseTool):
         if operation == "image_to_video" and inputs.get("image_url"):
             payload["image_url"] = inputs["image_url"]
 
+        # Auth: single header, colon-joined key:secret
         headers = {
-            "Authorization": f"Bearer {api_key}",
-            "X-API-Secret": api_secret,
+            "Authorization": f"Key {api_key}:{api_secret}",
             "Content-Type": "application/json",
+            "Accept": "application/json",
         }
 
+        # Endpoint: model name is the URL path. For image-to-video the suffix
+        # `/image-to-video` is required for some models (Kling, Seedance);
+        # DoP variants use the model path directly.
+        if model.startswith("higgsfield-ai/dop/"):
+            submit_url = f"https://platform.higgsfield.ai/{model}"
+        else:
+            submit_url = f"https://platform.higgsfield.ai/{model}/image-to-video"
+
         try:
-            # Submit generation request
-            submit_resp = requests.post(
-                "https://platform.higgsfield.ai/v1/generations",
-                headers=headers,
-                json=payload,
-                timeout=30,
-            )
+            submit_resp = requests.post(submit_url, headers=headers, json=payload, timeout=30)
             submit_resp.raise_for_status()
             gen_data = submit_resp.json()
-            generation_id = gen_data["id"]
-            status_url = gen_data.get("status_url", f"https://platform.higgsfield.ai/v1/generations/{generation_id}")
+            request_id = gen_data.get("request_id") or gen_data.get("id")
+            status_url = gen_data.get("status_url") or (
+                f"https://platform.higgsfield.ai/requests/{request_id}/status"
+            )
 
             # Poll for completion
             video_url = None
@@ -211,19 +208,28 @@ class HiggsFieldVideo(BaseTool):
                 poll_resp = requests.get(status_url, headers=headers, timeout=15)
                 poll_resp.raise_for_status()
                 poll_data = poll_resp.json()
-                status = poll_data.get("status", "Unknown")
+                status = (poll_data.get("status") or "").lower()
 
-                if status in ("Completed", "COMPLETED"):
-                    video_url = poll_data.get("output_url") or poll_data.get("url")
+                if status in ("completed", "succeeded", "success", "finished"):
+                    # Higgsfield response shape varies — try multiple common keys.
+                    # Observed (Kling v2.1 Pro): {"video": {"url": "..."}} at top level.
+                    video_url = (
+                        (poll_data.get("video") or {}).get("url")
+                        or poll_data.get("video_url")
+                        or poll_data.get("output_url")
+                        or poll_data.get("url")
+                        or (poll_data.get("output") or {}).get("video_url")
+                        or (poll_data.get("result") or {}).get("video_url")
+                    )
                     break
-                if status in ("Failed", "FAILED", "NSFW", "Cancelled", "CANCELLED"):
+                if status in ("failed", "nsfw", "cancelled", "canceled", "error"):
                     return ToolResult(
                         success=False,
-                        error=f"Higgsfield generation {status}: {poll_data.get('error', 'unknown')}",
+                        error=f"Higgsfield generation {status}: {poll_data.get('error') or poll_data.get('detail') or poll_data}",
                     )
 
             if not video_url:
-                return ToolResult(success=False, error="Higgsfield generation timed out.")
+                return ToolResult(success=False, error="Higgsfield generation timed out or no video URL in response.")
 
             # Download video
             video_response = requests.get(video_url, timeout=120)

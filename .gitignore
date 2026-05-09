@@ -52,6 +52,7 @@ internal/
 # Local agent config (user-specific)
 .claude/memory/
 .claude/settings.local.json
+.claude/*.lock
 
 # Agent skills lock (local install tracking)
 skills-lock.json

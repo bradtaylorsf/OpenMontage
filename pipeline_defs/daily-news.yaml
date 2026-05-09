@@ -1,0 +1,243 @@
+name: daily-news
+version: "1.0"
+description: >
+  Daily/recurring news roundup pipeline. Fetches top headlines via web_search,
+  captures source-page screenshots via playwright-recording, scripts TTS narration,
+  composes a fast-paced news montage with broadcast-style lower-third banners.
+  Designed to run on a schedule (via /schedule skill) for hands-off daily episodes.
+category: custom
+stability: beta
+default_checkpoint_policy: guided
+
+# Reference video input not used — news is data-led, not style-led
+reference_input:
+  supported: false
+
+extensions:
+  custom_scripts: true
+  custom_playbooks: true
+  custom_skills: true
+  custom_tools: true   # may need headline_fetcher / web_page_screenshot eventually
+
+required_skills:
+  - pipelines/daily-news/executive-producer
+  - pipelines/daily-news/idea-director
+  - pipelines/daily-news/research-director
+  - pipelines/daily-news/capture-director
+  - pipelines/daily-news/script-director
+  - pipelines/daily-news/scene-director
+  - pipelines/daily-news/asset-director
+  - pipelines/daily-news/edit-director
+  - pipelines/daily-news/compose-director
+  - meta/reviewer
+  - meta/checkpoint-protocol
+
+orchestration:
+  mode: executive-producer
+  skill: pipelines/daily-news/executive-producer
+  budget_default_usd: 1.50
+  max_revisions_per_stage: 2
+  max_send_backs: 1
+  max_wall_time_minutes: 20
+
+compatible_playbooks:
+  recommended:
+    - news-broadcast
+  also_works:
+    - clean-professional
+  custom_allowed: true
+
+stages:
+  # ── Idea — confirm topic scope, source list, recency window ──
+  - name: idea
+    skill: pipelines/daily-news/idea-director
+    produces:
+      - brief
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Topic scope defined (e.g. "tech AI news", "general world news", "crypto", etc.)
+      - Source list specified (publisher names or RSS feeds — minimum 3)
+      - Recency window set (last 24h is default for daily; 7d for weekly)
+      - Episode length target set (5-15 min typical)
+      - Target platform / aspect ratio confirmed (9:16 for social, 16:9 for web)
+      - TTS voice id confirmed (newsreader-style ElevenLabs voice preferred)
+    success_criteria:
+      - Schema-valid brief artifact
+      - metadata.topic_scope present
+      - metadata.sources is a non-empty array
+      - metadata.episode_date present in ISO format
+      - metadata.target_runtime_seconds set
+
+  # ── Research — fetch headlines via web_search ──
+  - name: research
+    skill: pipelines/daily-news/research-director
+    required_artifacts_in:
+      - brief
+    produces:
+      - research_brief
+    required_tools:
+      - web_search
+    tools_available:
+      - web_search
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - At least 8-12 candidate headlines fetched (more than needed; user picks the slate)
+      - Every headline has source URL, publisher, publish date, brief summary
+      - Headlines deduplicated (same story across multiple publishers collapsed)
+      - Recency window honored — anything outside the window dropped
+      - Headlines categorized if user requested (e.g. "AI / startup / regulation")
+    success_criteria:
+      - research_brief.headlines is a non-empty array
+      - Each headline has url, publisher, date, summary fields populated
+
+  # ── Capture — screenshot the source pages ──
+  - name: capture
+    skill: pipelines/daily-news/capture-director
+    required_artifacts_in:
+      - research_brief
+    produces:
+      - capture_manifest
+    required_tools:
+      - playwright_recording   # used in screenshot mode (1-frame capture)
+    tools_available:
+      - playwright_recording
+    checkpoint_required: false
+    human_approval_default: false
+    review_focus:
+      - One above-the-fold screenshot per selected story
+      - Screenshots are 1080x1920 (vertical) or 1920x1080 (landscape) per target_platform
+      - Failed loads (paywalled, geo-blocked, error 4xx/5xx) flagged for the script stage
+      - Screenshots saved under projects/daily-news/<date>/assets/screenshots/
+    success_criteria:
+      - capture_manifest.screenshots length matches research_brief.selected_stories
+      - All screenshot files exist on disk
+
+  # ── Script — write the narration ──
+  - name: script
+    skill: pipelines/daily-news/script-director
+    required_artifacts_in:
+      - research_brief
+      - capture_manifest
+    produces:
+      - script
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Each story has a 5-10 sec narration block (15-30 words at broadcast pace)
+      - Tone is neutral and authoritative — newsreader, not opinion
+      - Source attributed in every script block
+      - Episode opens with date + intro line; closes with sign-off
+      - No editorializing; no clickbait phrasing
+      - If source attribution is sensitive (paywalled, behind login), script states that
+    success_criteria:
+      - Schema-valid script artifact
+      - script.intro and script.outro both present
+      - script.stories length matches capture_manifest.screenshots length
+
+  # ── Scene plan — sequence narration to screenshots ──
+  - name: scene_plan
+    skill: pipelines/daily-news/scene-director
+    required_artifacts_in:
+      - script
+      - capture_manifest
+    produces:
+      - scene_plan
+    tools_available: []
+    checkpoint_required: false
+    human_approval_default: false
+    review_focus:
+      - Episode timeline assembled — intro card, story cards, outro card
+      - Each story scene shows the screenshot full-frame with broadcast lower-third overlay
+      - Lower-third banner format identical across all stories (publisher + headline + date)
+      - Logo + clock fixed top-right across the entire episode
+      - Music bed timing planned (full volume in transitions, ducked to -8dB during narration)
+    success_criteria:
+      - Schema-valid scene_plan artifact
+      - Total scene duration matches sum of script narration durations within 5%
+
+  # ── Assets — TTS narration generation ──
+  - name: assets
+    skill: pipelines/daily-news/asset-director
+    required_artifacts_in:
+      - script
+      - scene_plan
+    produces:
+      - asset_manifest
+    required_tools:
+      - tts_selector
+    optional_tools:
+      - audio_mixer
+      - audio_enhance
+    tools_available:
+      - tts_selector
+      - audio_mixer
+      - audio_enhance
+    checkpoint_required: false
+    human_approval_default: false
+    review_focus:
+      - One TTS audio file per script block (intro + each story + outro)
+      - Same voice id used across all blocks (consistency)
+      - ElevenLabs voice settings tuned for newsreader cadence (stability mid-high, similarity_boost mid)
+      - Audio normalized to broadcast loudness (-16 LUFS target)
+      - Optional newsroom-bed music identified (or skipped if user opted out)
+    success_criteria:
+      - Schema-valid asset_manifest artifact
+      - All TTS audio files exist on disk
+      - All audio files use the same voice id
+
+  # ── Edit — composition design ──
+  - name: edit
+    skill: pipelines/daily-news/edit-director
+    required_artifacts_in:
+      - scene_plan
+      - asset_manifest
+    produces:
+      - edit_decisions
+    tools_available: []
+    checkpoint_required: false
+    human_approval_default: false
+    review_focus:
+      - render_runtime selected (Remotion recommended for the chrome / lower-third stack)
+      - Lower-third banner timing locked (slides up 0.3s after scene cut, slides down 0.25s before next)
+      - Audio bed ducked to -8dB during every narration block
+      - Hard cuts between stories — no soft transitions in news broadcast style
+      - Episode duration matches sum of TTS audio + intro/outro buffer
+    success_criteria:
+      - Schema-valid edit_decisions artifact
+      - edit_decisions.render_runtime present
+
+  # ── Compose — render ──
+  - name: compose
+    skill: pipelines/daily-news/compose-director
+    required_artifacts_in:
+      - edit_decisions
+      - asset_manifest
+    optional_artifacts_in:
+      - scene_plan
+    produces:
+      - render_report
+      - final_review
+    required_tools:
+      - video_compose
+      - audio_mixer
+    optional_tools:
+      - video_stitch
+    tools_available:
+      - video_compose
+      - audio_mixer
+      - video_stitch
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Output duration matches planned within 2 sec
+      - Audio mix verified (narration clear, music ducked correctly)
+      - Lower-third banners render with consistent typography across all stories
+      - No screenshot has visible browser chrome (URL bar, scrollbar, cookie banner) unless intentional
+      - Episode date visible in opening card and matches brief
+    success_criteria:
+      - Schema-valid render_report artifact
+      - Output file exists and passes ffprobe validation

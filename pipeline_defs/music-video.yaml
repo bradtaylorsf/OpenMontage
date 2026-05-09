@@ -1,0 +1,250 @@
+name: music-video
+version: "1.0"
+description: >
+  Vertical 9:16 music video pipeline for BYO songs (typically Suno-generated).
+  Whisper-transcribes the audio first, then snaps word-level captions to vocal
+  timestamps. Designed for hip-hop / spoken-word songs about technical topics
+  with a recurring cartoon-character cast. HyperFrames runtime is locked. Origin:
+  the RAG Shelf Sprint music video (2026-05-08).
+category: animation
+stability: beta
+default_checkpoint_policy: guided
+
+# Reference video input support — agent video-analyst maps style + pacing
+reference_input:
+  supported: true
+  analysis_depth: standard
+  analysis_tools:
+    - video_analyzer
+    - transcript_fetcher
+    - video_downloader
+    - scene_detect
+    - frame_sampler
+
+extensions:
+  custom_scripts: true
+  custom_playbooks: true
+  custom_skills: true
+  custom_tools: false
+
+required_skills:
+  - pipelines/music-video/executive-producer
+  - pipelines/music-video/idea-director
+  - pipelines/music-video/proposal-director
+  - pipelines/music-video/script-director
+  - pipelines/music-video/scene-director
+  - pipelines/music-video/asset-director
+  - pipelines/music-video/edit-director
+  - pipelines/music-video/compose-director
+  - meta/reviewer
+  - meta/checkpoint-protocol
+
+orchestration:
+  mode: executive-producer
+  skill: pipelines/music-video/executive-producer
+  budget_default_usd: 5.00
+  max_revisions_per_stage: 3
+  max_send_backs: 3
+  max_wall_time_minutes: 60
+
+compatible_playbooks:
+  recommended:
+    - playful-hip-hop-explainer
+  also_works:
+    - flat-motion-graphics
+    - anime-ghibli
+  custom_allowed: true
+
+stages:
+  # ── Idea — confirm song + lyrics + reference + characters ──
+  - name: idea
+    skill: pipelines/music-video/idea-director
+    produces:
+      - brief
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Song .mp3 path identified under music_library/<song-slug>/
+      - Lyrics file (.txt with [section] markers) identified alongside the .mp3
+      - Reference video URL captured if user provided one
+      - Target platform locked (TikTok / Reels / Shorts default = 9:16 vertical)
+      - Recurring characters identified (paths to characters/<series>/<char>/)
+    success_criteria:
+      - Schema-valid brief artifact
+      - metadata.audio_path present and file exists
+      - metadata.lyrics_path present and file exists
+      - metadata.canvas = "1080x1920"
+
+  # ── Proposal — transcribe audio, derive structure, present concepts ──
+  - name: proposal
+    skill: pipelines/music-video/proposal-director
+    required_artifacts_in:
+      - brief
+    optional_artifacts_in:
+      - source_media_review
+    produces:
+      - proposal_packet
+      - decision_log
+    tools_available:
+      - transcriber
+      - audio_energy
+      - video_analyzer
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Whisper transcription complete with word-level timestamps (medium.en min for music)
+      - Audio energy profile mapped, instrumental gaps identified between verses
+      - Section boundaries derived from music gaps (not guessed from lyrics)
+      - At least 3 concept directions presented when reference video provided
+      - render_runtime LOCKED to "hyperframes" (recorded in decision_log)
+      - Sample-first sub-stage proposed when production estimate >$0.50 or >15min
+      - Playbook selected (default playful-hip-hop-explainer; user may swap)
+      - Cost estimate honest about Imagen ($0.04/img) + Kling ($0.30/clip) line items
+    success_criteria:
+      - Schema-valid proposal_packet artifact
+      - decision_log includes render_runtime_selection = hyperframes
+      - approval.status is "approved" before proceeding
+    sub_stages:
+      - name: sample
+        description: "10-18 second sample (intro + first 4 verse lines) end-to-end"
+        condition: "production_estimate_exceeds_500_cents_or_15min"
+        human_approval_default: true
+        tools_available: [image_selector, video_compose, audio_mixer]
+        review_focus:
+          - "Sample uses the same playbook + characters that the full build will use"
+          - "Caption timing snaps to whisper word timestamps, NOT guessed"
+          - "Visual identity (palette, typography, motion) matches the playbook"
+
+  # ── Script — lyric-to-timing alignment ──
+  - name: script
+    skill: pipelines/music-video/script-director
+    required_artifacts_in:
+      - proposal_packet
+    produces:
+      - script
+    optional_tools:
+      - transcriber
+    tools_available:
+      - transcriber
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Every lyric phrase has start/end times from whisper word timestamps
+      - Per-section accent color assigned (one color per character/concept)
+      - Beat-drop hype tags named after concepts (e.g. RAG, AGENTIC SEARCH, GRAPH DB) — NOT generic VERSE 1/2/3
+      - Caption groups respect rapid-fire pacing (1-3 word groups for sub-1.5s lines)
+      - UPPERCASE on emphasis words (technical terms / drops); normal case on connectives
+    success_criteria:
+      - Schema-valid script artifact
+      - All caption groups have whisper-derived start/end times
+      - Total caption coverage matches vocal sections (instrumentals stay caption-free)
+
+  # ── Scene plan — map ~30-50 scenes to timing ──
+  - name: scene_plan
+    skill: pipelines/music-video/scene-director
+    required_artifacts_in:
+      - script
+    optional_artifacts_in:
+      - proposal_packet
+    produces:
+      - scene_plan
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Scene cuts hit on whisper-detected vocal boundaries / beat drops
+      - Recurring character usage references characters/<series>/<char>/character_sheet.md verbatim block
+      - Hero scenes flagged for optional Kling image-to-video animation
+      - Long holds (>5 sec) split into multiple cuts of same image with different framing
+      - Caption-safe area (bottom 30%, top 10%) preserved in every scene composition
+    success_criteria:
+      - Schema-valid scene_plan artifact
+      - Every scene has start/end times aligned to script.caption_groups
+
+  # ── Assets — Imagen images + (optional) Kling clips ──
+  - name: assets
+    skill: pipelines/music-video/asset-director
+    required_artifacts_in:
+      - scene_plan
+      - script
+    produces:
+      - asset_manifest
+    optional_tools:
+      - image_selector
+      - video_selector
+      - higgsfield_video
+    tools_available:
+      - image_selector
+      - video_selector
+      - higgsfield_video
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Per-character verbatim description block reused identically in every prompt featuring that character
+      - NO hex codes / color spec text in Imagen prompts (model renders them as labels)
+      - Caption-safe areas explicitly stated in every Imagen prompt
+      - Hero scenes (>2 sec, high impact) optionally animated via Kling v2.1 Pro on Higgsfield
+      - Image hosting path documented (catbox.moe for ad-hoc, durable host for production scale)
+      - Cost stays within proposal budget; cost reconciled in asset_manifest
+    success_criteria:
+      - Schema-valid asset_manifest artifact
+      - All referenced asset files exist on disk
+      - per_character_consistency_check passed (verbatim description used across all character appearances)
+
+  # ── Edit — HyperFrames composition design ──
+  - name: edit
+    skill: pipelines/music-video/edit-director
+    required_artifacts_in:
+      - scene_plan
+      - asset_manifest
+    optional_artifacts_in:
+      - script
+    produces:
+      - edit_decisions
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - render_runtime = "hyperframes" (locked at proposal — silent swap is CRITICAL violation)
+      - Word-by-word caption animations use elastic.out on emphasis words
+      - White-flash transitions applied at major beat drops (V1, hooks, V2, V3, outro)
+      - Beat-drop hype tags timed to land just before each section's first vocal
+      - Bottom mask (220px solid + 180px gradient) and top mask (110px solid + 90px gradient) hide Imagen text artifacts
+      - Caption-lint tween scheduled for every group (verifies hidden after exit)
+    success_criteria:
+      - Schema-valid edit_decisions artifact
+      - edit_decisions.render_runtime = "hyperframes"
+
+  # ── Compose — render via HyperFrames ──
+  - name: compose
+    skill: pipelines/music-video/compose-director
+    required_artifacts_in:
+      - edit_decisions
+      - asset_manifest
+    optional_artifacts_in:
+      - scene_plan
+    produces:
+      - render_report
+      - final_review
+    required_tools:
+      - video_compose
+    optional_tools:
+      - audio_mixer
+    tools_available:
+      - video_compose
+      - hyperframes_compose
+      - audio_mixer
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - HyperFrames lint + validate both pass before render (0 errors)
+      - Output duration matches song duration within 1 second
+      - 1080x1920 vertical, H.264 + AAC, 30fps
+      - Captions visually verified at 5+ sample timestamps (sync confirmed against vocal)
+      - Hero scene Kling animations integrated (no opacity glitches at video↔image transitions)
+      - Final-frame fadeout to credit / end card
+    success_criteria:
+      - Schema-valid render_report artifact
+      - Output file exists and passes ffprobe validation
+      - self_review_completed is true with per-section quality notes
