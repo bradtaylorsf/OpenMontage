@@ -1,0 +1,635 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-subcontractor-bid-extraction",
+  "pipeline_type": "animated-explainer",
+  "stage": "proposal",
+  "status": "completed",
+  "timestamp": "2026-05-12T23:07:03.485687+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "concept-a",
+          "title": "Six hours, not six days",
+          "hook": "Bid leveling in 6 hours. Not 6 days.",
+          "narrative_structure": "data_narrative",
+          "visual_approach": "Kinetic typography on the Last Rev five-glow ambient background. Six scenes: amber-gradient hook, red pain stats, input-analysis-output flow, five-step audit process, split trust scene, and CTA. The same content is composed natively for 16:9, 1:1, and 9:16.",
+          "suggested_playbook": "last-rev-workflow",
+          "target_audience": "VPs of Preconstruction and Estimating Managers at mid-market general contractors with offshore estimating BPO spend.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 90,
+          "key_points": [
+            "Offshore estimating BPO work costs $400-$2,500 per bid and usually takes 3-6 days during bid season.",
+            "Last Rev accepts the current bid channels: PDFs, emails, Procore folders, Box, and SharePoint.",
+            "The workflow classifies by CSI MasterFormat division, extracts scope inclusions and exclusions, reconciles lump-sum versus unit-price items, flags outliers, and scores confidence per field.",
+            "The output lands as a side-by-side leveling sheet in Procore, Bluebeam, Sage Estimating, ProEst, On-Screen Takeoff, PlanSwift, or Excel.",
+            "Last Rev does not replace the estimating team; AI handles 60-85% of bid-extraction volume and low-confidence fields route to a human exception queue."
+          ],
+          "core_message": "Last Rev takes bid extraction volume off the offshore BPO line without removing the customer's estimating team from exceptions, review, or award decisions.",
+          "cta": "Talk to Last Rev. Get a per-bid ROI model in 5 business days. lastrev.com/workflows/subcontractor-bid-package-extraction",
+          "tone": "Confident, conversational, plain-spoken, sound-off-first, with industry-native terms preserved.",
+          "grounded_in": [
+            "research_brief.data_points: $400-$2,500 per-bid takeoff cost",
+            "research_brief.data_points: 3-6 day bid leveling backlog",
+            "research_brief.data_points: 60-85% volume off BPO line",
+            "source-material/03-voiceover-script-draft.md six-scene structure"
+          ],
+          "why_this_works": "It starts with the strongest cycle-time contrast, shows the concrete workflow, then defuses the buyer's main concern by making human exception handling its own beat."
+        },
+        {
+          "id": "concept-b",
+          "title": "The hidden BPO line item",
+          "hook": "There is a $400 to $2,500 line item on every bid.",
+          "narrative_structure": "comparison",
+          "visual_approach": "Cost-led stat cards and side-by-side BPO versus Last Rev comparison, still using the Last Rev glow background and caption system.",
+          "suggested_playbook": "last-rev-workflow",
+          "target_audience": "CFO-adjacent executives and preconstruction leaders who respond first to unit-cost math.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 85,
+          "key_points": [
+            "$400-$2,500 per bid is the current offshore estimating line item.",
+            "60-85% of bid extraction volume can come off the BPO line after cutover.",
+            "Exceptions still route to humans under the customer's confidence thresholds."
+          ],
+          "core_message": "The bid-leveling cost is visible enough to benchmark and reduce without removing the BPO contract on day one.",
+          "cta": "Get a per-bid ROI model in 5 business days.",
+          "tone": "Sharper, more financial, still plain-spoken and hedge-aware.",
+          "grounded_in": [
+            "research_brief.data_points: $400-$2,500 per-bid takeoff cost",
+            "research_brief.data_points: $15-$30 hourly offshore estimator rate",
+            "source-material/02-positioning-and-hedges.md pricing beat"
+          ],
+          "why_this_works": "It gives finance-minded buyers an immediate unit-cost hook, but it is less balanced than Concept A for the landing-page hero."
+        },
+        {
+          "id": "concept-c",
+          "title": "The bid-season queue relief",
+          "hook": "Bid season landed, and the leveling queue is already days deep.",
+          "narrative_structure": "story",
+          "visual_approach": "Queue-building animation that turns into an elastic workflow: submissions stack up, Last Rev classifies and routes them, and only exception cards remain for humans.",
+          "suggested_playbook": "last-rev-workflow",
+          "target_audience": "Preconstruction teams feeling current bid-season backlog pressure.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 80,
+          "key_points": [
+            "Bid leveling backlogs of 3-6 days are routine in bid season.",
+            "Last Rev keeps existing submission channels and systems of record.",
+            "AI handles the high-volume extraction work while humans handle exceptions."
+          ],
+          "core_message": "Last Rev relieves the queue without changing how subs send bids or who owns the award call.",
+          "cta": "Start with monthly bid volume and system of record.",
+          "tone": "Urgent but not fear-based; practical and calm.",
+          "grounded_in": [
+            "research_brief.data_points: 3-6 day bid leveling backlog",
+            "source-material/04-aspect-ratio-strategy.md LinkedIn distribution",
+            "source-material/02-positioning-and-hedges.md human exception queue"
+          ],
+          "why_this_works": "It is timely and easy to feel, but too seasonal to be the best evergreen master cut."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "concept-a",
+        "rationale": "The user approved the recommended package: Concept A with HyperFrames and generated ElevenLabs ambient music.",
+        "modifications": [
+          "Lock render_runtime to hyperframes.",
+          "Use generated ElevenLabs ambient instrumental music."
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animated-explainer",
+        "playbook": "last-rev-workflow",
+        "renderer_family": "explainer-data",
+        "render_runtime": "hyperframes",
+        "delivery_promise": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "source_required": false,
+          "tone_mode": "corporate",
+          "quality_floor": "presentable",
+          "approved_fallback": null
+        },
+        "music_source": {
+          "source_type": "ai_generated",
+          "provider": "elevenlabs",
+          "mood_direction": "Slow ambient instrumental, 60-80 BPM, sustained synth pads, no vocals, no strong drums, subtle hopeful motion under VO.",
+          "estimated_cost_usd": 0.4
+        },
+        "voice_selection": {
+          "provider": "elevenlabs",
+          "voice_id": "Brian or Adam, final voice selected in asset stage",
+          "rationale": "ElevenLabs is available and fits the calm-authority VO direction in the brief.",
+          "estimated_cost_usd": 0.5
+        },
+        "decision_log_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/pipelines/last-rev-subcontractor-bid-extraction/decision_log.json",
+        "provider_rankings": {
+          "tts": [
+            {
+              "tool_name": "elevenlabs_tts",
+              "provider": "elevenlabs",
+              "weighted_score": 0.9,
+              "task_fit": 0.93,
+              "output_quality": 0.9,
+              "explanation": "Best available fit for natural English narration with calm authority."
+            },
+            {
+              "tool_name": "openai_tts",
+              "provider": "openai",
+              "weighted_score": 0.75,
+              "task_fit": 0.78,
+              "output_quality": 0.76,
+              "explanation": "Available fallback if ElevenLabs generation is blocked."
+            }
+          ],
+          "music": [
+            {
+              "tool_name": "music_gen",
+              "provider": "elevenlabs",
+              "weighted_score": 0.92,
+              "task_fit": 0.94,
+              "output_quality": 0.88,
+              "explanation": "Available and aligned with the approved generated ambient music plan."
+            }
+          ],
+          "image": [
+            {
+              "tool_name": "openai_image",
+              "provider": "openai",
+              "weighted_score": 0.55,
+              "task_fit": 0.45,
+              "output_quality": 0.8,
+              "explanation": "Available fallback, but not planned because the approved visual treatment is HTML/CSS motion graphics."
+            }
+          ],
+          "video": [
+            {
+              "tool_name": "higgsfield_video",
+              "provider": "higgsfield",
+              "weighted_score": 0.4,
+              "task_fit": 0.25,
+              "output_quality": 0.82,
+              "explanation": "Available, but not needed because generated video clips would add cost without improving the workflow-led brief."
+            }
+          ]
+        },
+        "stages": [
+          {
+            "stage": "research",
+            "tools": [],
+            "approach": "Use the preloaded source material as primary research and cite official verification sources for named entities.",
+            "fallback_if_unavailable": "No fallback needed; research artifact is already complete and schema-valid."
+          },
+          {
+            "stage": "proposal",
+            "tools": [],
+            "approach": "Lock Concept A, HyperFrames runtime, Last Rev playbook, ElevenLabs music, and ElevenLabs narration plan after user approval.",
+            "fallback_if_unavailable": "If HyperFrames becomes unavailable later, escalate before any runtime swap."
+          },
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "Refine the provided 90-second script draft into a schema-valid script with simple caption-safe language and source refs.",
+            "fallback_if_unavailable": "If timing exceeds 90 seconds, compress the pain and process sections while preserving the trust beat."
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [],
+            "approach": "Design six motion-graphics scenes with per-ratio layout rules and continuous ambient background motion.",
+            "fallback_if_unavailable": "If a scene is too dense for vertical, stack and simplify text without removing claims."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "elevenlabs_tts",
+                "role": "Narration",
+                "provider": "elevenlabs",
+                "available": true,
+                "estimated_cost_usd": 0.5,
+                "why_this_provider": "Best available fit for calm, natural English VO."
+              },
+              {
+                "tool_name": "music_gen",
+                "role": "Ambient background music",
+                "provider": "elevenlabs",
+                "available": true,
+                "estimated_cost_usd": 0.4,
+                "why_this_provider": "Approved by user; no existing library track fits."
+              },
+              {
+                "tool_name": "subtitle_gen",
+                "role": "SRT sidecar generation",
+                "provider": "openmontage",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Local sidecar captions required for all three renders."
+              }
+            ],
+            "approach": "Generate VO, ambient music, sparse SFX if needed, and sidecar caption timing. No AI images or AI video clips are planned.",
+            "fallback_if_unavailable": "If ElevenLabs TTS fails, escalate before switching to OpenAI TTS. If ElevenLabs music fails, escalate before using a library track or no music."
+          },
+          {
+            "stage": "edit",
+            "tools": [],
+            "approach": "Create exact cuts, caption timing, ducking, and three aspect-ratio render targets while carrying render_runtime=hyperframes unchanged.",
+            "fallback_if_unavailable": "If narration duration drifts, revise script or scene timing rather than compressing captions."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "Route final render through locked HyperFrames runtime",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "OpenMontage final composition tool dispatches to HyperFrames based on edit_decisions."
+              },
+              {
+                "tool_name": "hyperframes_compose",
+                "role": "HTML/CSS/GSAP composition, lint, validate, render",
+                "provider": "hyperframes",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Approved runtime for ambient glow motion and kinetic typography."
+              },
+              {
+                "tool_name": "audio_mixer",
+                "role": "Final audio mix and ducking",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Local FFmpeg-based audio mix is available."
+              }
+            ],
+            "approach": "Render landscape, square, and vertical MP4s with burnt-in captions and matching SRT sidecars.",
+            "fallback_if_unavailable": "If HyperFrames fails, stop and surface a blocker. Do not silently swap to Remotion or FFmpeg."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "HyperFrames versus Remotion",
+            "recommendation": "Use HyperFrames.",
+            "quality_impact": "HyperFrames better matches the approved CSS glow and kinetic typography system; Remotion has stronger built-in caption burn but less natural brand motion for this brief."
+          },
+          {
+            "tradeoff": "Generated ElevenLabs music versus existing music_library tracks",
+            "recommendation": "Generate music with ElevenLabs.",
+            "quality_impact": "The existing library tracks do not fit the quiet ambient instrumental brief."
+          },
+          {
+            "tradeoff": "Pure motion graphics versus AI image/video assets",
+            "recommendation": "Use pure HyperFrames motion graphics.",
+            "quality_impact": "Keeps the piece workflow-led, on-brand, cheaper, and less prone to irrelevant construction stock imagery."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Approved path: HyperFrames + ElevenLabs VO + ElevenLabs ambient music + local captions and mixing.",
+            "total_cost_usd": 0.9,
+            "quality_level": "premium",
+            "what_changes": "Full approved visual and audio treatment."
+          },
+          {
+            "description": "Fallback path: HyperFrames + OpenAI TTS + ElevenLabs music.",
+            "total_cost_usd": 0.65,
+            "quality_level": "standard",
+            "what_changes": "Narration provider changes if ElevenLabs TTS is blocked; requires user approval."
+          },
+          {
+            "description": "Budget path: HyperFrames + local/cheap narration + no generated music.",
+            "total_cost_usd": 0,
+            "quality_level": "budget",
+            "what_changes": "Would weaken the approved audio approach and is not recommended."
+          }
+        ]
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0.9,
+        "line_items": [
+          {
+            "tool": "elevenlabs_tts",
+            "operation": "Generate final narration for roughly 210-225 words",
+            "quantity": 1,
+            "estimated_usd": 0.5,
+            "notes": "Exact cost depends on final script length and provider billing."
+          },
+          {
+            "tool": "music_gen",
+            "operation": "Generate one ambient instrumental bed",
+            "quantity": 1,
+            "estimated_usd": 0.4,
+            "notes": "Use only if no suitable library track is approved; user approved generation."
+          },
+          {
+            "tool": "hyperframes_compose",
+            "operation": "Render three final aspect ratios locally",
+            "quantity": 3,
+            "estimated_usd": 0,
+            "notes": "Local render; no API spend."
+          },
+          {
+            "tool": "audio_mixer",
+            "operation": "Local audio mix and ducking",
+            "quantity": 1,
+            "estimated_usd": 0,
+            "notes": "Local FFmpeg."
+          },
+          {
+            "tool": "subtitle_gen",
+            "operation": "Generate SRT sidecars",
+            "quantity": 3,
+            "estimated_usd": 0,
+            "notes": "Local generation."
+          }
+        ],
+        "budget_cap_usd": 2,
+        "budget_verdict": "within_budget",
+        "savings_options": []
+      },
+      "approval": {
+        "status": "approved",
+        "user_notes": "User approved Concept A with HyperFrames and generated ElevenLabs ambient music.",
+        "approved_budget_usd": 2
+      },
+      "metadata": {
+        "approved_at": "2026-05-12",
+        "preflight_status": "passed",
+        "composition_runtimes_available": [
+          "ffmpeg",
+          "remotion",
+          "hyperframes"
+        ],
+        "hyperframes_doctor": "passed via .venv/bin/python",
+        "render_outputs_required": [
+          "renders/landscape.mp4",
+          "renders/square.mp4",
+          "renders/vertical.mp4"
+        ]
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "last-rev-subcontractor-bid-extraction",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.98,
+              "reason": "The brief is topic-driven, motion-graphics-led, and has no source footage dependency."
+            },
+            {
+              "option_id": "screen-demo",
+              "label": "screen-demo",
+              "score": 0.25,
+              "reason": "The workflow is being explained rather than captured from a live UI.",
+              "rejected_because": "Wrong primary medium for this run."
+            }
+          ],
+          "selected": "animated-explainer",
+          "reason": "The project is a generated workflow explainer with narration, kinetic typography, captions, music, and three aspect-ratio renders.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Creative angle",
+          "options_considered": [
+            {
+              "option_id": "concept-a",
+              "label": "Six hours, not six days",
+              "score": 0.96,
+              "reason": "Leads with the cycle-time pain and gives the BPO displacement trust beat its own scene."
+            },
+            {
+              "option_id": "concept-b",
+              "label": "The hidden BPO line item",
+              "score": 0.76,
+              "reason": "Strong for CFO-facing cost ads, but weaker for landing-page trust and human exception framing.",
+              "rejected_because": "Not the best master narrative for this run."
+            },
+            {
+              "option_id": "concept-c",
+              "label": "The bid-season queue relief",
+              "score": 0.68,
+              "reason": "Emotionally sharp during bid season, but less evergreen for the landing page hero.",
+              "rejected_because": "Too seasonal for the primary master cut."
+            }
+          ],
+          "selected": "concept-a",
+          "reason": "The user approved the recommended package: Concept A with the six-scene structure from the source script draft.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.95,
+              "reason": "Best fit for CSS radial glows, HTML kinetic typography, GSAP timing, and responsive layouts across 16:9, 1:1, and 9:16."
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.82,
+              "reason": "Strong for React scene components and caption burn, but less natural for the Last Rev CSS glow system.",
+              "rejected_because": "User chose HyperFrames after both runtimes were presented."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.22,
+              "reason": "Available for encoding, trimming, and post-processing, but not a suitable primary runtime for a motion-led kinetic typography piece.",
+              "rejected_because": "Would downgrade the approved visual approach."
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "The user approved HyperFrames for the ambient-motion aesthetic and responsive kinetic typography.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Style playbook",
+          "options_considered": [
+            {
+              "option_id": "last-rev-workflow",
+              "label": "last-rev-workflow",
+              "score": 0.96,
+              "reason": "Project-specific playbook with Last Rev palette, typography, brand chip, caption styling, and five-glow ambient background."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "flat-motion-graphics",
+              "score": 0.72,
+              "reason": "Closest preset, but it does not fully encode the Last Rev brand or ambient-motion requirement.",
+              "rejected_because": "Custom project playbook is already installed and more precise."
+            }
+          ],
+          "selected": "last-rev-workflow",
+          "reason": "The user approved the recommended package, and the custom playbook is the best match for the locked brand guide.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-generated",
+              "label": "ElevenLabs generated ambient instrumental",
+              "score": 0.92,
+              "reason": "Music generation is available and can target slow ambient instrumental with no vocals or strong drums."
+            },
+            {
+              "option_id": "music-library-existing",
+              "label": "Existing music_library tracks",
+              "score": 0.28,
+              "reason": "Three tracks were found, but they are song or news/music-video oriented and do not match the quiet ambient direction.",
+              "rejected_because": "Poor fit for the required Last Rev VO bed."
+            },
+            {
+              "option_id": "no-music",
+              "label": "Proceed without music",
+              "score": 0.05,
+              "reason": "The production spec requires music unless escalated.",
+              "rejected_because": "Would violate the approved audio approach."
+            }
+          ],
+          "selected": "elevenlabs-generated",
+          "reason": "The user approved generated ElevenLabs ambient music.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration provider",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-tts",
+              "label": "ElevenLabs TTS",
+              "score": 0.9,
+              "reason": "Available and best fit for calm, natural, senior-operator narration."
+            },
+            {
+              "option_id": "openai-tts",
+              "label": "OpenAI TTS",
+              "score": 0.75,
+              "reason": "Available fallback with good quality, but less aligned with the brief's suggested voices.",
+              "rejected_because": "User approved the recommended package with ElevenLabs."
+            },
+            {
+              "option_id": "google-tts",
+              "label": "Google TTS",
+              "score": 0.68,
+              "reason": "Available and reliable, but not the preferred quality path for this English brand narration.",
+              "rejected_because": "ElevenLabs is available and better suited to this VO tone."
+            }
+          ],
+          "selected": "elevenlabs-tts",
+          "reason": "Use ElevenLabs for calm authority and a conversational pace around 150 wpm.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative grammar",
+          "options_considered": [
+            {
+              "option_id": "explainer-data",
+              "label": "explainer-data",
+              "score": 0.9,
+              "reason": "Best match for stat cards, comparison beats, process diagrams, and workflow-native captions."
+            },
+            {
+              "option_id": "product-reveal",
+              "label": "product-reveal",
+              "score": 0.52,
+              "reason": "Could support a landing-page-like reveal, but the approved narrative is a workflow explanation.",
+              "rejected_because": "Less precise for process and BPO economics."
+            }
+          ],
+          "selected": "explainer-data",
+          "reason": "The video is a data-backed workflow explainer with pain stats, system-of-record names, a five-step process, and trust math.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Ambient background motion",
+          "options_considered": [
+            {
+              "option_id": "five-glow-drift",
+              "label": "Five-glow ambient drift",
+              "score": 0.97,
+              "reason": "Matches the ambient-background spec and Last Rev brand guide exactly."
+            },
+            {
+              "option_id": "static-background",
+              "label": "Static dark background",
+              "score": 0.0,
+              "reason": "Would read as a slide deck and violate the hard ambient-motion requirement.",
+              "rejected_because": "Contract violation."
+            }
+          ],
+          "selected": "five-glow-drift",
+          "reason": "Every scene must include continuous ambient background motion behind the foreground.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.97
+        }
+      ]
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "review": {
+    "decision": "PASS",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "suggestions": 0,
+      "success_criteria_met": "proposal_packet schema-valid, decision_log schema-valid, approval approved, render_runtime_selection considered HyperFrames, Remotion, and FFmpeg"
+    }
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0,
+    "total_reserved_usd": 0.9,
+    "budget_remaining_usd": 2.0
+  },
+  "metadata": {
+    "user_approved_package": "Concept A, HyperFrames, ElevenLabs generated ambient music"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-acord-form-processing",
+  "pipeline_type": "animated-explainer",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-05-13T15:33:57.528602+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/landscape.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30.0,
+          "duration_seconds": 89.487667,
+          "file_size_bytes": 29748735,
+          "platform_target": "landscape"
+        },
+        {
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/square.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1080",
+          "fps": 30.0,
+          "duration_seconds": 89.487667,
+          "file_size_bytes": 14782927,
+          "platform_target": "square"
+        },
+        {
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/vertical.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30.0,
+          "duration_seconds": 89.487667,
+          "file_size_bytes": 17576266,
+          "platform_target": "vertical"
+        }
+      ],
+      "warnings": [
+        "HyperFrames render printed non-blocking maintainability warnings about composition density; JSON lint and validate artifacts passed with 0 errors and 0 warnings."
+      ],
+      "verification_notes": [
+        "ffprobe confirmed h264 video and aac audio streams for landscape, square, and vertical outputs.",
+        "Final output duration is 89.487667 seconds across all three aspect ratios.",
+        "Corrected SRT sidecars were copied beside each render and include lastrev.com/start.",
+        "Frame contact sheets and final CTA frames were inspected after re-render.",
+        "Audio volumedetect on the final mix reported mean -19.9 dB and max -3.7 dB, with no clipping detected."
+      ],
+      "render_grammar": "explainer-data",
+      "slideshow_risk_score": {
+        "average": 0.17,
+        "verdict": "strong"
+      },
+      "decision_log_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/decision_log.json",
+      "final_review_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/final_review.json",
+      "metadata": {
+        "render_runtime": "hyperframes",
+        "source_migration_script": "/Users/bradtaylor/Documents/GitHub/ah-last-rev-marketing/scripts/migrations/migrate-acord-form-processing.ts",
+        "audio_mix": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/assets/audio/final/final_mix.wav",
+        "subtitles": {
+          "landscape": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/landscape.srt",
+          "square": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/square.srt",
+          "vertical": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/vertical.srt"
+        },
+        "lint_validate": {
+          "landscape": {
+            "lint_ok": true,
+            "validate_ok": true
+          },
+          "square": {
+            "lint_ok": true,
+            "validate_ok": true
+          },
+          "vertical": {
+            "lint_ok": true,
+            "validate_ok": true
+          }
+        },
+        "qa_frames_dir": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames"
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/landscape.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 89.487667,
+          "resolution": "1920x1080",
+          "fps": 30.0,
+          "has_audio": true,
+          "codec": "h264/aac",
+          "file_size_bytes": 29748735,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 6,
+          "frame_paths": [
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames/landscape_contact.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames/square_contact.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames/vertical_contact.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames/landscape_final_88s.png",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames/square_final_88s.png",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/artifacts/qa_frames/vertical_final_88s.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": []
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": []
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "explainer-data",
+          "render_runtime_used": "hyperframes",
+          "runtime_swap_detected": false,
+          "runtime_swap_check": "ok - used the approved HyperFrames runtime from proposal through final render",
+          "motion_ratio_actual": 1.0,
+          "silent_downgrade_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "coverage_ratio": 0.993,
+          "timing_drift_detected": false,
+          "issues": []
+        }
+      },
+      "issues_found": [],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "reviewed_outputs": [
+          "landscape",
+          "square",
+          "vertical"
+        ],
+        "all_outputs": {
+          "landscape": {
+            "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/landscape.mp4",
+            "format": "mp4",
+            "codec": "h264",
+            "audio_codec": "aac",
+            "resolution": "1920x1080",
+            "fps": 30.0,
+            "duration_seconds": 89.487667,
+            "file_size_bytes": 29748735,
+            "platform_target": "landscape"
+          },
+          "square": {
+            "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/square.mp4",
+            "format": "mp4",
+            "codec": "h264",
+            "audio_codec": "aac",
+            "resolution": "1080x1080",
+            "fps": 30.0,
+            "duration_seconds": 89.487667,
+            "file_size_bytes": 14782927,
+            "platform_target": "square"
+          },
+          "vertical": {
+            "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/last-rev-acord-form-processing/renders/vertical.mp4",
+            "format": "mp4",
+            "codec": "h264",
+            "audio_codec": "aac",
+            "resolution": "1080x1920",
+            "fps": 30.0,
+            "duration_seconds": 89.487667,
+            "file_size_bytes": 17576266,
+            "platform_target": "vertical"
+          }
+        },
+        "audio_probe": {
+          "mean_volume_db": -19.9,
+          "max_volume_db": -3.7,
+          "clipping_threshold_db": 0.0
+        },
+        "caption_polish": "Corrected embedded and sidecar subtitle text for punctuation and lastrev.com/start before final render.",
+        "reviewed_at": "2026-05-13T15:33:57.383658+00:00"
+      }
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "cost_snapshot": {
+    "total_spent_usd": 0.5613,
+    "total_reserved_usd": 0,
+    "budget_remaining_usd": 0
+  },
+  "metadata": {
+    "qa_status": "pass"
+  }
+}

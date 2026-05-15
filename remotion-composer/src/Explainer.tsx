@@ -260,6 +260,12 @@ interface Cut {
   vignette?: boolean;
   lightingFrom?: string;
   lightingTo?: string;
+  // Split reveal props (type: "split_reveal_scene")
+  leftImage?: string;
+  rightImage?: string;
+  rightRevealAtSeconds?: number;
+  leftObjectPosition?: string;
+  rightObjectPosition?: string;
   // Terminal scene props (type: "terminal_scene")
   steps?: TerminalStep[];
   terminalTitle?: string;
@@ -406,6 +412,104 @@ const ImageScene: React.FC<{ src: string; animation?: string }> = ({
           opacity: fadeIn * fadeOut,
           transform: `scale(${scale}) translate(${translateX}px, ${translateY}px)`,
           willChange: "transform, opacity",
+        }}
+      />
+      <Vignette />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Split Reveal Scene — two character panels, second panel enters on VO cue
+// ---------------------------------------------------------------------------
+
+const SplitRevealScene: React.FC<{
+  leftImage: string;
+  rightImage: string;
+  rightRevealAtSeconds?: number;
+  leftObjectPosition?: string;
+  rightObjectPosition?: string;
+  accentColor?: string;
+}> = ({
+  leftImage,
+  rightImage,
+  rightRevealAtSeconds = 1.2,
+  leftObjectPosition = "center",
+  rightObjectPosition = "center",
+  accentColor = "#B026FF",
+}) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const revealFrame = Math.max(0, Math.round(rightRevealAtSeconds * fps));
+
+  const sceneIn = spring({
+    frame,
+    fps,
+    config: { damping: 18, stiffness: 80 },
+  });
+  const rightOpacity = interpolate(
+    frame,
+    [revealFrame, revealFrame + Math.round(fps * 0.28)],
+    [0, 1],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+  );
+  const progress = interpolate(frame, [0, durationInFrames], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  return (
+    <AbsoluteFill style={{ overflow: "hidden", background: "#030303" }}>
+      <AbsoluteFill
+        style={{
+          right: "50%",
+          width: "50%",
+          opacity: sceneIn,
+          overflow: "hidden",
+        }}
+      >
+        <Img
+          src={resolveAsset(leftImage)}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            objectPosition: leftObjectPosition,
+            transform: `scale(${1.05 + progress * 0.03}) translateX(${-8 + progress * 8}px)`,
+          }}
+        />
+      </AbsoluteFill>
+
+      <AbsoluteFill
+        style={{
+          left: "50%",
+          width: "50%",
+          opacity: rightOpacity,
+          overflow: "hidden",
+        }}
+      >
+        <Img
+          src={resolveAsset(rightImage)}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            objectPosition: rightObjectPosition,
+            transform: `scale(${1.08 - progress * 0.02}) translateX(${12 - progress * 12}px)`,
+          }}
+        />
+      </AbsoluteFill>
+
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          bottom: 0,
+          left: "50%",
+          width: 3,
+          background: accentColor,
+          boxShadow: `0 0 18px ${accentColor}`,
+          opacity: 0.72,
         }}
       />
       <Vignette />
@@ -687,6 +791,19 @@ const SceneRenderer: React.FC<{ cut: Cut; theme: ThemeConfig }> = ({ cut, theme 
   }
 
   // --- Anime scene (multi-image crossfade + particles) ---
+  if (cut.type === "split_reveal_scene" && cut.leftImage && cut.rightImage) {
+    return (
+      <SplitRevealScene
+        leftImage={cut.leftImage}
+        rightImage={cut.rightImage}
+        rightRevealAtSeconds={cut.rightRevealAtSeconds}
+        leftObjectPosition={cut.leftObjectPosition}
+        rightObjectPosition={cut.rightObjectPosition}
+        accentColor={cut.accentColor}
+      />
+    );
+  }
+
   if (cut.type === "anime_scene" && cut.images && cut.images.length > 0) {
     return (
       <AnimeScene

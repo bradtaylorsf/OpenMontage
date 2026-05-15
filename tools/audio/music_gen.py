@@ -68,6 +68,11 @@ class MusicGen(BaseTool):
                     "Omitting this defaults to 60s which may not match your video."
                 ),
             },
+            "force_instrumental": {
+                "type": "boolean",
+                "default": True,
+                "description": "Request instrumental music with no vocals.",
+            },
             "output_path": {"type": "string"},
         },
     }
@@ -147,6 +152,7 @@ class MusicGen(BaseTool):
         payload = {
             "prompt": prompt,
             "music_length_ms": int(duration * 1000),
+            "force_instrumental": inputs.get("force_instrumental", True),
         }
 
         response = requests.post(

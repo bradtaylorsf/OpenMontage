@@ -1,0 +1,299 @@
+{
+  "version": "1.0",
+  "project_id": "rave-queen-trailer",
+  "pipeline_type": "cinematic",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-05-11T21:35:16.194258+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "Rave Queen movie trailer pre-production: nightclub romance, Bay Area tech-fraud thriller, Turkish immigrant found-family drama",
+      "research_date": "2026-05-11",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "Promising Young Woman trailer breakdown",
+            "url": "https://www.empireonline.com/movies/features/promising-young-woman-trailer-breakdown-emerald-fennell-interview/",
+            "source": "film feature",
+            "angle": "A woman who appears vulnerable in nightlife spaces turns the power dynamic around.",
+            "what_it_covers": "Nightclub vulnerability, red-warning color, tonal mix of thriller and dark comedy.",
+            "what_it_misses": "It is less about immigration, found family, or tech-bro financial fraud."
+          },
+          {
+            "title": "Inventing Anna trailer article",
+            "url": "https://www.netflix.com/tudum/articles/inventing-anna-trailer",
+            "source": "official streamer article",
+            "angle": "A glamorous con story uses luxury snapshots against the image of criminal consequence.",
+            "what_it_covers": "How fake status, investor meetings, elite rooms, and later consequences can be intercut in a trailer.",
+            "what_it_misses": "It lacks the rave/techno subjectivity and the immigrant-community betrayal at the center of Rave Queen."
+          },
+          {
+            "title": "Climax synopsis and style notes",
+            "url": "https://www.gaspar-noe.com/en/climax-gaspar-noe-2018-synopsis-fiche-technique",
+            "source": "film style summary",
+            "angle": "A dance environment shifts from euphoria to dread through sound, color, and camera disorientation.",
+            "what_it_covers": "Electronic music, saturated red light, moving camera, collective mood collapse.",
+            "what_it_misses": "Rave Queen needs a more character-forward and emotionally redemptive ending."
+          }
+        ],
+        "saturated_angles": [
+          "Generic neon nightlife montage with no emotional consequence",
+          "Tech founder fraud explained as a newsy documentary",
+          "Pure revenge fantasy that flattens Alev's vulnerability and humor"
+        ],
+        "underserved_gaps": [
+          "A trailer that treats the nightclub as both sanctuary and trap, then lets Alev reclaim it.",
+          "A con-artist story where the emotional betrayal inside an immigrant friend group matters as much as the money.",
+          "A Bay Area AI-fraud thriller rooted in desire, visa precarity, and chosen-family obligation."
+        ]
+      },
+      "trending": {
+        "recent_developments": [
+          {
+            "headline": "AI startup hype and fraud anxiety remain culturally legible trailer territory",
+            "url": "https://techcrunch.com/2019/01/24/theranos-the-inventor-review/",
+            "date": "2019-01-24",
+            "relevance": "Rave Queen's Dreamer scam can feel contemporary without becoming an explainer."
+          }
+        ],
+        "active_discussions": [
+          {
+            "platform": "film/reference landscape",
+            "topic_or_url": "Nightlife thrillers, tech con stories, and neon revenge trailers",
+            "sentiment": "Audiences respond to glamour when the trailer also promises consequences."
+          }
+        ],
+        "timeliness_window": "evergreen"
+      },
+      "data_points": [
+        {
+          "claim": "Stylized lighting works best when it externalizes character emotion rather than merely decorating a party scene.",
+          "source_url": "https://www.studiobinder.com/blog/euphoria-cinematography-analysis/",
+          "source_name": "StudioBinder Euphoria cinematography analysis",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "visual_style_rule"
+        },
+        {
+          "claim": "A dance-film soundscape can move from celebratory to oppressive, making the same beat feel seductive first and dangerous later.",
+          "source_url": "https://www.gaspar-noe.com/en/climax-gaspar-noe-2018-synopsis-fiche-technique",
+          "source_name": "Climax style notes",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "music_turns"
+        },
+        {
+          "claim": "Con-artist trailers can use glitzy lifestyle snapshots against later images of exposure, questioning whether the persona was ever real.",
+          "source_url": "https://www.netflix.com/tudum/articles/inventing-anna-trailer",
+          "source_name": "Netflix Tudum Inventing Anna trailer article",
+          "credibility": "primary_source",
+          "surprise_factor": "expected",
+          "usable_as": "pacing_structure"
+        },
+        {
+          "claim": "Startup optimism becomes dramatically dangerous when the pitch asks people to believe in a technology that does not yet exist.",
+          "source_url": "https://techcrunch.com/2019/01/24/theranos-the-inventor-review/",
+          "source_name": "TechCrunch review of The Inventor",
+          "credibility": "secondary_source",
+          "surprise_factor": "expected",
+          "usable_as": "script_anchor"
+        },
+        {
+          "claim": "Nightclub vulnerability can be framed as power when the trailer later reveals the woman is not as helpless as the setup suggests.",
+          "source_url": "https://www.empireonline.com/movies/features/promising-young-woman-trailer-breakdown-emerald-fennell-interview/",
+          "source_name": "Empire Promising Young Woman trailer breakdown",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "character_arc"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "Is Rave Queen a romance, a thriller, or a dark comedy?",
+          "What makes Scott dangerous beyond being a flashy bad boyfriend?",
+          "How does Alev move from wounded and seduced to active and in control?",
+          "Is the rave world liberation, addiction, or both?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "The trailer should lead with the tech scam.",
+            "reality": "The script's emotional engine is Alev's need to feel alive after Noy, then the betrayal of that need by Scott and Sera.",
+            "source": "Internal script analysis"
+          },
+          {
+            "myth": "More neon automatically means more cinematic.",
+            "reality": "The strongest references use color systems tied to emotion and story turns, not constant rainbow lighting.",
+            "source": "StudioBinder and Backstage Euphoria analyses"
+          },
+          {
+            "myth": "Alev's final dance is just a party ending.",
+            "reality": "It is the reclamation of the same space and rhythm that first made her vulnerable."
+          }
+        ],
+        "knowledge_level": "The intended viewer can understand romance, nightlife, and startup scams immediately; the trailer should make the Turkish exile/found-family layer emotionally clear without over-explaining it.",
+        "pain_points": [
+          "Too much plot exposition could make the trailer feel like a recap.",
+          "Too much club imagery could make the film look narrower than it is.",
+          "Too much Scott glamour without consequences could accidentally sell him as the hero."
+        ]
+      },
+      "expert_voices": [
+        {
+          "name": "Marcell Rev / Sam Levinson visual approach as summarized by StudioBinder",
+          "title_or_affiliation": "Euphoria cinematography reference",
+          "position": "Use heightened color and camera movement to make inner emotion visible.",
+          "source_url": "https://www.studiobinder.com/blog/euphoria-cinematography-analysis/",
+          "contrarian": false
+        },
+        {
+          "name": "Emerald Fennell interview via Empire",
+          "title_or_affiliation": "Promising Young Woman writer-director",
+          "position": "Nightlife vulnerability can be staged so the audience later reevaluates power and consent.",
+          "source_url": "https://www.empireonline.com/movies/features/promising-young-woman-trailer-breakdown-emerald-fennell-interview/",
+          "contrarian": false
+        }
+      ],
+      "angles_discovered": [
+        {
+          "name": "The Queen Takes Back The Night",
+          "hook": "She entered the rave to disappear; she leaves it impossible to ignore.",
+          "type": "narrative",
+          "why_now": "Combines the script's nightclub liberation with a power-reversal trailer grammar audiences understand from modern revenge thrillers.",
+          "grounded_in": [
+            "Nightclub vulnerability can become power",
+            "Alev's final dance reclaims the rave space"
+          ]
+        },
+        {
+          "name": "Dreamer Is The Perfect Lie",
+          "hook": "The dream technology is fake. The damage is real.",
+          "type": "narrative",
+          "why_now": "The AI-fraud premise feels immediately legible in a culture trained to distrust overblown startup miracles.",
+          "grounded_in": [
+            "Startup optimism becomes dramatically dangerous",
+            "Con-artist trailers use glamour against exposure"
+          ]
+        },
+        {
+          "name": "Turks In Exile, Family Under Fire",
+          "hook": "A con man steals money, but the real target is trust.",
+          "type": "narrative",
+          "why_now": "The found-family layer differentiates Rave Queen from generic fraud thrillers and gives the trailer heart.",
+          "grounded_in": [
+            "The immigrant community betrayal matters as much as the money",
+            "The viewer needs to understand why Sera's betrayal hurts more than Scott's"
+          ]
+        }
+      ],
+      "visual_references": [
+        {
+          "description": "Euphoria-style emotional realism: motivated but heightened color, especially blue/orange and controlled party lighting.",
+          "url": "https://www.studiobinder.com/blog/euphoria-cinematography-analysis/",
+          "what_works": "Fits Alev's intoxication, longing, and disorientation without making the club world feel generic."
+        },
+        {
+          "description": "Climax-style dance energy turning oppressive through sound, red saturation, and disorienting camera movement.",
+          "url": "https://www.gaspar-noe.com/en/climax-gaspar-noe-2018-synopsis-fiche-technique",
+          "what_works": "Useful for the pivot from party freedom to manipulation and betrayal."
+        },
+        {
+          "description": "Inventing Anna-style glamour/consequence intercutting.",
+          "url": "https://www.netflix.com/tudum/articles/inventing-anna-trailer",
+          "what_works": "Useful for Scott's cars, penthouse, investor pitch, fake identity, and eventual arrest."
+        },
+        {
+          "description": "Promising Young Woman-style neon thriller with female-centered power reversal.",
+          "url": "https://www.empireonline.com/movies/features/promising-young-woman-trailer-breakdown-emerald-fennell-interview/",
+          "what_works": "Useful for selling Alev as vulnerable, funny, wounded, and dangerous once underestimated."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.studiobinder.com/blog/euphoria-cinematography-analysis/",
+          "title": "Euphoria Cinematography Analysis",
+          "used_for": "Lighting and emotional realism reference",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.backstage.com/magazine/article/euphoria-cinematography-explained-77654/",
+          "title": "How the Cinematography of Euphoria Turns the Suburban Into the Surreal",
+          "used_for": "Party-scene movement and emotional lighting corroboration",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.gaspar-noe.com/en/climax-gaspar-noe-2018-synopsis-fiche-technique",
+          "title": "Climax Synopsis and Technical Sheet",
+          "used_for": "Dance-film sound and disorientation reference",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.empireonline.com/movies/features/promising-young-woman-trailer-breakdown-emerald-fennell-interview/",
+          "title": "Promising Young Woman Trailer Breakdown Interview",
+          "used_for": "Nightclub vulnerability and power-reversal reference",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/inventing-anna-trailer",
+          "title": "Your First Look at the Inventing Anna Trailer",
+          "used_for": "Con-artist trailer structure reference",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2019/01/24/theranos-the-inventor-review/",
+          "title": "Theranos documentary review: The Inventor's horrifying optimism",
+          "used_for": "Startup hype/fraud thematic reference",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://time.com/6204026/bodies-bodies-bodies-review/",
+          "title": "Bodies Bodies Bodies Updates the Old-School Slasher Formula and Ends on a High Note",
+          "used_for": "Party ensemble pacing and tone reference",
+          "reliability": "secondary"
+        }
+      ],
+      "research_summary": "Rave Queen should be positioned as a neon-fueled romance that curdles into a Bay Area AI-fraud thriller, then resolves as a reclamation of rhythm and chosen family. The most useful reference pattern is not generic nightlife glamour; it is a controlled emotional color system, fast shifts between seduction and danger, and a trailer structure that contrasts Scott's dream pitch with Alev's eventual counter-con.",
+      "metadata": {
+        "script_pdf": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/Rave Queen v4.pdf",
+        "extracted_script_text": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/source_script.txt",
+        "web_search_count": 12,
+        "source_reality": "No source footage provided yet; script PDF is the primary source.",
+        "motion_requirement": "Trailer is motion-led. Still-image storyboard or animatic is acceptable only as pre-production, not as final trailer fallback.",
+        "mood_hints_inferred": [
+          "neon seduction",
+          "tech-bro glamour",
+          "immigrant found-family pain",
+          "dark comedy",
+          "reclaimed dance-floor joy"
+        ],
+        "platform_assumption": "generic 16:9 trailer unless the user requests social cutdowns"
+      }
+    }
+  },
+  "style_playbook": "custom-rave-queen-neon-noir",
+  "review": {
+    "stage": "research",
+    "round": 1,
+    "decision": "PASS",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "suggestions": 0,
+      "nitpicks": 0,
+      "success_criteria_met": "3/3",
+      "notes": "Schema valid; 12 web searches executed; visual references include specific URLs and descriptions; motion requirement is explicit."
+    }
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "total_reserved_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  },
+  "metadata": {
+    "starting_packet": "projects/rave-queen-trailer/artifacts/rave_queen_trailer_starting_packet.md",
+    "source_script_text": "projects/rave-queen-trailer/artifacts/source_script.txt"
+  }
+}

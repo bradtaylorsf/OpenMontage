@@ -1,0 +1,324 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-acord-form-processing",
+  "pipeline_type": "animated-explainer",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-05-13T15:33:57.500923+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "renderer_family": "explainer-data",
+      "render_runtime": "hyperframes",
+      "cuts": [
+        {
+          "id": "cut-01",
+          "source": "hyperframes-scene-01-set-the-scene",
+          "in_seconds": 0,
+          "out_seconds": 7.752,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "transition_duration": 0.4,
+          "reason": "Put the buyer in a real operations moment before introducing Last Rev."
+        },
+        {
+          "id": "cut-02",
+          "source": "hyperframes-scene-02-stakes-stack",
+          "in_seconds": 7.402,
+          "out_seconds": 17.332,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "transition_duration": 0.4,
+          "reason": "Show why the current queue costs time without inventing savings beyond the source."
+        },
+        {
+          "id": "cut-03",
+          "source": "hyperframes-scene-03-guide",
+          "in_seconds": 16.982,
+          "out_seconds": 27.273,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "transition_duration": 0.4,
+          "reason": "Position Last Rev as the guide, not a replacement for carrier staff."
+        },
+        {
+          "id": "cut-04",
+          "source": "hyperframes-scene-04-onboarding",
+          "in_seconds": 26.923,
+          "out_seconds": 36.418,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "transition_duration": 0.4,
+          "reason": "Answer the buyer's onboarding concern before showing the workflow."
+        },
+        {
+          "id": "cut-05",
+          "source": "hyperframes-scene-05-workflow-flow",
+          "in_seconds": 36.068,
+          "out_seconds": 48.854,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "transition_duration": 0.4,
+          "reason": "Show the ACORD flow as the practical result of onboarding."
+        },
+        {
+          "id": "cut-06",
+          "source": "hyperframes-scene-06-audit-receipts",
+          "in_seconds": 48.504,
+          "out_seconds": 57.778,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "transition_duration": 0.4,
+          "reason": "Translate audit logs into plain-language proof."
+        },
+        {
+          "id": "cut-07",
+          "source": "hyperframes-scene-07-trust-curve",
+          "in_seconds": 57.428,
+          "out_seconds": 70.148,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "transition_duration": 0.4,
+          "reason": "Make the confidence-threshold hedge visible before the volume claim."
+        },
+        {
+          "id": "cut-08",
+          "source": "hyperframes-scene-08-exception-beat",
+          "in_seconds": 69.798,
+          "out_seconds": 79.079,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "transition_duration": 0.4,
+          "reason": "Land the required 60-85% beat without implying humans disappear."
+        },
+        {
+          "id": "cut-09",
+          "source": "hyperframes-scene-09-cta",
+          "in_seconds": 78.729,
+          "out_seconds": 89.442,
+          "layer": "primary",
+          "transform": {
+            "scale": 1.0,
+            "position": "center",
+            "animation": "hyperframes-gsap-scene"
+          },
+          "transition_in": "fade",
+          "transition_out": "fade",
+          "transition_duration": 0.4,
+          "reason": "Give the buyer one simple next step and preserve exact CTA text."
+        }
+      ],
+      "audio": {
+        "narration": {
+          "segments": [
+            {
+              "asset_id": "narration-fitted-s1",
+              "start_seconds": 0.0,
+              "end_seconds": 7.572
+            },
+            {
+              "asset_id": "narration-fitted-s2",
+              "start_seconds": 7.752,
+              "end_seconds": 17.152
+            },
+            {
+              "asset_id": "narration-fitted-s3",
+              "start_seconds": 17.332,
+              "end_seconds": 27.093
+            },
+            {
+              "asset_id": "narration-fitted-s4",
+              "start_seconds": 27.273,
+              "end_seconds": 36.238
+            },
+            {
+              "asset_id": "narration-fitted-s5",
+              "start_seconds": 36.418,
+              "end_seconds": 48.674
+            },
+            {
+              "asset_id": "narration-fitted-s6",
+              "start_seconds": 48.854,
+              "end_seconds": 57.598
+            },
+            {
+              "asset_id": "narration-fitted-s7",
+              "start_seconds": 57.778,
+              "end_seconds": 69.968
+            },
+            {
+              "asset_id": "narration-fitted-s8",
+              "start_seconds": 70.148,
+              "end_seconds": 78.899
+            },
+            {
+              "asset_id": "narration-fitted-s9",
+              "start_seconds": 79.079,
+              "end_seconds": 88.842
+            }
+          ]
+        },
+        "music": {
+          "asset_id": "music-background",
+          "volume": 0.085,
+          "fade_in_seconds": 2,
+          "fade_out_seconds": 3,
+          "ducking": {
+            "enabled": true,
+            "threshold_db": -6,
+            "reduction_db": -8,
+            "attack_ms": 200,
+            "release_ms": 500
+          }
+        },
+        "sfx": []
+      },
+      "subtitles": {
+        "enabled": true,
+        "style": "sentence",
+        "source": "subtitles-landscape",
+        "font": "Inter",
+        "font_size": 42,
+        "color": "#FFFFFF",
+        "outline_color": "#000000",
+        "background": "#08080FCC",
+        "position": "bottom-center",
+        "max_words_per_line": 7
+      },
+      "music": {
+        "asset_id": "music-background",
+        "volume": 0.085,
+        "ducking": true,
+        "fade_in_seconds": 2,
+        "fade_out_seconds": 3
+      },
+      "transitions": [
+        {
+          "type": "cross-dissolve",
+          "at_seconds": 7.402,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "fade",
+          "at_seconds": 16.982,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "cross-dissolve",
+          "at_seconds": 26.923,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "fade",
+          "at_seconds": 36.068,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "cross-dissolve",
+          "at_seconds": 48.504,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "fade",
+          "at_seconds": 57.428,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "cross-dissolve",
+          "at_seconds": 69.798,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "fade",
+          "at_seconds": 78.729,
+          "duration_seconds": 0.4
+        }
+      ],
+      "slideshow_risk_score": {
+        "average": 0.17,
+        "verdict": "strong"
+      },
+      "metadata": {
+        "project_slug": "last-rev-acord-form-processing",
+        "final_duration_seconds": 89.442,
+        "render_targets": [
+          {
+            "id": "landscape",
+            "width": 1920,
+            "height": 1080,
+            "output": "renders/landscape.mp4"
+          },
+          {
+            "id": "square",
+            "width": 1080,
+            "height": 1080,
+            "output": "renders/square.mp4"
+          },
+          {
+            "id": "vertical",
+            "width": 1080,
+            "height": 1920,
+            "output": "renders/vertical.mp4"
+          }
+        ],
+        "final_mix_asset_id": "final-mix",
+        "runtime_lock": "Matches proposal_packet.production_plan.render_runtime; no runtime swap."
+      }
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "metadata": {
+    "render_runtime": "hyperframes"
+  }
+}

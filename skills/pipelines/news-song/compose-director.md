@@ -1,8 +1,8 @@
 # News-Song — Compose Director
 
 Materialize the workspace, lint, validate, render. Same pattern as
-music-video compose-director with added news-scene + date-card composition
-elements.
+music-video compose-director with added PS2 news-scene source flyouts,
+date-card composition elements, and no lyric captions by default.
 
 ## Workflow
 
@@ -12,6 +12,7 @@ elements.
    - `<scene-image>.png` and `<scene-clip>.mp4` (lyric-art assets)
    - `<story-screenshot>.jpg` (news scene captures)
    - `transcript.json`, `groups.json`, `audio_energy.json`
+   - source flyout timing data derived from edit_decisions
 
 2. **Lint:** `npx hyperframes lint .` — must pass with 0 errors.
 
@@ -28,50 +29,60 @@ Same as music-video composition, with two additions:
 ```html
 <div class="scene news-scene" id="scn-4">
   <img src="story-001.jpg" class="scene-img news-img" alt="">
-  <div class="lower-third" id="lt-1">
-    <div class="lt-tab">TechCrunch</div>
-    <div class="lt-headline">
-      <div class="lt-title">Anthropic launches Claude 4.7</div>
-      <div class="lt-date">May 7</div>
+  <div class="source-flyout" id="sf-1">
+    <div class="sf-publisher">TechCrunch</div>
+    <div class="sf-headline">
+      <div class="sf-title">Anthropic launches Claude 4.7</div>
+      <div class="sf-date">May 7</div>
     </div>
   </div>
 </div>
 ```
 
-CSS for lower-third (lifted from news-broadcast playbook conventions):
+CSS for source flyout:
 
 ```css
-.lower-third {
-  position: absolute; left: 40px; right: 40px; bottom: 80px;
-  height: 130px; z-index: 11; pointer-events: none;
-  display: flex; transform: translateY(150px); opacity: 0;
+.source-flyout {
+  position: absolute; right: 44px; bottom: 70px;
+  width: 720px; min-height: 124px; z-index: 12; pointer-events: none;
+  display: grid; grid-template-columns: 190px 1fr;
+  transform: translate(120px, 24px) skewX(-2deg); opacity: 0;
+  filter: drop-shadow(0 0 20px rgba(0, 214, 201, 0.25));
 }
-.lt-tab {
-  background: #D72831; color: #FFFFFF;
-  padding: 24px 32px; font-family: 'Inter', sans-serif;
-  font-weight: 800; font-size: 36px; letter-spacing: -0.02em;
+.sf-publisher {
+  background: #FF5A2F; color: #080A0E;
+  padding: 18px 20px; font-family: 'Rajdhani', sans-serif;
+  font-weight: 800; font-size: 34px; letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
-.lt-headline {
-  flex: 1; background: #1A1F2E; color: #F5F5F5;
-  padding: 18px 28px; display: flex; flex-direction: column; justify-content: center;
+.sf-headline {
+  background: rgba(8, 10, 14, 0.92); color: #E8E2D4;
+  border: 1px solid #00D6C9;
+  padding: 16px 24px; display: flex; flex-direction: column; justify-content: center;
 }
-.lt-title { font-family: 'Inter'; font-weight: 700; font-size: 38px; line-height: 1.1; }
-.lt-date  { font-family: 'Inter'; font-weight: 500; font-size: 26px; color: #7A8294; margin-top: 6px; }
+.sf-title { font-family: 'Inter'; font-weight: 760; font-size: 34px; line-height: 1.08; }
+.sf-date  { font-family: 'Inter'; font-weight: 600; font-size: 24px; color: #D6B45A; margin-top: 7px; }
 ```
 
-GSAP timeline for each lower-third:
+GSAP timeline for each source flyout:
 
 ```js
-tl.fromTo('#lt-' + i,
-  { y: 150, opacity: 0 },
-  { y: 0, opacity: 1, duration: 0.3, ease: 'power3.out' },
-  scene.lower_third.slide_up_at
+tl.fromTo('#sf-' + i,
+  { x: 120, y: 24, opacity: 0, skewX: -2 },
+  { x: 0, y: 0, opacity: 1, skewX: 0, duration: 0.18, ease: 'back.out(1.4)' },
+  flyout.fly_in_at
 );
-tl.to('#lt-' + i,
-  { y: 150, opacity: 0, duration: 0.25, ease: 'power3.in' },
-  scene.lower_third.slide_down_at
+tl.to('#sf-' + i,
+  { x: 90, opacity: 0, duration: 0.16, ease: 'power3.in' },
+  flyout.fly_out_at
 );
 ```
+
+### Caption handling
+
+When `edit_decisions.subtitles.enabled` is false, do not render lyric captions
+or caption DOM at all. Keep transcript/groups JSON in the workspace for audit
+and timing, but the visual sample must be caption-free.
 
 ### Date-card / credit-card rendering
 
@@ -82,15 +93,16 @@ similar to music-video's intro title overlay.
 
 Extract spot frames at:
 - `1.5` — date card visible
-- First news scene mid-point — lower-third visible, screenshot legible
-- Major beat drop — caption + white-flash
-- Second news scene — lower-third format consistent with first
+- First news scene mid-point — source flyout visible, screenshot legible
+- Major beat drop — PS2 transition/flash visible and no lyric caption if disabled
+- Second news scene — source flyout format consistent with first
 - `<duration - 1.5>` — credit card visible
 
 Verify:
-- Lower-third banner renders identically across all news scenes
+- Source flyout card renders consistently across all news scenes
 - Publisher names match capture_manifest
 - Headlines are readable at 1080×1920 mobile
+- No lyric captions appear when `caption_mode: none`
 - No URL bars / scrollbars / cookie banners visible (unless capture flagged
   them — then the script handled the attribution)
 - Date card date matches brief.episode_date

@@ -128,8 +128,11 @@ const calculateMetadata: CalculateMetadataFunction<ExplainerProps> = async ({
     return { durationInFrames: 30 * 60 };
   }
   const lastEnd = Math.max(...cuts.map((c) => c.out_seconds || 0));
-  // Add 1 second padding for final fade
-  return { durationInFrames: Math.ceil((lastEnd + 1) * 30) };
+  const finalPaddingSeconds =
+    typeof props.finalPaddingSeconds === "number"
+      ? Math.max(0, props.finalPaddingSeconds)
+      : 1;
+  return { durationInFrames: Math.ceil((lastEnd + finalPaddingSeconds) * 30) };
 };
 
 export const Root: React.FC = () => {

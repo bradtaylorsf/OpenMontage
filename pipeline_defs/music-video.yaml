@@ -131,6 +131,8 @@ stages:
     human_approval_default: true
     review_focus:
       - Every lyric phrase has start/end times from whisper word timestamps
+      - Concept beats extracted independently of sentence boundaries (one sentence may contain multiple concepts)
+      - Instrumental/no-vocal spans identified for concept b-roll coverage
       - Per-section accent color assigned (one color per character/concept)
       - Beat-drop hype tags named after concepts (e.g. RAG, AGENTIC SEARCH, GRAPH DB) — NOT generic VERSE 1/2/3
       - Caption groups respect rapid-fire pacing (1-3 word groups for sub-1.5s lines)
@@ -154,13 +156,17 @@ stages:
     human_approval_default: true
     review_focus:
       - Scene cuts hit on whisper-detected vocal boundaries / beat drops
+      - Every scene maps to exactly one primary concept beat or one instrumental b-roll angle
+      - No scene is longer than 5.0 seconds; split longer ideas into fast-cut variants
+      - Instrumental/no-vocal spans use b-roll style clips depicting the song's main concept from different angles
       - Recurring character usage references characters/<series>/<char>/character_sheet.md verbatim block
       - Hero scenes flagged for optional Kling image-to-video animation
-      - Long holds (>5 sec) split into multiple cuts of same image with different framing
+      - Long holds (approaching 5 sec) split into multiple cuts of same image/concept with different framing
       - Caption-safe area (bottom 30%, top 10%) preserved in every scene composition
     success_criteria:
       - Schema-valid scene_plan artifact
       - Every scene has start/end times aligned to script.caption_groups
+      - max(scene.end_seconds - scene.start_seconds) <= 5.0
 
   # ── Assets — Imagen images + (optional) Kling clips ──
   - name: assets
@@ -184,6 +190,7 @@ stages:
       - Per-character verbatim description block reused identically in every prompt featuring that character
       - NO hex codes / color spec text in Imagen prompts (model renders them as labels)
       - Caption-safe areas explicitly stated in every Imagen prompt
+      - Instrumental b-roll scenes have distinct camera-angle / framing prompts, not duplicate still holds
       - Hero scenes (>2 sec, high impact) optionally animated via Kling v2.1 Pro on Higgsfield
       - Image hosting path documented (catbox.moe for ad-hoc, durable host for production scale)
       - Cost stays within proposal budget; cost reconciled in asset_manifest

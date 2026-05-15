@@ -1,0 +1,551 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-subcontractor-bid-extraction",
+  "pipeline_type": "animated-explainer",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-05-13T01:25:40.717721+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "Subcontractor Bid Package Extraction - Narrative Revision",
+      "total_duration_seconds": 90,
+      "sections": [
+        {
+          "id": "s1",
+          "label": "Bid Day",
+          "text": "Picture bid day. A number you need is buried in a PDF, an email, and a Procore folder. The clock is moving.",
+          "start_seconds": 0,
+          "end_seconds": 8,
+          "speaker_directions": "Open like a calm conversation with an estimating leader. Let 'bid day' and 'clock is moving' land with space.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Hero scene shows the viewer as the hero: one urgent bid question in the visual center, with PDF, email, and Procore source chips orbiting lightly around it.",
+              "timestamp_seconds": 0.5
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "Procore",
+              "phonetic": "PRO-core"
+            }
+          ],
+          "source_ref": "User revision notes; source-material/01-page-copy.md hero and workflow inputs"
+        },
+        {
+          "id": "s2",
+          "label": "The Stakes",
+          "text": "Your team can send it offshore or key it in by hand. Either way, it can cost $400 to $2,500 per bid and take three to six days.",
+          "start_seconds": 8,
+          "end_seconds": 20,
+          "speaker_directions": "Plain-spoken, not alarmist. Phrase it like a shared problem the buyer already knows.",
+          "enhancement_cues": [
+            {
+              "type": "stat_card",
+              "description": "Pain stats fly in one after another as a centered vertical stack: $400-$2,500 per bid, 3-6 days, $15-$30/hr. Keep the stack centered and inside glass panels.",
+              "timestamp_seconds": 8.5
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "source-material/05-migration-script.ts cost, time, and hourly-rate ranges"
+        },
+        {
+          "id": "s3",
+          "label": "The Guide",
+          "text": "That is the problem. The work matters. The wait does not. Last Rev acts like the guide beside your estimating team, not a replacement for it.",
+          "start_seconds": 20,
+          "end_seconds": 30,
+          "speaker_directions": "Shift from tension to relief. Make 'not a replacement' clear and steady.",
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Guide beat with two balanced cards: 'Your team stays in control' and 'Last Rev takes volume off the queue.'",
+              "timestamp_seconds": 21
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "decisions-locked.md BPO displacement framing; source-material/02-positioning-and-hedges.md"
+        },
+        {
+          "id": "s4",
+          "label": "Onboarding",
+          "text": "First, we sit with your team. We learn your bid forms, CSI divisions, edge cases, and what a clean leveling sheet should look like for you.",
+          "start_seconds": 30,
+          "end_seconds": 42,
+          "speaker_directions": "Warm and specific. This should feel collaborative, not like software being dropped over the wall.",
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Intermediate onboarding slide: team rules, bid-form fields, CSI division map, exception examples, and target leveling sheet appear around a central 'your rules' hub.",
+              "timestamp_seconds": 30.5
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "CSI",
+              "phonetic": "see ess eye"
+            }
+          ],
+          "source_ref": "User revision notes; source-material/01-page-copy.md process and source-material/02-positioning-and-hedges.md confidence threshold"
+        },
+        {
+          "id": "s5",
+          "label": "Workflow",
+          "text": "Then the workflow starts where bids already live: PDFs, email, Procore, Box, or SharePoint. It reads scope, exclusions, qualifications, alternates, and unit-price details.",
+          "start_seconds": 42,
+          "end_seconds": 54,
+          "speaker_directions": "Keep this moving, but make it sound like a natural explanation, not a checklist.",
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Input, Analysis, Output flow sits lower and more centered on the canvas. The columns enter from bottom-mid frame rather than hugging the top edge.",
+              "timestamp_seconds": 42.5
+            },
+            {
+              "type": "animation",
+              "description": "System-of-record pill cycles through Procore, Bluebeam, Sage Estimating, ProEst, On-Screen Takeoff, PlanSwift, and Excel without competing with the captions.",
+              "timestamp_seconds": 50
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "Procore",
+              "phonetic": "PRO-core"
+            },
+            {
+              "word": "Bluebeam",
+              "phonetic": "BLUE-beem"
+            },
+            {
+              "word": "ProEst",
+              "phonetic": "pro-EST"
+            },
+            {
+              "word": "PlanSwift",
+              "phonetic": "PLAN-swift"
+            }
+          ],
+          "source_ref": "source-material/01-page-copy.md flow section; research_brief named entity verification"
+        },
+        {
+          "id": "s6",
+          "label": "Why Audit Matters",
+          "text": "The output is not a black box. Every line keeps its receipt: source bid, model version, prompt, and confidence score, so your team can trace why a number changed.",
+          "start_seconds": 54,
+          "end_seconds": 66,
+          "speaker_directions": "This is the explanation of why audit logs matter. Slow down slightly on 'not a black box.'",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "A changed line item is selected, then traced back through receipt chips: source bid, model version, prompt, confidence score. Add a plain-language label: 'You can prove why it changed.'",
+              "timestamp_seconds": 55
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "source-material/01-page-copy.md audit log section"
+        },
+        {
+          "id": "s7",
+          "label": "Trust Curve",
+          "text": "You start with tight guardrails. Anything below your confidence threshold goes to a human exception queue. As trust builds, AI handles 60 to 85 percent of volume.",
+          "start_seconds": 66,
+          "end_seconds": 78,
+          "speaker_directions": "Sound reassuring. This is the trust-building curve, not a brag about automation.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Trust curve scene: start-small slider moves from pilot to more delegated volume. Human exception queue stays visible the whole time.",
+              "timestamp_seconds": 66.5
+            },
+            {
+              "type": "stat_card",
+              "description": "Separate beat: 'AI handles 60-85%' appears only after the guardrails and human queue are established.",
+              "timestamp_seconds": 72
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "source-material/02-positioning-and-hedges.md mandatory trust beat"
+        },
+        {
+          "id": "s8",
+          "label": "Human Exceptions",
+          "text": "That volume comes off the BPO line. Your team handles exceptions only.",
+          "start_seconds": 78,
+          "end_seconds": 82,
+          "speaker_directions": "Give this its own clean emphasis. It must land as a standalone beat.",
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Standalone trust beat: 'Your team handles exceptions only.' Show BPO line volume moving down, not people disappearing.",
+              "timestamp_seconds": 78.3
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "BPO",
+              "phonetic": "bee pee oh"
+            }
+          ],
+          "source_ref": "decisions-locked.md trust beat; source-material/02-positioning-and-hedges.md"
+        },
+        {
+          "id": "s9",
+          "label": "CTA",
+          "text": "Start small. We build around your rules. You can be live in as little as two weeks. Talk to Last Rev today.",
+          "start_seconds": 82,
+          "end_seconds": 90,
+          "speaker_directions": "Close with invitation, not pressure. Make 'Start small' feel like the low-risk next step.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "CTA ladder: start small, pilot around your rules, working workflow, Talk to Last Rev today. Keep the CTA centered vertically with the URL below.",
+              "timestamp_seconds": 83.3
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "User revision notes for two-week onboarding claim; source-material/01-page-copy.md CTA"
+        }
+      ],
+      "metadata": {
+        "revision_reason": "User requested a more conversational, narrative-driven StoryBrand-style arc with clearer guide/hero framing and less bullet-point delivery.",
+        "word_count_estimate": 214,
+        "storybrand_mapping": {
+          "character": "VP of Preconstruction or estimating leader trying to level bids under time pressure",
+          "problem": "Bid data is spread across PDFs, email, and systems while manual or offshore processing costs money and days",
+          "guide": "Last Rev works beside the estimating team and takes volume off the queue",
+          "plan": "Embed with the team, learn rules, then run the extraction workflow with audit trails and human exceptions",
+          "success": "Bid leveling moves toward hours while the team handles judgment and exceptions",
+          "failure_to_avoid": "Waiting days for manual leveling during bid season"
+        },
+        "new_user_supplied_claims_pending_confirmation": [
+          "You can be live in as little as two weeks."
+        ]
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "last-rev-subcontractor-bid-extraction",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.98,
+              "reason": "The brief is topic-driven, motion-graphics-led, and has no source footage dependency."
+            },
+            {
+              "option_id": "screen-demo",
+              "label": "screen-demo",
+              "score": 0.25,
+              "reason": "The workflow is being explained rather than captured from a live UI.",
+              "rejected_because": "Wrong primary medium for this run."
+            }
+          ],
+          "selected": "animated-explainer",
+          "reason": "The project is a generated workflow explainer with narration, kinetic typography, captions, music, and three aspect-ratio renders.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Creative angle",
+          "options_considered": [
+            {
+              "option_id": "concept-a",
+              "label": "Six hours, not six days",
+              "score": 0.96,
+              "reason": "Leads with the cycle-time pain and gives the BPO displacement trust beat its own scene."
+            },
+            {
+              "option_id": "concept-b",
+              "label": "The hidden BPO line item",
+              "score": 0.76,
+              "reason": "Strong for CFO-facing cost ads, but weaker for landing-page trust and human exception framing.",
+              "rejected_because": "Not the best master narrative for this run."
+            },
+            {
+              "option_id": "concept-c",
+              "label": "The bid-season queue relief",
+              "score": 0.68,
+              "reason": "Emotionally sharp during bid season, but less evergreen for the landing page hero.",
+              "rejected_because": "Too seasonal for the primary master cut."
+            }
+          ],
+          "selected": "concept-a",
+          "reason": "The user approved the recommended package: Concept A with the six-scene structure from the source script draft.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.95,
+              "reason": "Best fit for CSS radial glows, HTML kinetic typography, GSAP timing, and responsive layouts across 16:9, 1:1, and 9:16."
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.82,
+              "reason": "Strong for React scene components and caption burn, but less natural for the Last Rev CSS glow system.",
+              "rejected_because": "User chose HyperFrames after both runtimes were presented."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.22,
+              "reason": "Available for encoding, trimming, and post-processing, but not a suitable primary runtime for a motion-led kinetic typography piece.",
+              "rejected_because": "Would downgrade the approved visual approach."
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "The user approved HyperFrames for the ambient-motion aesthetic and responsive kinetic typography.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Style playbook",
+          "options_considered": [
+            {
+              "option_id": "last-rev-workflow",
+              "label": "last-rev-workflow",
+              "score": 0.96,
+              "reason": "Project-specific playbook with Last Rev palette, typography, brand chip, caption styling, and five-glow ambient background."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "flat-motion-graphics",
+              "score": 0.72,
+              "reason": "Closest preset, but it does not fully encode the Last Rev brand or ambient-motion requirement.",
+              "rejected_because": "Custom project playbook is already installed and more precise."
+            }
+          ],
+          "selected": "last-rev-workflow",
+          "reason": "The user approved the recommended package, and the custom playbook is the best match for the locked brand guide.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-generated",
+              "label": "ElevenLabs generated ambient instrumental",
+              "score": 0.92,
+              "reason": "Music generation is available and can target slow ambient instrumental with no vocals or strong drums."
+            },
+            {
+              "option_id": "music-library-existing",
+              "label": "Existing music_library tracks",
+              "score": 0.28,
+              "reason": "Three tracks were found, but they are song or news/music-video oriented and do not match the quiet ambient direction.",
+              "rejected_because": "Poor fit for the required Last Rev VO bed."
+            },
+            {
+              "option_id": "no-music",
+              "label": "Proceed without music",
+              "score": 0.05,
+              "reason": "The production spec requires music unless escalated.",
+              "rejected_because": "Would violate the approved audio approach."
+            }
+          ],
+          "selected": "elevenlabs-generated",
+          "reason": "The user approved generated ElevenLabs ambient music.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration provider",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-tts",
+              "label": "ElevenLabs TTS",
+              "score": 0.9,
+              "reason": "Available and best fit for calm, natural, senior-operator narration."
+            },
+            {
+              "option_id": "openai-tts",
+              "label": "OpenAI TTS",
+              "score": 0.75,
+              "reason": "Available fallback with good quality, but less aligned with the brief's suggested voices.",
+              "rejected_because": "User approved the recommended package with ElevenLabs."
+            },
+            {
+              "option_id": "google-tts",
+              "label": "Google TTS",
+              "score": 0.68,
+              "reason": "Available and reliable, but not the preferred quality path for this English brand narration.",
+              "rejected_because": "ElevenLabs is available and better suited to this VO tone."
+            }
+          ],
+          "selected": "elevenlabs-tts",
+          "reason": "Use ElevenLabs for calm authority and a conversational pace around 150 wpm.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative grammar",
+          "options_considered": [
+            {
+              "option_id": "explainer-data",
+              "label": "explainer-data",
+              "score": 0.9,
+              "reason": "Best match for stat cards, comparison beats, process diagrams, and workflow-native captions."
+            },
+            {
+              "option_id": "product-reveal",
+              "label": "product-reveal",
+              "score": 0.52,
+              "reason": "Could support a landing-page-like reveal, but the approved narrative is a workflow explanation.",
+              "rejected_because": "Less precise for process and BPO economics."
+            }
+          ],
+          "selected": "explainer-data",
+          "reason": "The video is a data-backed workflow explainer with pain stats, system-of-record names, a five-step process, and trust math.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Ambient background motion",
+          "options_considered": [
+            {
+              "option_id": "five-glow-drift",
+              "label": "Five-glow ambient drift",
+              "score": 0.97,
+              "reason": "Matches the ambient-background spec and Last Rev brand guide exactly."
+            },
+            {
+              "option_id": "static-background",
+              "label": "Static dark background",
+              "score": 0.0,
+              "reason": "Would read as a slide deck and violate the hard ambient-motion requirement.",
+              "rejected_because": "Contract violation."
+            }
+          ],
+          "selected": "five-glow-drift",
+          "reason": "Every scene must include continuous ambient background motion behind the foreground.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.97
+        },
+        {
+          "decision_id": "d-009",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Flow narration timing fit",
+          "options_considered": [
+            {
+              "option_id": "extend-flow",
+              "label": "Extend Flow scene to fit original 24.1s narration",
+              "score": 0.1,
+              "reason": "Would make the Flow scene exceed the production spec hard max of 20 seconds.",
+              "rejected_because": "Production spec violation."
+            },
+            {
+              "option_id": "time-compress-audio",
+              "label": "Compress original Flow audio to 19s",
+              "score": 0.45,
+              "reason": "Would preserve every spoken word but risks rushed, unnatural voice quality.",
+              "rejected_because": "Lower audio quality than a concise rewrite."
+            },
+            {
+              "option_id": "concise-flow-vo",
+              "label": "Shorten Flow VO and keep full system list onscreen",
+              "score": 0.88,
+              "reason": "Keeps the workflow logic spoken, keeps industry-native system names visible in the green pill, and fits the approved 19s scene."
+            }
+          ],
+          "selected": "concise-flow-vo",
+          "reason": "The selected Flow VO fits at 17.5s while the full system-of-record list remains onscreen in the approved scene plan.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.88
+        },
+        {
+          "decision_id": "d-010",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Narrative revision strategy",
+          "options_considered": [
+            {
+              "option_id": "keep-workflow-list",
+              "label": "Keep workflow-led bullet structure",
+              "score": 0.2,
+              "reason": "Would preserve the first cut structure but keeps the delivery feeling like bullet points.",
+              "rejected_because": "The user requested a more conversational hero's journey and StoryBrand-style narrative."
+            },
+            {
+              "option_id": "literal-two-voice-dialogue",
+              "label": "Literal two-voice conversation",
+              "score": 0.55,
+              "reason": "Could make the piece feel more conversational.",
+              "rejected_because": "It would require a new casting choice and may distract from the approved single-voice workflow demo format."
+            },
+            {
+              "option_id": "storybrand-guide-arc",
+              "label": "StoryBrand guide and hero arc",
+              "score": 0.94,
+              "reason": "Makes the estimating leader the hero, positions Last Rev as the guide, adds onboarding and trust-building beats, and keeps the approved single-voice production path."
+            }
+          ],
+          "selected": "storybrand-guide-arc",
+          "reason": "The user asked for a conversation-driven narrative with hero's journey structure, less bullet-list delivery, clearer trust-building, onboarding context, and more balanced spatial composition.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.94
+        }
+      ]
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "review": {
+    "status": "approved",
+    "summary": "User approved revised narrative script and two-week line."
+  },
+  "cost_snapshot": {
+    "revision_generation_cost_usd": 0.0,
+    "note": "User approved revised script and scene plan before paid regeneration."
+  },
+  "metadata": {
+    "revision": "storybrand_narrative_v2",
+    "approved_by_user": true
+  }
+}

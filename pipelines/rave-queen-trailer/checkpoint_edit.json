@@ -1,0 +1,422 @@
+{
+  "version": "1.0",
+  "project_id": "rave-queen-trailer",
+  "pipeline_type": "animation",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-05-14T05:56:21.541Z",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "renderer_family": "animation-first",
+      "cuts": [
+        {
+          "id": "v4-01-domestic-exile",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/01_v4-01-domestic-exile_kling3_std_5s.mp4",
+          "in_seconds": 0,
+          "out_seconds": 5,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Opening hold stays at the 5s cap for readable setup. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-02-shay-shelter",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/02_v4-02-shay-shelter_kling3_std_5s.mp4",
+          "in_seconds": 5,
+          "out_seconds": 8.8,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Covers Shay giving Alev a couch and the start of the domestic support beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-03-chosen-family",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/03_v4-03-chosen-family_kling3_std_5s.mp4",
+          "in_seconds": 8.8,
+          "out_seconds": 10.8,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Replaces the coffee-cup closeup; keeps the family feeling without the cup image. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-04-rooftops",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/04_v4-04-rooftops_kling3_std_5s.mp4",
+          "in_seconds": 10.8,
+          "out_seconds": 13.2,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Rooftop/party energy begins on the parties cue and holds longer than v3. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-05-impossible-people",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/05_v4-05-impossible-people_kling3_std_5s.mp4",
+          "in_seconds": 13.2,
+          "out_seconds": 15.8,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "The impossible people arrive slightly before the line so the viewer can settle into the ensemble. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-06-burak-levent-split",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/06_v4-06-burak-levent-split_kling3_std_5s.mp4",
+          "in_seconds": 15.8,
+          "out_seconds": 19.38,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Keeps the approved Burak/Levent split timing. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-07-sarah-worlds",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/07_v4-07-sarah-worlds_kling3_std_5s.mp4",
+          "in_seconds": 19.38,
+          "out_seconds": 22.34,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Sarah stays on her worlds cue. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-08-vanessa-love",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/08_v4-08-vanessa-love_kling3_std_5s.mp4",
+          "in_seconds": 22.34,
+          "out_seconds": 26.06,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Vanessa holds long enough for the love/citizenship drama undertone. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-09-scott-question",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/09_v4-09-scott-question_kling3_std_5s.mp4",
+          "in_seconds": 26.06,
+          "out_seconds": 28.4,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Scott entrance beat now has enough room for video motion. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-10-scott-owned-ending",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/10_v4-10-scott-owned-ending_kling3_std_5s.mp4",
+          "in_seconds": 28.4,
+          "out_seconds": 31.94,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Scott owns the ending cue. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-11-scott-untouchable",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/11_v4-11-scott-untouchable_kling3_std_5s.mp4",
+          "in_seconds": 31.94,
+          "out_seconds": 35.4,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Beautiful/precise/untouchable stays distinct. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-12-danger-intelligent",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/12_v4-12-danger-intelligent_kling3_std_5s.mp4",
+          "in_seconds": 35.4,
+          "out_seconds": 39.16,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Danger feels intelligent beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-13-dreamer-promise",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/13_v4-13-dreamer-promise_kling3_std_5s.mp4",
+          "in_seconds": 39.16,
+          "out_seconds": 42.1,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Dreamer promise beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-14-not-quite-tech-fantasy",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/14_v4-14-not-quite-tech-fantasy_kling3_std_5s.mp4",
+          "in_seconds": 42.1,
+          "out_seconds": 45.6,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Combines technology and fantasy to avoid sub-2s micro-cuts. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-15-in-between-everyone-in",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/15_v4-15-in-between-everyone-in_kling3_std_5s.mp4",
+          "in_seconds": 45.6,
+          "out_seconds": 48.98,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Combines “something in between” and “everyone wanted in” into one video-ready hold. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-16-different-inside-it",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/16_v4-16-different-inside-it_kling3_std_5s.mp4",
+          "in_seconds": 48.98,
+          "out_seconds": 52.36,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Everyone sees something different. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-17-power-escape-status-salvation",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/17_v4-17-power-escape-status-salvation_kling3_std_5s.mp4",
+          "in_seconds": 52.36,
+          "out_seconds": 56.56,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Four-desire montage beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-18-desire-currency",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/18_v4-18-desire-currency_kling3_std_5s.mp4",
+          "in_seconds": 56.56,
+          "out_seconds": 60.86,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "San Francisco turns desire into currency. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-19-underground-neon-nights",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/19_v4-19-underground-neon-nights_kling3_std_5s.mp4",
+          "in_seconds": 60.86,
+          "out_seconds": 65.5,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Underground clubs, crypto money, and curated intimacy start as one longer night-world hold. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-20-alev-notices",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/20_v4-20-alev-notices_kling3_std_5s.mp4",
+          "in_seconds": 65.5,
+          "out_seconds": 70.5,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Alev begins to notice; uses the full 5s cap for a slower realization beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-21-repeating-performance",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/21_v4-21-repeating-performance_kling3_std_5s.mp4",
+          "in_seconds": 70.5,
+          "out_seconds": 75.3,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "The repeating feeling and performance combine into one hold. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-22-charm-lie-faces",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/22_v4-22-charm-lie-faces_kling3_std_5s.mp4",
+          "in_seconds": 75.3,
+          "out_seconds": 79.78,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Charm and lie/faces are merged to reduce fast cutting. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-23-trust-understood",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/23_v4-23-trust-understood_kling3_std_5s.mp4",
+          "in_seconds": 79.78,
+          "out_seconds": 84.4,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Trust becoming expensive. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-24-mirror-truth",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/24_v4-24-mirror-truth_kling3_std_5s.mp4",
+          "in_seconds": 84.4,
+          "out_seconds": 87.44,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Mirror truth bridge keeps the trust line from lingering on one frame too long. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-25-city-music-different",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/25_v4-25-city-music-different_kling3_std_5s.mp4",
+          "in_seconds": 87.44,
+          "out_seconds": 91.94,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Combines the colder city and changed music into a slower atmosphere beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-26-closest-know-more",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/26_v4-26-closest-know-more_kling3_std_5s.mp4",
+          "in_seconds": 91.94,
+          "out_seconds": 95.78,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Closest people may know more. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-27-romance-scam",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/27_v4-27-romance-scam_kling3_std_5s.mp4",
+          "in_seconds": 95.78,
+          "out_seconds": 100.35,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Romance/scam fracture. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-28-stage-system",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/28_v4-28-stage-system_kling3_std_5s.mp4",
+          "in_seconds": 100.35,
+          "out_seconds": 104.8,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Stage, seduction, system. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-29-inside-it-all",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/29_v4-29-inside-it-all_kling3_std_5s.mp4",
+          "in_seconds": 104.8,
+          "out_seconds": 109.08,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Replaces the repeated final Alev/noir frame in the 1:45 area. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-30-victim-question",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/30_v4-30-victim-question_kling3_std_5s.mp4",
+          "in_seconds": 109.08,
+          "out_seconds": 111.72,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Second replacement for the repeated final Alev/noir frame before the title. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-31-waking-up",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/31_v4-31-waking-up_kling3_std_5s.mp4",
+          "in_seconds": 111.72,
+          "out_seconds": 114.82,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Waking up reclamation beat. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        },
+        {
+          "id": "v4-32-title-breath",
+          "source": "rave-queen-trailer/video/higgsfield-kling3-std-v1/32_v4-32-title-breath_kling3_std_5s.mp4",
+          "in_seconds": 114.82,
+          "out_seconds": 118.375,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0,
+          "reason": "Final title can still use the Alev/noir frame after the lead-in has changed. Replaced still/Remotion motion with Higgsfield Kling v3.0 std silent image-to-video clip."
+        }
+      ],
+      "audio": {
+        "narration": {
+          "segments": [
+            {
+              "asset_id": "rave_queen_exact_vo_deep_trailer_v1",
+              "start_seconds": 0,
+              "end_seconds": 118.4
+            }
+          ]
+        },
+        "music": {
+          "asset_id": "rave_queen_comic_noir_elevenlabs_music_deep_trailer_105s",
+          "volume": 0.075,
+          "fade_in_seconds": 1.5,
+          "fade_out_seconds": 5,
+          "ducking": true
+        }
+      },
+      "slideshow_risk_score": {
+        "average": 0.1,
+        "verdict": "strong"
+      },
+      "metadata": {
+        "project_id": "rave-queen-trailer",
+        "version": "exact-vo-higgsfield-kling3-v1",
+        "source_props": "/Users/bradtaylor/Documents/GitHub/OpenMontage/remotion-composer/public/demo-props/rave-queen-exact-vo-higgsfield-kling3-v1.json",
+        "previous_edit_decisions": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_selected_v4_soft_video_slots_edit_decisions.json",
+        "timing_policy": "Preserve approved v4 VO-aligned timings; replace each still/anime scene with a generated silent video clip; Remotion cuts each 5s generated clip to the approved slot duration.",
+        "visual_slot_count": 32,
+        "max_visual_slot_seconds": 5,
+        "min_visual_slot_seconds": 2,
+        "clips_generated": 32,
+        "created_at": "2026-05-14T05:55:14.091Z"
+      }
+    }
+  },
+  "style_playbook": "comic-book-monochrome-neon-noir-no-gold",
+  "review": {
+    "status": "pass",
+    "notes": [
+      "Preserved approved v4 timing and replaced each visual slot with the matching generated video clip.",
+      "All slots remain <= 5 seconds; Remotion trims each 5s generated clip to the approved VO-aligned duration."
+    ]
+  },
+  "cost_snapshot": {
+    "stage_cost_usd": 0,
+    "total_cost_usd": 0
+  },
+  "metadata": {
+    "edit_decisions_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_higgsfield_kling3_v1_edit_decisions.json",
+    "composition_props": "/Users/bradtaylor/Documents/GitHub/OpenMontage/remotion-composer/public/demo-props/rave-queen-exact-vo-higgsfield-kling3-v1.json"
+  }
+}

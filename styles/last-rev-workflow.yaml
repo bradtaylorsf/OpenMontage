@@ -1,0 +1,153 @@
+# Custom Playbook — "Last Rev Workflow"
+# ──────────────────────────────────────────────────
+# Approved reusable preset for Last Rev workflow demo videos.
+# See:
+#   skills/creative/last-rev-workflow-demo.md
+#   templates/last-rev-workflow-demo/preset.yaml
+#   scripts/create_last_rev_workflow_demo.py
+#
+# Derivative of flat-motion-graphics tuned to Last Rev's brand:
+# dark navy + amber-gradient accent, drifting glow background,
+# restrained typography, sound-off-first design with always-on captions.
+
+identity:
+  name: "Last Rev Workflow"
+  category: motion-graphics
+  mood: confident, precise, calm-authority
+  pace: moderate
+  best_for: "Last Rev workflow demo videos — landing-page hero + LinkedIn organic/paid. Document-ingest → AI → system-of-record narrative across construction, insurance, legal, healthcare, financial services, manufacturing, logistics."
+
+visual_language:
+  color_palette:
+    primary: ["#f59e0b", "#fbbf24"]            # Amber gradient (brand accent)
+    accent: ["#38bdf8", "#7c3aed", "#10b981"]  # Blue (Input), Violet (Analysis), Green (Output) — used ONLY in Flow scene
+    background: "#0a0e1a"
+    text: "#f8fafc"
+    muted: "#94a3b8"
+  composition: >
+    Center-anchored kinetic typography on a drifting amber/violet/blue glow
+    background. Foreground always reads first — background is the bed, not
+    the show. Brand chip pinned top-right of every scene at 40px from edges.
+    Caption pill bottom-of-frame on every scene, never absent.
+  texture: >
+    Five overlapping radial-gradient glow blobs with mix-blend-mode screen,
+    drifting on independent 36–44s cycles, never aligned. Faint white grid
+    texture (60×60 tile on 16:9/1:1, 40×40 on 9:16) at 4% opacity overlaying
+    the glows. No noise, no film grain, no decorative effects.
+
+typography:
+  headings:
+    font: "Inter"
+    weight: 800
+    tracking: "0"
+  body:
+    font: "Inter"
+    weight: 500
+    line_height: 1.35
+  code:
+    font: "JetBrains Mono"
+    weight: 500
+  stat_card:
+    font: "Inter"
+    weight: 800
+    size_multiplier: 5.0
+  scale_system: "perfect_fourth"
+  weight_matrix:
+    title: 800
+    heading: 700
+    body: 500
+    caption: 600
+
+motion:
+  transitions: [fade, scale-up-spring, cross-dissolve]
+  animation_style: >
+    Spring physics on foreground entrances (damping 14, mass 0.6,
+    stiffness 110). Stagger 6–14 frames between siblings. Fade-only exits
+    (12 frames). Number stats count up over ~20 frames — never type in.
+    Ambient background glow drifts continuously across all scenes
+    (sinusoidal modulation, 36–44s cycle period per blob, phases offset).
+  pacing_rules:
+    min_scene_hold_seconds: 6
+    max_scene_hold_seconds: 22
+    text_card_hold_seconds: 4
+    stat_card_hold_seconds: 4
+    transition_duration_seconds: 0.4
+  entrance: "spring scale-up from 0.96 with 18px slide-up; opacity 0→1 over 18 frames"
+  exit: "opacity 1→0 over 12 frames, no transform change"
+
+audio:
+  voice_style: "ElevenLabs River (SAz9YHcvj6GT2YYXdXww), eleven_v3; calm authority, conversational, mid-pitch, ~150 wpm, no vocal fry, no upspeak, avoid [clear] tag"
+  music_mood: "ElevenLabs Ambient Pulse; ambient instrumental, sustained synth pads, no drums above mezzo-piano, no vocals, 60–80 BPM"
+  music_volume: 0.085
+  sfx_style: "minimal — one subtle whoosh per transition, one ascending tone on confidence-badge reveal, one final tone on CTA"
+  ducking_threshold_db: -6
+
+asset_generation:
+  image_prompt_prefix: >
+    flat vector illustration, dark navy background, amber and violet
+    accents, minimalist, geometric shapes, no people, no construction
+    imagery,
+  image_negative_prompt: >
+    photorealistic, stock photo, hard hats, construction site, smiling
+    actors, drone footage, corporate cliche, watercolor, vintage, white
+    background, generic SaaS illustration
+  diagram_style: >
+    Glass-morphism cards with soft 1px borders in the column's accent
+    color (blue/violet/green). Inner background rgba(255,255,255,0.06)
+    with 8px backdrop blur. Rounded corners 8px. Subtle shadow glow
+    matching the card's accent color at 8% opacity.
+  consistency_anchors:
+    - "Amber (#f59e0b → #fbbf24 gradient) only on hero/CTA headlines and the brand chip"
+    - "Dark navy bg (#0a0e1a) under all scenes"
+    - "Five drifting glow blobs are present in every scene's background"
+    - "Brand chip top-right at 40px from edges, persistent across all scenes"
+    - "Caption pill bottom-of-frame in every scene"
+    - "Industry-native terms (Procore, Bluebeam, CSI division) spelled and capitalized exactly"
+    - "No emojis, no stock imagery, no decorative icons beyond inbox/search/shield-check/send/file-text"
+
+overlays:
+  stat_card:
+    bg: "rgba(255,255,255,0.06)"
+    border: "rgba(255,255,255,0.14)"
+    radius: 8
+    shadow: "0 8px 32px rgba(0,0,0,0.20)"
+  key_term:
+    bg: "rgba(245,158,11,0.12)"
+    text: "#fbbf24"
+    radius: 8
+  code_block:
+    bg: "#0a0e1a"
+    text: "#cbd5e1"
+    highlight: "#f59e0b"
+
+quality_rules:
+  - "Eighth-grade reading level on every caption line (verify against Hemingway grade 5–7)"
+  - "Maximum 17 characters per second on screen for captions"
+  - "Maximum 2 caption lines × 38 chars per line"
+  - "Minimum contrast 4.5:1 for all text (the caption pill backing handles this — never use unpilled text on the gradient bg)"
+  - "Maximum 4 colors on screen at once (dark bg + amber + 1 semantic flow color counts as 3)"
+  - "Every scene includes the brand chip top-right"
+  - "Every scene has ambient background motion (no static-bg frames)"
+  - "Main subject is centered or deliberately balanced in every scene — no top-heavy layouts"
+  - "All cards, chips, captions, and CTA buttons use 8px radii unless a pill shape is required"
+  - "Industry-native terms appear verbatim — never paraphrased to plain English"
+  - "BPO displacement framing on every relevant line — never 'AI replaces humans'"
+  - "Confidence claims always paired with the human-exception-queue hedge"
+  - "Use ElevenLabs River with Ambient Pulse music unless the user explicitly asks for a new approval package"
+  - "Normalize every narration section to mono 48k before concat; spot-check section joins for pitch or artifact changes"
+  - "Do not replace a full middle section to fix a tiny TTS artifact unless pitch, speed, loudness, and emotion match"
+  - "Sound-off legibility test passes — paraphrase the offer from muted playback within 8 seconds"
+  - "Industry-native term spellings verified: Procore, Bluebeam, Sage Estimating, ProEst, On-Screen Takeoff, PlanSwift, CSI MasterFormat"
+
+chart_palette:
+  - "#f59e0b"   # Amber primary
+  - "#38bdf8"   # Blue (Input)
+  - "#7c3aed"   # Violet (Analysis)
+  - "#10b981"   # Green (Output)
+  - "#f87171"   # Red (Pain costs only)
+  - "#94a3b8"   # Muted
+
+color_rules:
+  harmony_type: "split-complementary"
+  contrast_validation: true
+  colorblind_safe: true

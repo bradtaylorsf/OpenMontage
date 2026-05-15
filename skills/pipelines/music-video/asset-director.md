@@ -45,6 +45,23 @@ For every scene with `motion: kling-image-to-video`:
 all clips at once, then poll for completion in parallel. RAG Shelf Sprint
 animated 10 clips in ~2 min wall-clock by parallelizing.
 
+## Concept and instrumental b-roll coverage
+
+Every `metadata.concept_beats[]` entry from the script should have at least one
+visual asset through the scene plan. When a sentence contains multiple
+concepts, generate distinct visuals for each concept rather than one generic
+sentence image.
+
+For instrumental/no-vocal b-roll scenes:
+
+- Generate or animate distinct angles of the same main concept.
+- Vary shot language: establishing wide, dramatic low-angle, handheld tracking,
+  object insert, reaction shot, overhead/surveillance, macro detail.
+- Do not reuse one still as a long hold. Reuse is acceptable only when the
+  scene plan creates distinct fast cuts through crop/scale/framing changes.
+- Prefer Kling/Higgsfield motion for instrumental hero b-roll when budget
+  allows, because there are no vocals/captions competing for attention.
+
 ## Per-character consistency
 
 For each character that appears in multiple scenes, validate that the

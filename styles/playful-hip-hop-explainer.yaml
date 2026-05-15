@@ -12,7 +12,7 @@ visual_language:
     background: "#0B1020"        # deep navy-black
     text: "#F5F2E8"              # warm off-white
     muted: "#0F1423"             # semi-opaque pill background base (used as rgba(15,20,35,0.85) at runtime)
-  composition: "edge-to-edge characters mid-frame, captions in lower-third pill, big display tags top-or-mid for beat drops, subject typically centered or lower-center for vertical 9:16 framing"
+  composition: "edge-to-edge characters mid-frame, captions in lower-third pill, big display tags top-or-mid for beat drops, subject typically centered or lower-center for vertical 9:16 framing. Each concept beat gets its own visual clip or camera angle; one sentence may split into multiple concepts."
   texture: "flat 2D cartoon, clean black linework, vibrant flat colors, no gradients on characters (gradients only allowed on textured backgrounds)"
 
 typography:
@@ -71,6 +71,9 @@ overlays:
 quality_rules:
   - "Vertical 9:16 only (1080x1920). All compositions must use this aspect."
   - "Captions snap to whisper word timestamps; no guessed timing."
+  - "Scene duration hard cap: no visual scene may run longer than 5.0 seconds"
+  - "Concept beats drive scene cuts: a sentence can contain multiple concepts, and each concept needs its own visual treatment"
+  - "Instrumental / no-vocal gaps use fast-cut b-roll variations depicting the song's main concept from different angles"
   - "Per-section accent color: yellow for RAG, red for Agent, cyan-mint for Graph (or song's equivalent character/concept palette)"
   - "UPPERCASE on emphasis words (technical terms, drops); normal case on connective text"
   - "Word-level caption pops use elastic.out, max 1.20 scale to avoid clipping the pill"

@@ -1,6 +1,6 @@
 # News-Song — Idea Director
 
-Confirm the four inputs that every news-song episode needs.
+Confirm the inputs that every news-song episode needs.
 
 ## Required inputs
 
@@ -34,6 +34,11 @@ Confirm the four inputs that every news-song episode needs.
    with "Access Denied"; use a news article ABOUT the data instead.
 4. **Show identity** — show title that appears on date card and credit card.
    E.g. "AI News Songs", "Brad's News Roundup". Saved once, reused episode-to-episode.
+5. **Caption mode** — default is `none` for PS2 news-song episodes. Whisper
+   still runs for timing, but lyric captions are not rendered. Optional modes:
+   `karaoke` or `word-by-word` for tests.
+6. **Style playbook** — default is `ps2-dystopian-news-rap`. Use a different
+   playbook only if the user explicitly wants a different episode tone.
 
 ## What to ask if any are missing
 
@@ -56,10 +61,11 @@ episode_date: "2026-05-08"
 episode_title: "..."
 show_identity: "..."
 canvas: "1080x1920"
+caption_mode: none
 recurring_characters:
   - characters/music-videos/rag/
   - ...
-playbook: news-song
+playbook: ps2-dystopian-news-rap
 ```
 
 ## Approval gate

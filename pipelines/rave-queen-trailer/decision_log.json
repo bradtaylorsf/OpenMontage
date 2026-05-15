@@ -1,0 +1,214 @@
+{
+  "version": "1.0",
+  "project_id": "rave-queen-trailer",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "provider_selection",
+      "subject": "Storyboard and character image generation",
+      "options_considered": [
+        {
+          "option_id": "gpt-image-2-cli",
+          "label": "OpenAI GPT Image 2 via imagegen CLI",
+          "score": 0.95,
+          "reason": "User explicitly requested GPT Image 2; CLI exposes model control and reference-image edit mode."
+        },
+        {
+          "option_id": "openai-image-registry",
+          "label": "Registry openai_image tool",
+          "score": 0.6,
+          "reason": "Available and OpenAI-backed, but current registry tool exposes GPT Image 1 and DALL-E 3 rather than GPT Image 2.",
+          "rejected_because": "Does not match requested model."
+        },
+        {
+          "option_id": "google-imagen",
+          "label": "Google Imagen",
+          "score": 0.55,
+          "reason": "Available for photoreal images, but not the requested provider/model and weaker for this explicit OpenAI workflow.",
+          "rejected_because": "User requested GPT Image 2."
+        }
+      ],
+      "selected": "gpt-image-2-cli",
+      "reason": "Matches the user's explicit storyboard-image model request and supports reference-driven character development.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.92
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Trailer music source",
+      "options_considered": [
+        {
+          "option_id": "elevenlabs-generated",
+          "label": "Original ElevenLabs generated music",
+          "score": 0.9,
+          "reason": "User explicitly requested original music generation through ElevenLabs."
+        },
+        {
+          "option_id": "user-library-aint-no-crowns",
+          "label": "Ain't No Crowns from music library",
+          "score": 0.1,
+          "reason": "Previously considered because the title echoed the crown/queen motif.",
+          "rejected_because": "User explicitly rejected this song."
+        },
+        {
+          "option_id": "pixabay-music",
+          "label": "Pixabay royalty-free music",
+          "score": 0.45,
+          "reason": "Available free fallback, but less tailored than generated trailer music.",
+          "rejected_because": "User requested original ElevenLabs music."
+        }
+      ],
+      "selected": "elevenlabs-generated",
+      "reason": "The trailer needs a beat-aware original cue, and the user explicitly chose ElevenLabs music generation.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Trailer narration provider",
+      "options_considered": [
+        {
+          "option_id": "elevenlabs-tts",
+          "label": "ElevenLabs narration",
+          "score": 0.9,
+          "reason": "Available in the registry and explicitly requested by the user."
+        },
+        {
+          "option_id": "openai-tts",
+          "label": "OpenAI TTS",
+          "score": 0.62,
+          "reason": "Available fallback for narration.",
+          "rejected_because": "User chose ElevenLabs."
+        },
+        {
+          "option_id": "google-tts",
+          "label": "Google TTS",
+          "score": 0.58,
+          "reason": "Available fallback with broad voice support.",
+          "rejected_because": "User chose ElevenLabs."
+        }
+      ],
+      "selected": "elevenlabs-tts",
+      "reason": "ElevenLabs is available and matches the requested trailer narration path.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.88
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "assets",
+      "category": "visual_style",
+      "subject": "Full storyboard style",
+      "options_considered": [
+        {
+          "option_id": "comic-noir-no-gold",
+          "label": "Comic-book monochrome neon noir, no gold hands",
+          "score": 0.95,
+          "reason": "User explicitly requested comic book black-and-white noir with selective neon only in background/objects."
+        }
+      ],
+      "selected": "comic-noir-no-gold",
+      "reason": "Matches latest user approval and strongest visual identity from samples.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.94
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "compose",
+      "category": "render_runtime_selection",
+      "subject": "Review animatic runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.9,
+          "reason": "Best for still-frame animatic, audio sync, title cards, and later parallax."
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.75,
+          "reason": "Strong for kinetic typography and graphic motion, less direct for image-sequence trailer timing."
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg slideshow",
+          "score": 0.6,
+          "reason": "Fastest simple slideshow, least flexible for later animation."
+        }
+      ],
+      "selected": "remotion",
+      "reason": "User explicitly approved Remotion for the review animatic on 2026-05-11.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "assets",
+      "category": "voice_selection",
+      "subject": "Deep trailer narration voice revision",
+      "options_considered": [
+        {
+          "option_id": "brian-deep-resonant",
+          "label": "Brian - Deep, Resonant and Comforting",
+          "score": 0.93,
+          "reason": "Deep middle-aged American male voice from ElevenLabs, closest fit for movie-trailer narration."
+        },
+        {
+          "option_id": "callum-husky",
+          "label": "Callum - Husky Trickster",
+          "score": 0.82,
+          "reason": "Gravelly and noir-friendly but more character/animation-coded than trailer announcer.",
+          "rejected_because": "Less broadly trailer-like than Brian."
+        },
+        {
+          "option_id": "rachel-original",
+          "label": "Rachel original draft voice",
+          "score": 0.1,
+          "reason": "Existing female voice was what the user rejected.",
+          "rejected_because": "User requested a deep movie-trailer voice."
+        }
+      ],
+      "selected": "brian-deep-resonant",
+      "reason": "User requested a deep movie-trailer voice; Brian provides a low resonant male trailer read while staying intelligible over music.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "assets",
+      "category": "music_source",
+      "subject": "Separate trailer score layer for Remotion",
+      "options_considered": [
+        {
+          "option_id": "elevenlabs-instrumental-score",
+          "label": "ElevenLabs instrumental noir trailer score",
+          "score": 0.92,
+          "reason": "Matches user-requested ElevenLabs music path and can be layered separately in Remotion."
+        },
+        {
+          "option_id": "old-combined-mix",
+          "label": "Existing combined audio mix",
+          "score": 0.2,
+          "reason": "Had music/VO routing problems in the rendered animatic.",
+          "rejected_because": "User reported no music and incomplete VO."
+        }
+      ],
+      "selected": "elevenlabs-instrumental-score",
+      "reason": "Separate score track lets Remotion play music continuously under narration and avoids the previous missing-music issue.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    }
+  ]
+}

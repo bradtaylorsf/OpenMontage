@@ -1,0 +1,580 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-subcontractor-bid-extraction",
+  "pipeline_type": "animated-explainer",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-05-13T01:40:01.443157+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "renders/landscape.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30.0,
+          "duration_seconds": 90.021,
+          "file_size_bytes": 29785083,
+          "platform_target": "16:9 primary"
+        },
+        {
+          "path": "renders/square.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1080",
+          "fps": 30.0,
+          "duration_seconds": 90.021,
+          "file_size_bytes": 14585257,
+          "platform_target": "1:1 social"
+        },
+        {
+          "path": "renders/vertical.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30.0,
+          "duration_seconds": 90.021,
+          "file_size_bytes": 17161517,
+          "platform_target": "9:16 social"
+        }
+      ],
+      "render_time_seconds": 81.7,
+      "warnings": [
+        "HyperFrames lint reported non-blocking maintainability warnings for large single-file compositions and dense caption tracks; lint error count was zero and validate passed for all ratios.",
+        "HyperFrames compiler reported non-blocking 404 resource warnings, consistent with browser favicon/static lookup noise; rendered frames and audio validated."
+      ],
+      "verification_notes": [
+        "ffprobe confirmed video and AAC audio streams in all three MP4s.",
+        "HyperFrames lint error count was zero for landscape, square, and vertical.",
+        "HyperFrames validate passed with zero errors and zero warnings for landscape, square, and vertical.",
+        "Rendered audio transcription captured 216 of 216 scripted words; final CTA words are present.",
+        "Thirty review frames plus three contact sheets were sampled across all scene beats."
+      ],
+      "render_grammar": "explainer-data",
+      "slideshow_risk_score": {
+        "average": 0.12,
+        "verdict": "strong"
+      },
+      "decision_log_ref": "pipelines/last-rev-subcontractor-bid-extraction/decision_log.json",
+      "final_review_ref": "projects/last-rev-subcontractor-bid-extraction/artifacts/final_review.json",
+      "metadata": {
+        "render_runtime": "hyperframes",
+        "hyperframes_version": "0.6.0",
+        "revision": "storybrand_narrative_v2",
+        "lint_artifacts": {
+          "landscape": "projects/last-rev-subcontractor-bid-extraction/artifacts/hyperframes-lint-landscape.json",
+          "square": "projects/last-rev-subcontractor-bid-extraction/artifacts/hyperframes-lint-square.json",
+          "vertical": "projects/last-rev-subcontractor-bid-extraction/artifacts/hyperframes-lint-vertical.json"
+        },
+        "validate_artifacts": {
+          "landscape": "projects/last-rev-subcontractor-bid-extraction/artifacts/hyperframes-validate-landscape.json",
+          "square": "projects/last-rev-subcontractor-bid-extraction/artifacts/hyperframes-validate-square.json",
+          "vertical": "projects/last-rev-subcontractor-bid-extraction/artifacts/hyperframes-validate-vertical.json"
+        },
+        "ffprobe_artifacts": {
+          "landscape": "projects/last-rev-subcontractor-bid-extraction/artifacts/ffprobe-landscape.json",
+          "square": "projects/last-rev-subcontractor-bid-extraction/artifacts/ffprobe-square.json",
+          "vertical": "projects/last-rev-subcontractor-bid-extraction/artifacts/ffprobe-vertical.json"
+        },
+        "review_frame_dir": "projects/last-rev-subcontractor-bid-extraction/renders/review_frames_v3"
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "projects/last-rev-subcontractor-bid-extraction/renders/landscape.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 90.021,
+          "resolution": "1920x1080 primary; 1080x1080 and 1080x1920 variants also probed",
+          "fps": 30.0,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 29785083,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 30,
+          "frame_paths": [
+            "renders/review_frames_v3/landscape/t004_0.png",
+            "renders/review_frames_v3/landscape/t014_0.png",
+            "renders/review_frames_v3/landscape/t025_0.png",
+            "renders/review_frames_v3/landscape/t036_0.png",
+            "renders/review_frames_v3/landscape/t048_0.png",
+            "renders/review_frames_v3/landscape/t060_0.png",
+            "renders/review_frames_v3/landscape/t072_0.png",
+            "renders/review_frames_v3/landscape/t080_0.png",
+            "renders/review_frames_v3/landscape/t086_0.png",
+            "renders/review_frames_v3/landscape/t089_5.png",
+            "renders/review_frames_v3/landscape/contact.png",
+            "renders/review_frames_v3/square/t004_0.png",
+            "renders/review_frames_v3/square/t014_0.png",
+            "renders/review_frames_v3/square/t025_0.png",
+            "renders/review_frames_v3/square/t036_0.png",
+            "renders/review_frames_v3/square/t048_0.png",
+            "renders/review_frames_v3/square/t060_0.png",
+            "renders/review_frames_v3/square/t072_0.png",
+            "renders/review_frames_v3/square/t080_0.png",
+            "renders/review_frames_v3/square/t086_0.png",
+            "renders/review_frames_v3/square/t089_5.png",
+            "renders/review_frames_v3/square/contact.png",
+            "renders/review_frames_v3/vertical/t004_0.png",
+            "renders/review_frames_v3/vertical/t014_0.png",
+            "renders/review_frames_v3/vertical/t025_0.png",
+            "renders/review_frames_v3/vertical/t036_0.png",
+            "renders/review_frames_v3/vertical/t048_0.png",
+            "renders/review_frames_v3/vertical/t060_0.png",
+            "renders/review_frames_v3/vertical/t072_0.png",
+            "renders/review_frames_v3/vertical/t080_0.png",
+            "renders/review_frames_v3/vertical/t086_0.png",
+            "renders/review_frames_v3/vertical/t089_5.png",
+            "renders/review_frames_v3/vertical/contact.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": []
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": []
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "explainer-data",
+          "render_runtime_used": "hyperframes",
+          "runtime_swap_detected": false,
+          "runtime_swap_check": "ok - HyperFrames was approved at proposal and used for all final renders.",
+          "motion_ratio_actual": 1.0,
+          "silent_downgrade_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "coverage_ratio": 1.0,
+          "timing_drift_detected": false,
+          "issues": []
+        },
+        "transcript_comparison": {
+          "transcript_matches_script": true,
+          "word_accuracy": 0.97,
+          "issues": []
+        }
+      },
+      "issues_found": [],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "all_outputs": {
+          "landscape": {
+            "path": "renders/landscape.mp4",
+            "format": "mp4",
+            "codec": "h264",
+            "audio_codec": "aac",
+            "resolution": "1920x1080",
+            "fps": 30.0,
+            "duration_seconds": 90.021,
+            "file_size_bytes": 29785083,
+            "platform_target": "16:9 primary"
+          },
+          "square": {
+            "path": "renders/square.mp4",
+            "format": "mp4",
+            "codec": "h264",
+            "audio_codec": "aac",
+            "resolution": "1080x1080",
+            "fps": 30.0,
+            "duration_seconds": 90.021,
+            "file_size_bytes": 14585257,
+            "platform_target": "1:1 social"
+          },
+          "vertical": {
+            "path": "renders/vertical.mp4",
+            "format": "mp4",
+            "codec": "h264",
+            "audio_codec": "aac",
+            "resolution": "1080x1920",
+            "fps": 30.0,
+            "duration_seconds": 90.021,
+            "file_size_bytes": 17161517,
+            "platform_target": "9:16 social"
+          }
+        },
+        "rendered_transcript_path": "projects/last-rev-subcontractor-bid-extraction/artifacts/transcript-landscape.txt",
+        "rendered_transcript_word_count": 216,
+        "script_word_count": 216,
+        "audio_volume_check": "mean -27.4 dB, max -5.7 dB on landscape render",
+        "contact_sheets": {
+          "landscape": "projects/last-rev-subcontractor-bid-extraction/renders/review_frames_v3/landscape/contact.png",
+          "square": "projects/last-rev-subcontractor-bid-extraction/renders/review_frames_v3/square/contact.png",
+          "vertical": "projects/last-rev-subcontractor-bid-extraction/renders/review_frames_v3/vertical/contact.png"
+        },
+        "render_report_ref": "projects/last-rev-subcontractor-bid-extraction/artifacts/render_report.json"
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "last-rev-subcontractor-bid-extraction",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.98,
+              "reason": "The brief is topic-driven, motion-graphics-led, and has no source footage dependency."
+            },
+            {
+              "option_id": "screen-demo",
+              "label": "screen-demo",
+              "score": 0.25,
+              "reason": "The workflow is being explained rather than captured from a live UI.",
+              "rejected_because": "Wrong primary medium for this run."
+            }
+          ],
+          "selected": "animated-explainer",
+          "reason": "The project is a generated workflow explainer with narration, kinetic typography, captions, music, and three aspect-ratio renders.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Creative angle",
+          "options_considered": [
+            {
+              "option_id": "concept-a",
+              "label": "Six hours, not six days",
+              "score": 0.96,
+              "reason": "Leads with the cycle-time pain and gives the BPO displacement trust beat its own scene."
+            },
+            {
+              "option_id": "concept-b",
+              "label": "The hidden BPO line item",
+              "score": 0.76,
+              "reason": "Strong for CFO-facing cost ads, but weaker for landing-page trust and human exception framing.",
+              "rejected_because": "Not the best master narrative for this run."
+            },
+            {
+              "option_id": "concept-c",
+              "label": "The bid-season queue relief",
+              "score": 0.68,
+              "reason": "Emotionally sharp during bid season, but less evergreen for the landing page hero.",
+              "rejected_because": "Too seasonal for the primary master cut."
+            }
+          ],
+          "selected": "concept-a",
+          "reason": "The user approved the recommended package: Concept A with the six-scene structure from the source script draft.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.95,
+              "reason": "Best fit for CSS radial glows, HTML kinetic typography, GSAP timing, and responsive layouts across 16:9, 1:1, and 9:16."
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.82,
+              "reason": "Strong for React scene components and caption burn, but less natural for the Last Rev CSS glow system.",
+              "rejected_because": "User chose HyperFrames after both runtimes were presented."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.22,
+              "reason": "Available for encoding, trimming, and post-processing, but not a suitable primary runtime for a motion-led kinetic typography piece.",
+              "rejected_because": "Would downgrade the approved visual approach."
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "The user approved HyperFrames for the ambient-motion aesthetic and responsive kinetic typography.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Style playbook",
+          "options_considered": [
+            {
+              "option_id": "last-rev-workflow",
+              "label": "last-rev-workflow",
+              "score": 0.96,
+              "reason": "Project-specific playbook with Last Rev palette, typography, brand chip, caption styling, and five-glow ambient background."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "flat-motion-graphics",
+              "score": 0.72,
+              "reason": "Closest preset, but it does not fully encode the Last Rev brand or ambient-motion requirement.",
+              "rejected_because": "Custom project playbook is already installed and more precise."
+            }
+          ],
+          "selected": "last-rev-workflow",
+          "reason": "The user approved the recommended package, and the custom playbook is the best match for the locked brand guide.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-generated",
+              "label": "ElevenLabs generated ambient instrumental",
+              "score": 0.92,
+              "reason": "Music generation is available and can target slow ambient instrumental with no vocals or strong drums."
+            },
+            {
+              "option_id": "music-library-existing",
+              "label": "Existing music_library tracks",
+              "score": 0.28,
+              "reason": "Three tracks were found, but they are song or news/music-video oriented and do not match the quiet ambient direction.",
+              "rejected_because": "Poor fit for the required Last Rev VO bed."
+            },
+            {
+              "option_id": "no-music",
+              "label": "Proceed without music",
+              "score": 0.05,
+              "reason": "The production spec requires music unless escalated.",
+              "rejected_because": "Would violate the approved audio approach."
+            }
+          ],
+          "selected": "elevenlabs-generated",
+          "reason": "The user approved generated ElevenLabs ambient music.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration provider",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-tts",
+              "label": "ElevenLabs TTS",
+              "score": 0.9,
+              "reason": "Available and best fit for calm, natural, senior-operator narration."
+            },
+            {
+              "option_id": "openai-tts",
+              "label": "OpenAI TTS",
+              "score": 0.75,
+              "reason": "Available fallback with good quality, but less aligned with the brief's suggested voices.",
+              "rejected_because": "User approved the recommended package with ElevenLabs."
+            },
+            {
+              "option_id": "google-tts",
+              "label": "Google TTS",
+              "score": 0.68,
+              "reason": "Available and reliable, but not the preferred quality path for this English brand narration.",
+              "rejected_because": "ElevenLabs is available and better suited to this VO tone."
+            }
+          ],
+          "selected": "elevenlabs-tts",
+          "reason": "Use ElevenLabs for calm authority and a conversational pace around 150 wpm.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative grammar",
+          "options_considered": [
+            {
+              "option_id": "explainer-data",
+              "label": "explainer-data",
+              "score": 0.9,
+              "reason": "Best match for stat cards, comparison beats, process diagrams, and workflow-native captions."
+            },
+            {
+              "option_id": "product-reveal",
+              "label": "product-reveal",
+              "score": 0.52,
+              "reason": "Could support a landing-page-like reveal, but the approved narrative is a workflow explanation.",
+              "rejected_because": "Less precise for process and BPO economics."
+            }
+          ],
+          "selected": "explainer-data",
+          "reason": "The video is a data-backed workflow explainer with pain stats, system-of-record names, a five-step process, and trust math.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Ambient background motion",
+          "options_considered": [
+            {
+              "option_id": "five-glow-drift",
+              "label": "Five-glow ambient drift",
+              "score": 0.97,
+              "reason": "Matches the ambient-background spec and Last Rev brand guide exactly."
+            },
+            {
+              "option_id": "static-background",
+              "label": "Static dark background",
+              "score": 0.0,
+              "reason": "Would read as a slide deck and violate the hard ambient-motion requirement.",
+              "rejected_because": "Contract violation."
+            }
+          ],
+          "selected": "five-glow-drift",
+          "reason": "Every scene must include continuous ambient background motion behind the foreground.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.97
+        },
+        {
+          "decision_id": "d-009",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Flow narration timing fit",
+          "options_considered": [
+            {
+              "option_id": "extend-flow",
+              "label": "Extend Flow scene to fit original 24.1s narration",
+              "score": 0.1,
+              "reason": "Would make the Flow scene exceed the production spec hard max of 20 seconds.",
+              "rejected_because": "Production spec violation."
+            },
+            {
+              "option_id": "time-compress-audio",
+              "label": "Compress original Flow audio to 19s",
+              "score": 0.45,
+              "reason": "Would preserve every spoken word but risks rushed, unnatural voice quality.",
+              "rejected_because": "Lower audio quality than a concise rewrite."
+            },
+            {
+              "option_id": "concise-flow-vo",
+              "label": "Shorten Flow VO and keep full system list onscreen",
+              "score": 0.88,
+              "reason": "Keeps the workflow logic spoken, keeps industry-native system names visible in the green pill, and fits the approved 19s scene."
+            }
+          ],
+          "selected": "concise-flow-vo",
+          "reason": "The selected Flow VO fits at 17.5s while the full system-of-record list remains onscreen in the approved scene plan.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.88
+        },
+        {
+          "decision_id": "d-010",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Narrative revision strategy",
+          "options_considered": [
+            {
+              "option_id": "keep-workflow-list",
+              "label": "Keep workflow-led bullet structure",
+              "score": 0.2,
+              "reason": "Would preserve the first cut structure but keeps the delivery feeling like bullet points.",
+              "rejected_because": "The user requested a more conversational hero's journey and StoryBrand-style narrative."
+            },
+            {
+              "option_id": "literal-two-voice-dialogue",
+              "label": "Literal two-voice conversation",
+              "score": 0.55,
+              "reason": "Could make the piece feel more conversational.",
+              "rejected_because": "It would require a new casting choice and may distract from the approved single-voice workflow demo format."
+            },
+            {
+              "option_id": "storybrand-guide-arc",
+              "label": "StoryBrand guide and hero arc",
+              "score": 0.94,
+              "reason": "Makes the estimating leader the hero, positions Last Rev as the guide, adds onboarding and trust-building beats, and keeps the approved single-voice production path."
+            }
+          ],
+          "selected": "storybrand-guide-arc",
+          "reason": "The user asked for a conversation-driven narrative with hero's journey structure, less bullet-list delivery, clearer trust-building, onboarding context, and more balanced spatial composition.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.94
+        },
+        {
+          "decision_id": "d-011",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Music handling for narrative revision",
+          "options_considered": [
+            {
+              "option_id": "regenerate-elevenlabs-music",
+              "label": "Generate a new ElevenLabs ambient track",
+              "score": 0.55,
+              "reason": "Would keep every asset freshly generated for the revised cut.",
+              "rejected_because": "The approved ambient track is already 90 seconds, matches the production spec, and avoids unnecessary spend."
+            },
+            {
+              "option_id": "reuse-approved-elevenlabs-music",
+              "label": "Reuse approved ElevenLabs ambient track",
+              "score": 0.92,
+              "reason": "The existing generated track covers the full 90 seconds and still matches the calm premium B2B direction."
+            }
+          ],
+          "selected": "reuse-approved-elevenlabs-music",
+          "reason": "The revision changed narration and visual structure, not the approved ambient music direction; reusing the existing track preserves the approved sound bed and avoids waste.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        }
+      ]
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "review": {
+    "status": "pass",
+    "summary": "Three MP4s rendered and passed technical, visual, audio, caption, and runtime checks."
+  },
+  "cost_snapshot": {
+    "total_cumulative_cost_usd": 1.1568
+  },
+  "metadata": {
+    "revision": "storybrand_narrative_v2",
+    "outputs": [
+      "renders/landscape.mp4",
+      "renders/square.mp4",
+      "renders/vertical.mp4"
+    ]
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-subcontractor-bid-extraction",
+  "pipeline_type": "animated-explainer",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-05-13T01:25:40.744085+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "last-rev-workflow",
+      "scenes": [
+        {
+          "id": "scene-01-bid-day",
+          "type": "text_card",
+          "description": "Narrative opening scene. Subject: the hero is the estimating leader on bid day, represented by one central question card: 'Can we level this before the bid moves?' Source chips for PDF, email, and Procore orbit around the question. Subject motion: chips drift inward while the central question resolves into the headline. Scene: Last Rev five-glow background with brand chip and captions. Spatial framing: balanced center placement, not top-heavy; headline lives in the middle third with useful negative space above and below. Camera: subtle CSS push-in, no photographic camera.",
+          "start_seconds": 0,
+          "end_seconds": 8,
+          "script_section_id": "s1",
+          "framing": "All ratios: use center-third title stack. Landscape leaves 20% top breathing room and 22% bottom caption-safe area. Vertical places the question slightly above center, not at the top.",
+          "movement": "Ambient five-glow drift runs continuously. Source chips enter one by one, then settle around the central question. Headline springs in with a soft scale-up.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "On-screen headline: 'Bid day should not wait on data.' Supporting chip: 'PDF + email + Procore'. Caption pill bottom.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "zoom_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Make the buyer the hero before introducing the product.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Viewer feels the bid-day pressure and sees the scattered-source problem.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "dark navy",
+            "amber gradient",
+            "drifting glow",
+            "source chips",
+            "center-weighted layout"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Centered bid-day hero scene with source chips and a conversational headline.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-02-stakes-stack",
+          "type": "animation",
+          "description": "Problem stakes scene. Subject: manual/offshore cost and wait ranges. Subject motion: three stat cards fly in vertically one after another, with no text overflowing boxes. Scene: dark navy ambient background; red is reserved for pain numbers only. Spatial framing: stats occupy the center vertical lane, creating even spacing above captions and below brand chip. Camera: locked CSS view.",
+          "start_seconds": 8,
+          "end_seconds": 20,
+          "script_section_id": "s2",
+          "framing": "Landscape: vertical stat stack centered slightly left with a short narrative line to the right. Square and vertical: full vertical stack centered, with generous panel widths.",
+          "movement": "Cards fly in from 28px below with 10-frame stagger. Numbers count up after each card lands. Use smaller stat type in square to prevent clipping.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Overline: 'THE COST OF WAITING'. Cards: '$400-$2,500 per bid', '3-6 days', '$15-$30/hr'.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Show the stakes without turning the video into a data grid.",
+          "narrative_role": "build_tension",
+          "information_role": "Viewer learns why the current path is costly and slow.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "vertical stack",
+            "red pain numbers",
+            "glass panels",
+            "centered composition"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Vertical pain-stat stack with fly-in cards and count-up values.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-03-guide",
+          "type": "text_card",
+          "description": "Guide scene. Subject: Last Rev as guide beside the estimating team. Subject motion: two balanced cards appear: 'Your team stays in control' and 'We take volume off the queue.' Scene: same ambient background. Spatial framing: content is centered in the middle half of the canvas, with equal top and bottom breathing room. Camera: subtle dolly-in.",
+          "start_seconds": 20,
+          "end_seconds": 30,
+          "script_section_id": "s3",
+          "framing": "Landscape: headline centered above two equal cards. Square: stacked cards centered. Vertical: cards sit in the middle 50%, not near the top.",
+          "movement": "Headline fades in, then the two guide cards rise in with a small stagger. No swipe-outs; transition handles scene exit.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Headline: 'The work matters. The wait does not.' Card text stays plain and eighth-grade readable.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Reframe Last Rev as guide, not hero or replacement.",
+          "narrative_role": "resolution",
+          "information_role": "Viewer learns that Last Rev supports the existing team.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "guide cards",
+            "balanced center",
+            "amber accent",
+            "human-control framing"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Guide framing scene with two balanced control/queue cards.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-04-onboarding",
+          "type": "diagram",
+          "description": "Onboarding scene. Subject: Last Rev embeds with the customer team and learns their rules. Subject motion: central 'your rules' hub appears, then four surrounding cards connect to it: bid forms, CSI divisions, edge cases, clean leveling sheet. Scene: ambient background with amber connectors. Spatial framing: hub in visual center, surrounding cards in a diamond or balanced grid. Camera: locked CSS view.",
+          "start_seconds": 30,
+          "end_seconds": 42,
+          "script_section_id": "s4",
+          "framing": "Landscape: centered hub with four cards around it. Square: compact 2x2 card grid around hub. Vertical: hub between top and middle, cards evenly stacked around it.",
+          "movement": "Hub springs in first. Cards connect with thin amber lines in a clockwise sequence. Keep caption safe area clear.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Overline: 'WE LEARN YOUR RULES'. Plain labels: 'Bid forms', 'CSI divisions', 'Edge cases', 'Clean leveling sheet'.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "static",
+            "lens_mm": 35,
+            "lighting_key": "tungsten_warm",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Answer the buyer's onboarding concern before showing the automation.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Viewer learns that setup is collaborative and tailored.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "onboarding hub",
+            "amber connectors",
+            "custom rules",
+            "balanced grid"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Onboarding hub diagram with customer rules and implementation inputs.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-05-workflow-lower",
+          "type": "diagram",
+          "description": "Workflow scene. Subject: Input -> Analysis -> Output flow, now positioned lower and more evenly in the frame. Subject motion: Input, Analysis, and Output blocks enter from the lower middle; arrows draw after blocks land; system-of-record pill cycles through named tools. Scene: same ambient background, semantic colors only in this scene. Spatial framing: flow sits in the middle-lower band, not top-aligned. Camera: subtle tracking move follows the arrows.",
+          "start_seconds": 42,
+          "end_seconds": 54,
+          "script_section_id": "s5",
+          "framing": "Landscape: three columns side-by-side in the central-lower 60% of frame. Square: side-by-side but with lower placement and smaller type. Vertical: stacked flow in the middle 62%, not the top 40%.",
+          "movement": "Column cards spring in with 8-frame stagger. Arrows draw on. Green system-of-record pill cycles near the output block without covering captions.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Overline: 'THEN THE WORKFLOW STARTS'. Headers: INPUT, ANALYSIS, OUTPUT.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "neon",
+            "depth_of_field": "deep",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "Show the workflow as a consequence of onboarding, not as a disconnected feature list.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Viewer sees where bids enter and what Last Rev extracts.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "lower frame",
+            "workflow diagram",
+            "blue input",
+            "violet analysis",
+            "green output"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Lower-positioned responsive Input-Analysis-Output workflow diagram.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-06-audit-why",
+          "type": "animation",
+          "description": "Audit explanation scene. Subject: a changed line item and the receipt trail behind it. Subject motion: one line item lights up, then receipt chips fan out: source bid, model version, prompt, confidence score. Scene: dark navy with amber trace line. Spatial framing: line item centered; receipt chips arc around it in a balanced layout. Camera: virtual zoom into the selected line, then slight pullback to show traceability.",
+          "start_seconds": 54,
+          "end_seconds": 66,
+          "script_section_id": "s6",
+          "framing": "Landscape: selected row centered, chips evenly distributed left/right. Square: row centered with chips in 2x2 grid. Vertical: row in upper-middle and chips below, leaving caption clearance.",
+          "movement": "Line item highlights, then trace line draws to each receipt chip. Add a small 'Not a black box' badge.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Plain-language label: 'You can prove why it changed.' This explains why the audit log matters.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "zoom_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Translate audit log jargon into trust and explainability.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Viewer understands audit logs as proof, not technical clutter.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "receipt trail",
+            "trace line",
+            "not a black box",
+            "audit chips"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Traceability scene showing a selected line item and receipt chips.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-07-trust-curve",
+          "type": "animation",
+          "description": "Trust curve scene. Subject: delegation grows as confidence grows, while human exceptions remain in place. Subject motion: a trust slider moves from 'pilot' to 'more volume'; below-threshold cards keep routing to the human queue. The 60-85% stat appears as its own beat after guardrails are established. Scene: ambient background; amber is dominant, with neutral queue panel. Spatial framing: trust curve spans the middle, not the top.",
+          "start_seconds": 66,
+          "end_seconds": 78,
+          "script_section_id": "s7",
+          "framing": "Landscape: trust curve across center with exception queue underneath. Square: stacked slider and queue. Vertical: slider in upper-middle, queue and 60-85% beat in center.",
+          "movement": "Slider nudges forward in two stages. Low-confidence card routes into queue. 60-85% count-up lands after the route is visible.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Must include: 'AI handles 60-85%' and 'Below threshold -> human exception queue'.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Build trust by showing a gradual delegation model.",
+          "narrative_role": "resolution",
+          "information_role": "Viewer learns they can start with guardrails and delegate more over time.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "trust curve",
+            "guardrails",
+            "human queue",
+            "amber percentage"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Trust curve animation with slider, exception route, and 60-85% count-up.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-08-human-exceptions",
+          "type": "text_card",
+          "description": "Standalone trust beat. Subject: BPO displacement, not replacement. Subject motion: BPO volume indicator shifts down while the 'Your team handles exceptions only' line stays centered and bright. Scene: ambient background with restrained amber. Spatial framing: centered statement with balanced vertical spacing. Camera: locked CSS view.",
+          "start_seconds": 78,
+          "end_seconds": 82,
+          "script_section_id": "s8",
+          "framing": "All ratios: one centered line and a small BPO volume chip beneath it. Keep this beat simple and roomy.",
+          "movement": "BPO line volume bar shrinks; exception chip remains. No people disappear. Fade-only exit.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Exact text: 'Your team handles exceptions only.'",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Give the mandatory trust line a clean visual beat.",
+          "narrative_role": "resolution",
+          "information_role": "Viewer understands BPO displacement without AI-replaces-humans framing.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "simple trust beat",
+            "BPO line",
+            "exception-only",
+            "centered type"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Centered trust text card with BPO volume-down indicator.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-09-cta",
+          "type": "text_card",
+          "description": "CTA closer. Subject: start small and work with Last Rev. Subject motion: three-step CTA ladder appears: start small, pilot around your rules, working workflow in as little as two weeks. Then 'Talk to Last Rev today' lands as the final chip with URL underneath. Scene: deepest navy variant with continuous ambient glows. Spatial framing: centered vertical stack occupying the middle 60% of the frame, not the top edge. Camera: slow virtual zoom-in.",
+          "start_seconds": 82,
+          "end_seconds": 90,
+          "script_section_id": "s9",
+          "framing": "Landscape and square: centered CTA ladder with URL below. Vertical: CTA ladder in middle, URL above caption-safe area.",
+          "movement": "Ladder steps enter upward one by one, then the CTA chip shimmers lightly. Ambient drift continues through final frame.",
+          "transition_in": "fade",
+          "transition_out": "fade",
+          "overlay_notes": "CTA exact: 'Talk to Last Rev today'. URL exact: lastrev.com/workflows/subcontractor-bid-package-extraction. Two-week claim pending user confirmation.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "zoom_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Make the next step feel low-risk and specific.",
+          "narrative_role": "call_to_action",
+          "information_role": "Viewer knows the next step and expected pilot posture.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "CTA ladder",
+            "deep navy",
+            "amber gradient",
+            "centered layout"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Centered CTA ladder with Talk to Last Rev chip and URL.",
+              "source": "generate"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "revision_reason": "User requested a conversation-driven hero's journey, less top-heavy spatial composition, vertically stacked pain stats, lower workflow placement, onboarding beat, clearer audit-log why, and trust curve framing.",
+        "aspect_ratio_layout_updates": {
+          "landscape": "Use center-weighted scenes with lower-middle diagrams and more bottom/side balance.",
+          "square": "Avoid horizontal stat overflow; use vertical or compact stacked layouts for numbers.",
+          "vertical": "Keep main content in the middle band with caption-safe bottom space and less top clustering."
+        },
+        "render_runtime": "hyperframes",
+        "ambient_background_required": true,
+        "requires_new_narration": true,
+        "pending_user_confirmation": [
+          "You can be live in as little as two weeks."
+        ]
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "last-rev-subcontractor-bid-extraction",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.98,
+              "reason": "The brief is topic-driven, motion-graphics-led, and has no source footage dependency."
+            },
+            {
+              "option_id": "screen-demo",
+              "label": "screen-demo",
+              "score": 0.25,
+              "reason": "The workflow is being explained rather than captured from a live UI.",
+              "rejected_because": "Wrong primary medium for this run."
+            }
+          ],
+          "selected": "animated-explainer",
+          "reason": "The project is a generated workflow explainer with narration, kinetic typography, captions, music, and three aspect-ratio renders.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Creative angle",
+          "options_considered": [
+            {
+              "option_id": "concept-a",
+              "label": "Six hours, not six days",
+              "score": 0.96,
+              "reason": "Leads with the cycle-time pain and gives the BPO displacement trust beat its own scene."
+            },
+            {
+              "option_id": "concept-b",
+              "label": "The hidden BPO line item",
+              "score": 0.76,
+              "reason": "Strong for CFO-facing cost ads, but weaker for landing-page trust and human exception framing.",
+              "rejected_because": "Not the best master narrative for this run."
+            },
+            {
+              "option_id": "concept-c",
+              "label": "The bid-season queue relief",
+              "score": 0.68,
+              "reason": "Emotionally sharp during bid season, but less evergreen for the landing page hero.",
+              "rejected_because": "Too seasonal for the primary master cut."
+            }
+          ],
+          "selected": "concept-a",
+          "reason": "The user approved the recommended package: Concept A with the six-scene structure from the source script draft.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.95,
+              "reason": "Best fit for CSS radial glows, HTML kinetic typography, GSAP timing, and responsive layouts across 16:9, 1:1, and 9:16."
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.82,
+              "reason": "Strong for React scene components and caption burn, but less natural for the Last Rev CSS glow system.",
+              "rejected_because": "User chose HyperFrames after both runtimes were presented."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.22,
+              "reason": "Available for encoding, trimming, and post-processing, but not a suitable primary runtime for a motion-led kinetic typography piece.",
+              "rejected_because": "Would downgrade the approved visual approach."
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "The user approved HyperFrames for the ambient-motion aesthetic and responsive kinetic typography.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Style playbook",
+          "options_considered": [
+            {
+              "option_id": "last-rev-workflow",
+              "label": "last-rev-workflow",
+              "score": 0.96,
+              "reason": "Project-specific playbook with Last Rev palette, typography, brand chip, caption styling, and five-glow ambient background."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "flat-motion-graphics",
+              "score": 0.72,
+              "reason": "Closest preset, but it does not fully encode the Last Rev brand or ambient-motion requirement.",
+              "rejected_because": "Custom project playbook is already installed and more precise."
+            }
+          ],
+          "selected": "last-rev-workflow",
+          "reason": "The user approved the recommended package, and the custom playbook is the best match for the locked brand guide.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-generated",
+              "label": "ElevenLabs generated ambient instrumental",
+              "score": 0.92,
+              "reason": "Music generation is available and can target slow ambient instrumental with no vocals or strong drums."
+            },
+            {
+              "option_id": "music-library-existing",
+              "label": "Existing music_library tracks",
+              "score": 0.28,
+              "reason": "Three tracks were found, but they are song or news/music-video oriented and do not match the quiet ambient direction.",
+              "rejected_because": "Poor fit for the required Last Rev VO bed."
+            },
+            {
+              "option_id": "no-music",
+              "label": "Proceed without music",
+              "score": 0.05,
+              "reason": "The production spec requires music unless escalated.",
+              "rejected_because": "Would violate the approved audio approach."
+            }
+          ],
+          "selected": "elevenlabs-generated",
+          "reason": "The user approved generated ElevenLabs ambient music.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration provider",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-tts",
+              "label": "ElevenLabs TTS",
+              "score": 0.9,
+              "reason": "Available and best fit for calm, natural, senior-operator narration."
+            },
+            {
+              "option_id": "openai-tts",
+              "label": "OpenAI TTS",
+              "score": 0.75,
+              "reason": "Available fallback with good quality, but less aligned with the brief's suggested voices.",
+              "rejected_because": "User approved the recommended package with ElevenLabs."
+            },
+            {
+              "option_id": "google-tts",
+              "label": "Google TTS",
+              "score": 0.68,
+              "reason": "Available and reliable, but not the preferred quality path for this English brand narration.",
+              "rejected_because": "ElevenLabs is available and better suited to this VO tone."
+            }
+          ],
+          "selected": "elevenlabs-tts",
+          "reason": "Use ElevenLabs for calm authority and a conversational pace around 150 wpm.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative grammar",
+          "options_considered": [
+            {
+              "option_id": "explainer-data",
+              "label": "explainer-data",
+              "score": 0.9,
+              "reason": "Best match for stat cards, comparison beats, process diagrams, and workflow-native captions."
+            },
+            {
+              "option_id": "product-reveal",
+              "label": "product-reveal",
+              "score": 0.52,
+              "reason": "Could support a landing-page-like reveal, but the approved narrative is a workflow explanation.",
+              "rejected_because": "Less precise for process and BPO economics."
+            }
+          ],
+          "selected": "explainer-data",
+          "reason": "The video is a data-backed workflow explainer with pain stats, system-of-record names, a five-step process, and trust math.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Ambient background motion",
+          "options_considered": [
+            {
+              "option_id": "five-glow-drift",
+              "label": "Five-glow ambient drift",
+              "score": 0.97,
+              "reason": "Matches the ambient-background spec and Last Rev brand guide exactly."
+            },
+            {
+              "option_id": "static-background",
+              "label": "Static dark background",
+              "score": 0.0,
+              "reason": "Would read as a slide deck and violate the hard ambient-motion requirement.",
+              "rejected_because": "Contract violation."
+            }
+          ],
+          "selected": "five-glow-drift",
+          "reason": "Every scene must include continuous ambient background motion behind the foreground.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.97
+        },
+        {
+          "decision_id": "d-009",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Flow narration timing fit",
+          "options_considered": [
+            {
+              "option_id": "extend-flow",
+              "label": "Extend Flow scene to fit original 24.1s narration",
+              "score": 0.1,
+              "reason": "Would make the Flow scene exceed the production spec hard max of 20 seconds.",
+              "rejected_because": "Production spec violation."
+            },
+            {
+              "option_id": "time-compress-audio",
+              "label": "Compress original Flow audio to 19s",
+              "score": 0.45,
+              "reason": "Would preserve every spoken word but risks rushed, unnatural voice quality.",
+              "rejected_because": "Lower audio quality than a concise rewrite."
+            },
+            {
+              "option_id": "concise-flow-vo",
+              "label": "Shorten Flow VO and keep full system list onscreen",
+              "score": 0.88,
+              "reason": "Keeps the workflow logic spoken, keeps industry-native system names visible in the green pill, and fits the approved 19s scene."
+            }
+          ],
+          "selected": "concise-flow-vo",
+          "reason": "The selected Flow VO fits at 17.5s while the full system-of-record list remains onscreen in the approved scene plan.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.88
+        },
+        {
+          "decision_id": "d-010",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Narrative revision strategy",
+          "options_considered": [
+            {
+              "option_id": "keep-workflow-list",
+              "label": "Keep workflow-led bullet structure",
+              "score": 0.2,
+              "reason": "Would preserve the first cut structure but keeps the delivery feeling like bullet points.",
+              "rejected_because": "The user requested a more conversational hero's journey and StoryBrand-style narrative."
+            },
+            {
+              "option_id": "literal-two-voice-dialogue",
+              "label": "Literal two-voice conversation",
+              "score": 0.55,
+              "reason": "Could make the piece feel more conversational.",
+              "rejected_because": "It would require a new casting choice and may distract from the approved single-voice workflow demo format."
+            },
+            {
+              "option_id": "storybrand-guide-arc",
+              "label": "StoryBrand guide and hero arc",
+              "score": 0.94,
+              "reason": "Makes the estimating leader the hero, positions Last Rev as the guide, adds onboarding and trust-building beats, and keeps the approved single-voice production path."
+            }
+          ],
+          "selected": "storybrand-guide-arc",
+          "reason": "The user asked for a conversation-driven narrative with hero's journey structure, less bullet-list delivery, clearer trust-building, onboarding context, and more balanced spatial composition.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.94
+        }
+      ]
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "review": {
+    "status": "approved",
+    "summary": "User approved revised visual scene plan."
+  },
+  "cost_snapshot": {
+    "revision_generation_cost_usd": 0.0,
+    "note": "User approved revised script and scene plan before paid regeneration."
+  },
+  "metadata": {
+    "revision": "layout_v2",
+    "approved_by_user": true
+  }
+}

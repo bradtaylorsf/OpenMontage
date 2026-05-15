@@ -4,6 +4,16 @@ Start here. This is the complete operating guide and agent contract for OpenMont
 
 For architecture, key files, and conventions see [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md).
 
+## Last Rev Workflow Demo Shortcut
+
+When the user asks for a new Last Rev workflow video/demo and provides a local migration script path like `.../scripts/migrations/migrate-*.ts`, this is a first-class shortcut. Do this before onboarding:
+
+1. **Read:** `skills/creative/last-rev-workflow-demo.md`
+2. **Scaffold:** run `./scripts/create_last_rev_workflow_demo.py --migration-script <path>`
+3. **Continue:** read the generated `_LAUNCH_PROMPT.md` and follow it through the `animated-explainer` pipeline.
+
+Do not ask for a landing page URL or CTA. The CTA is locked to `lastrev.com/start`. The migration script is the primary source material. If the user asks for a new Last Rev video but does not provide a migration script path or pasted migration content, ask only for that script/path.
+
 ## First Interaction — Onboarding
 
 When the user's first message is vague, exploratory, or asks what you can do ("make me a video", "what can you do?", "help me create something", "I want to make content"), read the onboarding skill **before** doing anything else:
@@ -229,6 +239,7 @@ If the folder has tracks, the proposal and asset stages should present them as o
 | `clip-factory` | Many clips from one long source | beta |
 | `podcast-repurpose` | Podcast highlights and derivatives | beta |
 | `cinematic` | Trailer, teaser, and mood-led edits | production |
+| `thechaosfm` | GTA-style political news and protest music videos for The ChaosFM brand | beta |
 | `animation` | Motion-graphics and animation-first videos | production |
 | `character-animation` | Local rigged cartoon characters and reusable character acting | beta |
 | `hybrid` | Source footage plus support visuals | production |

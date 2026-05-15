@@ -1,0 +1,411 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-acord-form-processing",
+  "pipeline_type": "animated-explainer",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-05-13T15:33:57.452546+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "last-rev-workflow",
+      "scenes": [
+        {
+          "id": "scene-01-set-the-scene",
+          "type": "text_card",
+          "description": "Narrative opening. Subject: one central ACORD operations question card surrounded by source chips. Subject motion: PDF, fax, broker export, and email chips drift inward while the central headline resolves. Scene: Last Rev five-glow ambient background with faint grid, brand chip top-right, caption pill bottom-center. Spatial framing: main card centered in the visual middle third across all ratios. Camera: N/A for HyperFrames-native scene; simulated gentle push-in only.",
+          "start_seconds": 0,
+          "end_seconds": 7.752,
+          "script_section_id": "s1",
+          "framing": "Landscape: wide centered card with four chips below. Square: compact card and wrapped chips. Vertical: tall centered card with chips stacked in two rows, clear of captions.",
+          "movement": "Ambient glows drift continuously. Hero card springs in, then source chips enter with a 6-10 frame stagger and settle around the center.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Overline: ACORD Processing. Headline: ACORD data should not wait overnight. Chip row: PDF, Fax, Broker export, Email.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "zoom_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Put the buyer in a real operations moment before introducing Last Rev.",
+          "narrative_role": "establish_context",
+          "information_role": "Viewer sees the scattered-source ACORD processing problem immediately.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "dark navy",
+            "amber gradient",
+            "drifting glow",
+            "source chips",
+            "center-weighted"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Centered ACORD hero card with source chips and ambient Last Rev background.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-02-stakes-stack",
+          "type": "animation",
+          "description": "Problem stakes scene. Subject: the current turnaround and form-type burden. Subject motion: three stat cards fly in vertically: 4-24 hrs, 12+ form types, exception waits. Scene: dark navy ambient background; muted red reserved for pain. Spatial framing: stat stack occupies center lane with safe caption clearance. Camera: N/A for HyperFrames-native scene; locked view.",
+          "start_seconds": 7.402,
+          "end_seconds": 17.332,
+          "script_section_id": "s2",
+          "framing": "Landscape: copy on the left, stat stack centered-right. Square and vertical: full vertical stack centered with generous panel widths.",
+          "movement": "Stat cards enter one after another from 28px below. Numbers count up after each card lands. No card text may overflow.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Overline: THE COST OF WAITING. Cards: 4-24 hrs, 12+ ACORD forms, Exceptions wait.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Show why the current queue costs time without inventing savings beyond the source.",
+          "narrative_role": "build_tension",
+          "information_role": "Viewer understands that the pain is delay plus volume, not just data entry.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "vertical stat stack",
+            "red pain accent",
+            "glass panels",
+            "centered composition"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Vertical ACORD pain-stat stack with count-up timing.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-03-guide",
+          "type": "text_card",
+          "description": "Guide scene. Subject: Last Rev beside the carrier team. Subject motion: two balanced cards appear: team control and volume off line. Scene: five-glow background with amber accent. Spatial framing: content centered in the middle half of the canvas, never top-heavy. Camera: N/A for HyperFrames-native scene; subtle dolly-in feel via scale.",
+          "start_seconds": 16.982,
+          "end_seconds": 27.273,
+          "script_section_id": "s3",
+          "framing": "Landscape: headline centered above two cards. Square: cards stack evenly. Vertical: cards sit in the middle 50% of the frame.",
+          "movement": "Headline fades in, then two guide cards rise in with a small stagger.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Headline: Your team keeps judgment. Cards: Team control, Volume off the BPO line.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Position Last Rev as the guide, not a replacement for carrier staff.",
+          "narrative_role": "resolution",
+          "information_role": "Viewer learns that Last Rev removes repeat volume while people retain judgment.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "guide cards",
+            "balanced center",
+            "human-control framing",
+            "amber accent"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Two-card guide scene with team-control and BPO-volume framing.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-04-onboarding",
+          "type": "diagram",
+          "description": "Onboarding scene. Subject: Last Rev learns carrier rules before automation. Subject motion: central Your rules hub appears, then six surrounding cards connect: form types, required fields, carrier validations, missing data, routing, clean output. Scene: ambient background with thin amber connectors. Spatial framing: hub centered with balanced grid around it. Camera: N/A for HyperFrames-native diagram scene.",
+          "start_seconds": 26.923,
+          "end_seconds": 36.418,
+          "script_section_id": "s4",
+          "framing": "Landscape: six-card grid around central hub. Square: 2x3 grid with hub spanning center. Vertical: stacked grid around hub with caption-safe lower margin.",
+          "movement": "Hub springs in first; cards connect with thin amber lines in a clockwise sequence.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Overline: WE LEARN YOUR RULES. Hub: Your rules. Cards: Form types, Required fields, Carrier validations, Missing data, Routing, Clean output.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "static",
+            "lens_mm": 35,
+            "lighting_key": "tungsten_warm",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Answer the buyer's onboarding concern before showing the workflow.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Viewer learns the workflow is built around their rules and exception logic.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "rules hub",
+            "amber connectors",
+            "balanced grid",
+            "carrier validations"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Six-card onboarding grid around central Your rules hub.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-05-workflow-flow",
+          "type": "diagram",
+          "description": "Workflow scene. Subject: Input -> Analysis -> Output ACORD processing flow. Subject motion: input, analysis, and output blocks enter from lower center; arrows draw after blocks land; system-of-record pill cycles through named platforms. Scene: semantic colors only here: blue input, violet analysis, green output. Spatial framing: lower centered flow, clear of caption pill. Camera: N/A for HyperFrames-native scene; simulated tracking along arrows.",
+          "start_seconds": 36.068,
+          "end_seconds": 48.854,
+          "script_section_id": "s5",
+          "framing": "Landscape: three columns centered in the middle-lower band. Square and vertical: stacked compact flow centered above captions.",
+          "movement": "Column cards spring in with 8-frame stagger. Arrows draw left to right. System pill cycles near output without covering captions.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Overline: THEN THE WORKFLOW RUNS. Input: ACORD PDFs, fax, broker exports. Analysis: identify, extract, validate. Output: system of record, exception queue, audit log.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "neon",
+            "depth_of_field": "deep",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "Show the ACORD flow as the practical result of onboarding.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Viewer sees what enters, what the workflow does, and where structured data goes.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "workflow diagram",
+            "blue input",
+            "violet analysis",
+            "green output",
+            "system pill"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Responsive Input -> Analysis -> Output ACORD workflow diagram.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-06-audit-receipts",
+          "type": "animation",
+          "description": "Audit explanation scene. Subject: one extracted ACORD field and receipt trail. Subject motion: selected field lights up, then receipt chips fan out: source page, AI model, instructions, validation result, confidence score. Scene: dark navy with amber trace line. Spatial framing: selected field centered; chips evenly distributed around it. Camera: N/A for HyperFrames-native scene; virtual zoom into selected field then pullback.",
+          "start_seconds": 48.504,
+          "end_seconds": 57.778,
+          "script_section_id": "s6",
+          "framing": "Landscape: selected row centered with chips left/right. Square: selected row above a 2x3 chip grid. Vertical: row upper-middle, chips below, caption clearance preserved.",
+          "movement": "Line item highlights, amber trace lines draw to each receipt chip, then a no-black-box label lands.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Overline: NOT A BLACK BOX. Title: Every field keeps its receipt. Chips: source page, AI model, instructions, validation, confidence.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "zoom_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Translate audit logs into plain-language proof.",
+          "narrative_role": "evidence",
+          "information_role": "Viewer understands why the output can be trusted and reviewed.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "audit chips",
+            "receipt trail",
+            "trace line",
+            "confidence score"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Traceability scene for selected ACORD field and receipt chips.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-07-trust-curve",
+          "type": "animation",
+          "description": "Trust curve scene. Subject: delegation grows only as confidence grows. Subject motion: trust slider moves from pilot to more volume while below-threshold fields route into a visible human queue. Scene: ambient background; neutral queue panel stays visible. Spatial framing: trust curve across center with exception queue underneath. Camera: N/A for HyperFrames-native scene; mild dolly-in via scale.",
+          "start_seconds": 57.428,
+          "end_seconds": 70.148,
+          "script_section_id": "s7",
+          "framing": "Landscape: slider across center with human queue underneath. Square: stacked slider and queue. Vertical: slider upper-middle, queue center, caption area clear.",
+          "movement": "Slider nudges forward in two stages. Low-confidence card routes into queue and remains visible.",
+          "transition_in": "fade",
+          "transition_out": "cross-dissolve",
+          "overlay_notes": "Must include: Below threshold -> human exception queue. Supporting line: Your team or ours, your call.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Make the confidence-threshold hedge visible before the volume claim.",
+          "narrative_role": "resolution",
+          "information_role": "Viewer sees how Last Rev expands responsibly.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "trust slider",
+            "human queue",
+            "guardrails",
+            "confidence threshold"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Trust slider scene with low-confidence card routing to human exception queue.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-08-exception-beat",
+          "type": "animation",
+          "description": "Standalone 60-85% trust beat. Subject: large 60-85% number and BPO volume bar moving down while human queue stays visible. Subject motion: percent lands first, BPO bar scales down, then exception-only copy resolves. Scene: ambient background, amber for percent, muted red only for BPO reduction. Spatial framing: percent centered and dominant. Camera: N/A for HyperFrames-native scene.",
+          "start_seconds": 69.798,
+          "end_seconds": 79.079,
+          "script_section_id": "s8",
+          "framing": "All ratios: percent centered in visual middle, BPO bar below, exception line above caption safe area.",
+          "movement": "60-85% springs in, BPO bar animates down to about one-third, human exception label remains visible.",
+          "transition_in": "cross-dissolve",
+          "transition_out": "fade",
+          "overlay_notes": "Exact on-screen line: AI handles 60-85%. Your team handles exceptions only.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Land the required 60-85% beat without implying humans disappear.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Viewer understands what volume moves and what humans still own.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "large percent",
+            "BPO volume bar",
+            "exception-only line",
+            "trust beat"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Standalone 60-85% beat with BPO bar moving down and exception line.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-09-cta",
+          "type": "text_card",
+          "description": "CTA scene. Subject: three-step pilot ladder and lastrev.com/start button. Subject motion: steps enter one by one, CTA button glows gently. Scene: ambient background with brand chip, caption pill, and exact URL. Spatial framing: CTA centered vertically with hint of ladder above and URL button below. Camera: N/A for HyperFrames-native text scene.",
+          "start_seconds": 78.729,
+          "end_seconds": 89.442,
+          "script_section_id": "s9",
+          "framing": "Landscape: ladder and CTA centered. Square: ladder compact. Vertical: ladder steps stack higher, CTA button remains above caption safe area.",
+          "movement": "CTA steps rise in with 0.25s stagger. Button fades and glows subtly for final seconds.",
+          "transition_in": "fade",
+          "transition_out": "fade",
+          "overlay_notes": "Steps: Built around your rules, live in as little as two weeks, six-to-eight-week pilot. Button: lastrev.com/start.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "tungsten_warm",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Give the buyer one simple next step and preserve exact CTA text.",
+          "narrative_role": "call_to_action",
+          "information_role": "Viewer knows the pilot path and URL.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "CTA ladder",
+            "amber button",
+            "exact URL",
+            "centered layout"
+          ],
+          "required_assets": [
+            {
+              "type": "hyperframes_scene",
+              "description": "Final CTA ladder with exact lastrev.com/start button.",
+              "source": "generate"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "renderer_family": "explainer-data",
+        "render_runtime": "hyperframes",
+        "visual_pattern": "approved Last Rev workflow-demo template adapted to ACORD terms",
+        "coverage": "Scenes cover script sections s1-s9 with no timeline gaps.",
+        "asset_feasibility": "All scene assets are HyperFrames-native HTML/CSS/GSAP scenes; no generated images or video clips required.",
+        "aspect_ratios": [
+          "1920x1080",
+          "1080x1080",
+          "1080x1920"
+        ],
+        "timing_source": "assets/audio/narration/revision_timeline.json",
+        "final_duration_seconds": 89.442
+      }
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "metadata": {
+    "slideshow_risk_score": {
+      "average": 0.17,
+      "verdict": "strong",
+      "dimensions": {
+        "repetition": {
+          "score": 0.0,
+          "reason": "Good variety"
+        },
+        "decorative_visuals": {
+          "score": 0.0,
+          "reason": "Most scenes have clear communicative purpose"
+        },
+        "weak_motion": {
+          "score": 0.0,
+          "reason": "Camera movement appears purposeful"
+        },
+        "weak_shot_intent": {
+          "score": 0.0,
+          "reason": "Strong shot intent coverage"
+        },
+        "typography_overreliance": {
+          "score": 1.0,
+          "reason": "Balanced text and visual content"
+        },
+        "unsupported_cinematic_claims": {
+          "score": 0.0,
+          "reason": "Not claiming cinematic treatment"
+        }
+      },
+      "render_runtime": "hyperframes"
+    }
+  }
+}

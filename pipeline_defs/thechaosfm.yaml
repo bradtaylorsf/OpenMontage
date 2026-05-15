@@ -1,0 +1,287 @@
+name: thechaosfm
+version: "1.0"
+description: >
+  The ChaosFM branded pipeline for GTA-inspired political news songs, source-led
+  political episodes, and source-free protest music videos. It uses the
+  news-song production system as its base, but defaults to The ChaosFM brand
+  identity: PS2/GTA political satire, no lyric captions by default, Pricedown
+  title openers, circular ChaosFM logo treatment, and an end subscribe animation.
+category: animation
+stability: beta
+default_checkpoint_policy: guided
+
+metadata:
+  brand:
+    name: "The ChaosFM"
+    slug: "thechaosfm"
+    guide: "brands/thechaosfm/BRAND_GUIDE.md"
+    style_playbook: "styles/thechaosfm-gta-political.yaml"
+    logo: "assets/brands/thechaosfm/the-chaos-fm-logo.png"
+    project_root: "projects/thechaosfm"
+  content_modes:
+    - id: sourced-political-news-song
+      description: "Music-led political/news episode with real article or data sources and source cards."
+      requires_sources: true
+    - id: source-free-protest-music-video
+      description: "Music-led protest or political satire video with no article sources and no source cards."
+      requires_sources: false
+  defaults:
+    project_root: "projects/thechaosfm"
+    canvas: "1920x1080"
+    caption_mode: "none"
+    source_cards: "only_when_sources_exist"
+    opening_branding:
+      enabled: true
+      font: "Pricedown"
+      title_style: "all_caps"
+      logo: "assets/brands/thechaosfm/the-chaos-fm-logo.png"
+      logo_mask: "circle"
+      placement: "centered below opening title"
+    end_branding:
+      enabled: true
+      logo: "assets/brands/thechaosfm/the-chaos-fm-logo.png"
+      logo_mask: "circle"
+      placement: "second-to-last scene, top center"
+      subscribe_animation: "spring bounce under logo"
+    final_shot:
+      keep_uncluttered: true
+
+reference_input:
+  supported: true
+  analysis_depth: standard
+  analysis_tools:
+    - video_analyzer
+    - transcript_fetcher
+    - video_downloader
+    - scene_detect
+    - frame_sampler
+
+extensions:
+  custom_scripts: true
+  custom_playbooks: true
+  custom_skills: true
+  custom_tools: true
+
+required_skills:
+  - pipelines/news-song/executive-producer
+  - pipelines/news-song/idea-director
+  - pipelines/news-song/proposal-director
+  - pipelines/news-song/capture-director
+  - pipelines/news-song/script-director
+  - pipelines/news-song/scene-director
+  - pipelines/news-song/asset-director
+  - pipelines/news-song/edit-director
+  - pipelines/news-song/compose-director
+  - meta/reviewer
+  - meta/checkpoint-protocol
+
+orchestration:
+  mode: executive-producer
+  skill: pipelines/news-song/executive-producer
+  budget_default_usd: 6.00
+  max_revisions_per_stage: 3
+  max_send_backs: 3
+  max_wall_time_minutes: 60
+
+compatible_playbooks:
+  recommended:
+    - thechaosfm-gta-political
+  also_works:
+    - ps2-dystopian-news-rap
+    - news-song-protest
+    - news-song
+  custom_allowed: true
+
+stages:
+  - name: idea
+    skill: pipelines/news-song/idea-director
+    produces:
+      - brief
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Song path identified under music_library or provided by user
+      - Content mode confirmed as sourced-political-news-song or source-free-protest-music-video
+      - Sources file required only for sourced mode
+      - The ChaosFM brand guide and style playbook are selected
+      - Opening title text confirmed for the Pricedown opener
+      - Caption mode defaults to none
+      - Canvas defaults to 1920x1080 for YouTube masters
+    success_criteria:
+      - Schema-valid brief artifact
+      - metadata.audio_path present and file exists
+      - metadata.brand.slug = "thechaosfm"
+      - metadata.caption_mode = "none"
+
+  - name: proposal
+    skill: pipelines/news-song/proposal-director
+    required_artifacts_in:
+      - brief
+    produces:
+      - proposal_packet
+      - decision_log
+    tools_available:
+      - transcriber
+      - audio_energy
+      - video_analyzer
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Whisper transcription complete with word-level timestamps
+      - The ChaosFM opener/end treatment is included in the production plan
+      - Source cards are included only if sources exist
+      - Provider/model choices are explicitly presented before paid generation
+      - Composition runtime options are presented per AGENT_GUIDE.md
+      - Cost estimate covers images, image-to-video clips, and render
+    success_criteria:
+      - Schema-valid proposal_packet artifact
+      - decision_log records brand selection and render runtime selection
+      - approval.status is "approved" before proceeding
+
+  - name: capture
+    skill: pipelines/news-song/capture-director
+    required_artifacts_in:
+      - brief
+      - proposal_packet
+    produces:
+      - capture_manifest
+    required_tools:
+      - playwright_recording
+    tools_available:
+      - playwright_recording
+    checkpoint_required: false
+    human_approval_default: false
+    review_focus:
+      - For source-free mode, capture_manifest records zero sources and capture is skipped
+      - For sourced mode, one screenshot or video is captured per source
+      - Captures are saved under projects/thechaosfm/<video-slug>/assets/screenshots/
+    success_criteria:
+      - capture_manifest exists
+      - Source-free mode has captures length 0
+      - Sourced mode captures length matches brief.sources.stories length
+
+  - name: script
+    skill: pipelines/news-song/script-director
+    required_artifacts_in:
+      - proposal_packet
+      - capture_manifest
+    produces:
+      - script
+    optional_tools:
+      - transcriber
+    tools_available:
+      - transcriber
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Lyric phrases are aligned to timestamps
+      - Concept beats are extracted independently of sentence boundaries
+      - Opening brand title and end subscribe scene are scheduled
+      - If source-free, no source flyout beats are invented
+    success_criteria:
+      - Schema-valid script artifact
+      - Song sections and timing cues have whisper-derived start/end times
+
+  - name: scene_plan
+    skill: pipelines/news-song/scene-director
+    required_artifacts_in:
+      - script
+      - capture_manifest
+    optional_artifacts_in:
+      - proposal_packet
+    produces:
+      - scene_plan
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - The ChaosFM opening/title/logo treatment is included at the beginning
+      - The ChaosFM logo plus subscribe animation is reserved for the second-to-last scene
+      - Final shot remains uncluttered
+      - Every scene maps to one primary concept beat, evidence beat, or instrumental b-roll angle
+      - No scene is longer than 5.0 seconds
+      - Source cards appear only for real source/evidence scenes
+    success_criteria:
+      - Schema-valid scene_plan artifact
+      - Every scene has start/end times aligned to script
+      - max(scene.end_seconds - scene.start_seconds) <= 5.0
+
+  - name: assets
+    skill: pipelines/news-song/asset-director
+    required_artifacts_in:
+      - scene_plan
+      - script
+      - capture_manifest
+    produces:
+      - asset_manifest
+    optional_tools:
+      - image_selector
+      - video_selector
+      - higgsfield_video
+    tools_available:
+      - image_selector
+      - video_selector
+      - higgsfield_video
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - The ChaosFM style prompt prefix is used for generated lyric/metaphor scenes
+      - The tracked brand logo is used for circular logo overlays
+      - Public figures are satirical and stylized
+      - No fake news screenshots are generated
+      - Hero scenes optionally animate via approved image-to-video provider
+    success_criteria:
+      - Schema-valid asset_manifest artifact
+      - Brand overlay assets exist
+
+  - name: edit
+    skill: pipelines/news-song/edit-director
+    required_artifacts_in:
+      - script
+      - scene_plan
+      - asset_manifest
+    produces:
+      - edit_decisions
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Captions are disabled by default
+      - Opening brand overlay timing is recorded
+      - End logo and subscribe timing is recorded
+      - Source flyouts appear only when sources exist
+    success_criteria:
+      - Schema-valid edit_decisions artifact
+      - edit_decisions.brand.slug = "thechaosfm"
+
+  - name: compose
+    skill: pipelines/news-song/compose-director
+    required_artifacts_in:
+      - edit_decisions
+      - asset_manifest
+    optional_artifacts_in:
+      - scene_plan
+    produces:
+      - render_report
+      - final_review
+    required_tools:
+      - video_compose
+    optional_tools:
+      - audio_mixer
+    tools_available:
+      - video_compose
+      - hyperframes_compose
+      - audio_mixer
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Output duration matches song duration within 1 second
+      - 1920x1080 YouTube master unless otherwise approved
+      - No lyric captions appear when caption_mode is none
+      - The ChaosFM opening logo/title and end subscribe treatment are visible
+      - Final shot is uncluttered
+    success_criteria:
+      - Schema-valid render_report artifact
+      - Output file exists and passes ffprobe validation
+      - self_review_completed is true with per-scene quality notes

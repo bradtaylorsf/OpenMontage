@@ -1,0 +1,181 @@
+{
+  "version": "1.0",
+  "project_id": "rave-queen-trailer",
+  "pipeline_type": "animation",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-05-14T05:56:21.541Z",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/rave_queen_exact_vo_higgsfield_kling3_v1.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30,
+          "duration_seconds": 118.442667,
+          "file_size_bytes": 143025861,
+          "platform_target": "review_motion_preview"
+        }
+      ],
+      "warnings": [
+        "This is a budget Higgsfield Kling v3.0 std motion pass, not the final Clean production pass.",
+        "Generated clips are 1280x720 source videos upscaled in the 1920x1080 Remotion render.",
+        "The existing 105-second ElevenLabs music bed remains looped under the 118.4-second VO."
+      ],
+      "verification_notes": [
+        "Generated 32 silent Higgsfield Kling v3.0 std image-to-video clips from the approved v4 storyboard frames.",
+        "All 32 clips were downloaded locally and mirrored into remotion-composer/public.",
+        "Composition validator passed before render with no missing assets or timing errors.",
+        "Remotion rendered the video-backed trailer using the approved Remotion runtime.",
+        "ffprobe confirmed 1920x1080, 30 fps, H.264 video, AAC audio, and 118.443s container duration.",
+        "32 mid-slot frames were sampled and assembled into a contact sheet for visual review.",
+        "blackdetect reported no black frame segments.",
+        "silencedetect reported no unexpected silence sections at noise=-45dB,d=0.8.",
+        "volumedetect measured mean volume -28.1 dB and max volume -7.0 dB; clipping was not detected."
+      ],
+      "render_grammar": "animation-first",
+      "slideshow_risk_score": {
+        "average": 0.1,
+        "verdict": "strong"
+      },
+      "decision_log_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/pipelines/rave-queen-trailer/decision_log.json",
+      "final_review_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_higgsfield_kling3_v1_final_review.json",
+      "metadata": {
+        "project_id": "rave-queen-trailer",
+        "title": "Rave Queen",
+        "render_runtime": "remotion",
+        "composition_id": "Explainer",
+        "composition_props": "/Users/bradtaylor/Documents/GitHub/OpenMontage/remotion-composer/public/demo-props/rave-queen-exact-vo-higgsfield-kling3-v1.json",
+        "contact_sheet_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/contact_sheet.jpg",
+        "visual_slot_count": 32,
+        "generated_clip_count": 32,
+        "higgfield_model": "kling3_0 std",
+        "credits_used": 200,
+        "created_at": "2026-05-14T05:55:14.091Z"
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/rave_queen_exact_vo_higgsfield_kling3_v1.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 118.442667,
+          "resolution": "1920x1080",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 143025861,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 32,
+          "frame_paths": [
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_01_2.500s_v4-01-domestic-exile.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_02_6.900s_v4-02-shay-shelter.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_03_9.800s_v4-03-chosen-family.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_04_12.000s_v4-04-rooftops.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_05_14.500s_v4-05-impossible-people.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_06_17.590s_v4-06-burak-levent-split.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_07_20.860s_v4-07-sarah-worlds.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_08_24.200s_v4-08-vanessa-love.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_09_27.230s_v4-09-scott-question.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_10_30.170s_v4-10-scott-owned-ending.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_11_33.670s_v4-11-scott-untouchable.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_12_37.280s_v4-12-danger-intelligent.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_13_40.630s_v4-13-dreamer-promise.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_14_43.850s_v4-14-not-quite-tech-fantasy.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_15_47.290s_v4-15-in-between-everyone-in.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_16_50.670s_v4-16-different-inside-it.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_17_54.460s_v4-17-power-escape-status-salvation.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_18_58.710s_v4-18-desire-currency.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_19_63.180s_v4-19-underground-neon-nights.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_20_68.000s_v4-20-alev-notices.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_21_72.900s_v4-21-repeating-performance.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_22_77.540s_v4-22-charm-lie-faces.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_23_82.090s_v4-23-trust-understood.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_24_85.920s_v4-24-mirror-truth.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_25_89.690s_v4-25-city-music-different.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_26_93.860s_v4-26-closest-know-more.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_27_98.065s_v4-27-romance-scam.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_28_102.575s_v4-28-stage-system.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_29_106.940s_v4-29-inside-it-all.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_30_110.400s_v4-30-victim-question.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_31_113.270s_v4-31-waking-up.jpg",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/slot_32_116.597s_v4-32-title-breath.jpg"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": []
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": []
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "animation-first",
+          "render_runtime_used": "remotion",
+          "runtime_swap_detected": false,
+          "runtime_swap_check": "ok — render_runtime remained Remotion as approved; only visual assets changed from stills to generated video clips.",
+          "motion_ratio_actual": 1,
+          "silent_downgrade_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": false,
+          "subtitles_present": false,
+          "coverage_ratio": 0,
+          "timing_drift_detected": false,
+          "issues": []
+        }
+      },
+      "issues_found": [],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "project_id": "rave-queen-trailer",
+        "title": "Rave Queen",
+        "review_type": "higgsfield-kling3-video-preview",
+        "contact_sheet_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/renders/review_frames_higgsfield_kling3_v1/contact_sheet.jpg",
+        "blackdetect": "no blackdetect events reported at d=0.2,pic_th=0.98",
+        "silencedetect": "no unexpected silence events reported at noise=-45dB,d=0.8",
+        "volumedetect": {
+          "mean_volume_db": -28.1,
+          "max_volume_db": -7
+        },
+        "generated_clip_count": 32,
+        "created_at": "2026-05-14T05:55:14.091Z"
+      }
+    }
+  },
+  "style_playbook": "comic-book-monochrome-neon-noir-no-gold",
+  "review": {
+    "status": "pass",
+    "notes": [
+      "Rendered the video-backed Remotion trailer and completed ffprobe, blackdetect, silencedetect, volumedetect, and contact-sheet review."
+    ]
+  },
+  "cost_snapshot": {
+    "stage_cost_usd": 0,
+    "total_cost_usd": 0
+  },
+  "metadata": {
+    "render_report_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_higgsfield_kling3_v1_render_report.json",
+    "final_review_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_higgsfield_kling3_v1_final_review.json",
+    "review_summary_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_higgsfield_kling3_v1_review_summary.json"
+  }
+}

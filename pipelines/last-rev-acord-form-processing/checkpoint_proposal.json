@@ -1,0 +1,637 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-acord-form-processing",
+  "pipeline_type": "animated-explainer",
+  "stage": "proposal",
+  "status": "completed",
+  "timestamp": "2026-05-13T15:09:08.968046+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "concept-a",
+          "title": "ACORD forms in minutes, not 24 hours",
+          "hook": "ACORD forms should move in minutes, not sit overnight.",
+          "narrative_structure": "data_narrative",
+          "visual_approach": "Approved Last Rev workflow treatment: five-glow ambient background, centered hero card, vertical pain-stat stack, guide cards, six-card onboarding grid, lower Input -> Analysis -> Output flow, audit-receipt scene, trust curve, standalone 60-85% beat, and CTA ladder. Rendered natively in HyperFrames for landscape, square, and vertical.",
+          "suggested_playbook": "last-rev-workflow",
+          "target_audience": "Carrier operations, underwriting operations, and back-office leaders who own high-volume ACORD processing and existing offshore or manual review lines.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 85,
+          "key_points": [
+            "ACORD forms currently sit in a 4-24 hour offshore or manual handoff.",
+            "Last Rev learns carrier rules before running the workflow.",
+            "The workflow identifies ACORD form types, extracts fields, validates against business rules, detects missing or inconsistent data, and routes underwriting exceptions.",
+            "Structured output can flow into Guidewire PolicyCenter, Duck Creek Policy, Insurity, Sapiens, Vertafore AMS360, Applied Epic, or documented integrations.",
+            "Every field keeps audit receipts: source page, model version, instructions, and confidence.",
+            "AI handles 60-85% of volume while the team handles exceptions only."
+          ],
+          "core_message": "Last Rev takes repeat ACORD processing volume off the BPO/manual line while preserving carrier rules, auditability, and human exceptions.",
+          "cta": "Start at lastrev.com/start.",
+          "tone": "Calm authority, conversational, buyer-centered, plain-spoken, sound-off-first, and careful not to frame AI as replacing humans.",
+          "grounded_in": [
+            "research_brief.data_points[0]",
+            "research_brief.data_points[2]",
+            "research_brief.data_points[3]",
+            "research_brief.audience_insights.misconceptions[1]",
+            "templates/last-rev-workflow-demo/preset.yaml Concept A"
+          ],
+          "why_this_works": "It leads with the source's clearest cycle-time contrast, then earns trust by showing onboarding, audit receipts, confidence thresholds, and the human exception queue before the 60-85% claim."
+        },
+        {
+          "id": "concept-b",
+          "title": "The exception queue stays human",
+          "hook": "The safest automation starts with the queue humans already trust.",
+          "narrative_structure": "story",
+          "visual_approach": "Same Last Rev visual system, but the opening follows a low-confidence ACORD field into the human exception queue before widening to show the full workflow.",
+          "suggested_playbook": "last-rev-workflow",
+          "target_audience": "Risk-sensitive underwriting and operations leaders who worry about black-box automation.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 82,
+          "key_points": [
+            "Carrier rules and thresholds are learned during onboarding.",
+            "Below-threshold fields route to the human exception queue.",
+            "Audit receipts explain each extracted field and routing decision."
+          ],
+          "core_message": "Last Rev earns trust by making the exception path visible before asking the team to delegate more volume.",
+          "cta": "Start at lastrev.com/start.",
+          "tone": "Reassuring, precise, compliance-aware, and slower on trust beats.",
+          "grounded_in": [
+            "research_brief.angles_discovered[1]",
+            "research_brief.angles_discovered[2]",
+            "research_brief.audience_insights.pain_points[3]"
+          ],
+          "why_this_works": "It addresses risk objections early, but it is less immediate than Concept A's 4-24 hour versus minutes contrast."
+        },
+        {
+          "id": "concept-c",
+          "title": "The per-form ROI model",
+          "hook": "Every ACORD form has a unit-cost story.",
+          "narrative_structure": "comparison",
+          "visual_approach": "Cost-and-cycle-time comparison with the approved stat stack and BPO-volume-down beat, still ending in the Last Rev CTA ladder.",
+          "suggested_playbook": "last-rev-workflow",
+          "target_audience": "Finance-adjacent operations leaders evaluating BPO contract renewal leverage.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 80,
+          "key_points": [
+            "Current offshore processing is a per-form or per-FTE cost line.",
+            "The source claims Last Rev targets 30-50% of BPO unit cost at higher speed.",
+            "60-85% of ACORD volume can move off the BPO line after cutover."
+          ],
+          "core_message": "The ACORD processing line is measurable enough to benchmark, pilot, and renegotiate.",
+          "cta": "Start at lastrev.com/start.",
+          "tone": "More financial and concise, with strong caveats around pilot validation.",
+          "grounded_in": [
+            "research_brief.data_points[3]",
+            "research_brief.data_points[6]",
+            "source-material/05-migration-script.ts comparison table"
+          ],
+          "why_this_works": "It is strong for ROI buyers, but the source's audit and exception details make Concept A the better master workflow demo."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "concept-a",
+        "rationale": "Concept A is locked by the approved Last Rev workflow-demo preset and is the best fit for the ACORD migration script because it balances speed, workflow specificity, auditability, and human exception routing.",
+        "modifications": [
+          "Use ACORD-specific source terms from the migration script instead of subcontractor bid terms.",
+          "Keep the CTA locked to lastrev.com/start.",
+          "Render all three ratios from the same HyperFrames content."
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animated-explainer",
+        "playbook": "last-rev-workflow",
+        "renderer_family": "explainer-data",
+        "render_runtime": "hyperframes",
+        "delivery_promise": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "source_required": false,
+          "tone_mode": "corporate",
+          "quality_floor": "presentable",
+          "approved_fallback": null
+        },
+        "music_source": {
+          "source_type": "ai_generated",
+          "provider": "elevenlabs",
+          "mood_direction": "Ambient Pulse: ambient instrumental pulse, sustained synth pads, subtle forward motion, no vocals, no sharp drums, 60-80 BPM, calm B2B software confidence.",
+          "estimated_cost_usd": 0.4
+        },
+        "voice_selection": {
+          "provider": "elevenlabs",
+          "voice_id": "SAz9YHcvj6GT2YYXdXww",
+          "rationale": "River is locked by the approved Last Rev preset and fits calm, conversational buyer guidance.",
+          "estimated_cost_usd": 0.6
+        },
+        "provider_rankings": {
+          "tts": [
+            {
+              "tool_name": "elevenlabs_tts",
+              "provider": "elevenlabs",
+              "weighted_score": 0.94,
+              "task_fit": 0.98,
+              "output_quality": 0.92,
+              "explanation": "Locked River voice with the best fit for the approved Last Rev narration style."
+            },
+            {
+              "tool_name": "openai_tts",
+              "provider": "openai",
+              "weighted_score": 0.72,
+              "task_fit": 0.72,
+              "output_quality": 0.78,
+              "explanation": "Available fallback, but switching voices would require approval."
+            },
+            {
+              "tool_name": "google_tts",
+              "provider": "google_tts",
+              "weighted_score": 0.62,
+              "task_fit": 0.6,
+              "output_quality": 0.65,
+              "explanation": "Available fallback, but less aligned with the locked calm-authority voice."
+            }
+          ],
+          "music": [
+            {
+              "tool_name": "music_gen",
+              "provider": "elevenlabs",
+              "weighted_score": 0.92,
+              "task_fit": 0.96,
+              "output_quality": 0.88,
+              "explanation": "Configured and locked by the approved Ambient Pulse plan."
+            }
+          ],
+          "image": [
+            {
+              "tool_name": "openai_image",
+              "provider": "openai",
+              "weighted_score": 0.5,
+              "task_fit": 0.38,
+              "output_quality": 0.8,
+              "explanation": "Available but not planned because this workflow video is HTML/CSS motion graphics, not generated still imagery."
+            },
+            {
+              "tool_name": "google_imagen",
+              "provider": "google_imagen",
+              "weighted_score": 0.48,
+              "task_fit": 0.36,
+              "output_quality": 0.78,
+              "explanation": "Available but not needed for the approved template."
+            }
+          ],
+          "video": [
+            {
+              "tool_name": "higgsfield_video",
+              "provider": "higgsfield",
+              "weighted_score": 0.34,
+              "task_fit": 0.2,
+              "output_quality": 0.82,
+              "explanation": "Available but not needed; generated video clips would fight the workflow-demo visual system."
+            }
+          ]
+        },
+        "stages": [
+          {
+            "stage": "research",
+            "tools": [],
+            "approach": "Use the local migration script and Last Rev preset files as primary research. No external claims are added.",
+            "fallback_if_unavailable": "If source material is incomplete, stop and ask only for the migration script or pasted content."
+          },
+          {
+            "stage": "proposal",
+            "tools": [],
+            "approach": "Surface provider menu, present Remotion and HyperFrames, and select HyperFrames because the approved preset depends on HTML/CSS/GSAP ambient motion.",
+            "fallback_if_unavailable": "If HyperFrames becomes unavailable later, stop and surface a blocker before any runtime swap."
+          },
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "Write a nine-beat StoryBrand-style narration using ACORD terms from the migration script and caption-safe language.",
+            "fallback_if_unavailable": "If the narration runs long, compress the process details while preserving auditability, exception routing, and the 60-85% beat."
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [],
+            "approach": "Map each beat to the approved Last Rev visual pattern with responsive layout notes for landscape, square, and vertical.",
+            "fallback_if_unavailable": "If vertical layout is dense, simplify labels without changing the claims."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "elevenlabs_tts",
+                "role": "River narration",
+                "provider": "elevenlabs",
+                "available": true,
+                "estimated_cost_usd": 0.6,
+                "why_this_provider": "Locked voice for the Last Rev workflow preset."
+              },
+              {
+                "tool_name": "music_gen",
+                "role": "Ambient Pulse music bed",
+                "provider": "elevenlabs",
+                "available": true,
+                "estimated_cost_usd": 0.4,
+                "why_this_provider": "Locked music direction for the preset; no user library tracks were available."
+              },
+              {
+                "tool_name": "subtitle_gen",
+                "role": "SRT sidecars and caption timing",
+                "provider": "openmontage",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Local caption generation supports required sidecars."
+              }
+            ],
+            "approach": "Generate narration, generate or reuse approved Ambient Pulse music, normalize audio, and build caption sidecars.",
+            "fallback_if_unavailable": "If ElevenLabs voice or music fails, escalate before switching providers or proceeding without music."
+          },
+          {
+            "stage": "edit",
+            "tools": [],
+            "approach": "Create exact cut timings, caption placement, music ducking, and all three target render definitions while carrying render_runtime=hyperframes unchanged.",
+            "fallback_if_unavailable": "If narration timing drifts, revise script timings rather than squeezing captions."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "Final composition router",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "OpenMontage compose tool dispatches to the locked runtime."
+              },
+              {
+                "tool_name": "hyperframes_compose",
+                "role": "HTML/CSS/GSAP render, lint, and validate",
+                "provider": "hyperframes",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Best fit for the approved Last Rev ambient-motion template."
+              },
+              {
+                "tool_name": "audio_mixer",
+                "role": "Final narration/music mix",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Local FFmpeg processing is available and matches the production spec."
+              }
+            ],
+            "approach": "Render 1920x1080, 1080x1080, and 1080x1920 MP4s with burned-in captions and sidecar SRTs.",
+            "fallback_if_unavailable": "If HyperFrames fails, stop and report the blocker. Do not silently swap to Remotion or FFmpeg."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "HyperFrames versus Remotion",
+            "recommendation": "Use HyperFrames for this preset.",
+            "quality_impact": "HyperFrames best matches the approved HTML/CSS/GSAP ambient-motion system; Remotion would be a strong React component option but would require recreating the approved template."
+          },
+          {
+            "tradeoff": "ElevenLabs River versus OpenAI or Google TTS",
+            "recommendation": "Use ElevenLabs River.",
+            "quality_impact": "River is the locked voice and preserves continuity with the approved Last Rev workflow-demo series."
+          },
+          {
+            "tradeoff": "Generated Ambient Pulse versus no music",
+            "recommendation": "Use generated Ambient Pulse music.",
+            "quality_impact": "The music gives the 85-second explainer subtle forward motion without adding visual clutter."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Locked premium path: HyperFrames, ElevenLabs River, Ambient Pulse, three MP4 ratios.",
+            "total_cost_usd": 1.0,
+            "quality_level": "premium",
+            "what_changes": "No changes; this is the approved preset path."
+          },
+          {
+            "description": "Standard fallback: HyperFrames with OpenAI TTS if River is blocked.",
+            "total_cost_usd": 0.4,
+            "quality_level": "standard",
+            "what_changes": "Voice continuity changes and would require approval."
+          },
+          {
+            "description": "Budget fallback: HyperFrames with no generated music.",
+            "total_cost_usd": 0.6,
+            "quality_level": "budget",
+            "what_changes": "The video loses the approved Ambient Pulse bed and would require approval."
+          }
+        ],
+        "decision_log_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/pipelines/last-rev-acord-form-processing/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 1.0,
+        "line_items": [
+          {
+            "tool": "elevenlabs_tts",
+            "operation": "Generate approximately 85 seconds of River narration",
+            "quantity": 1,
+            "estimated_usd": 0.6,
+            "notes": "Exact spend depends on final character count and provider billing."
+          },
+          {
+            "tool": "music_gen",
+            "operation": "Generate Ambient Pulse music bed",
+            "quantity": 1,
+            "estimated_usd": 0.4,
+            "notes": "No music files were found in music_library except .DS_Store."
+          },
+          {
+            "tool": "hyperframes_compose",
+            "operation": "Render three local MP4 outputs",
+            "quantity": 3,
+            "estimated_usd": 0,
+            "notes": "Local render through Node, Chrome, FFmpeg, and HyperFrames."
+          }
+        ],
+        "budget_verdict": "no_budget_set",
+        "savings_options": [
+          "Use OpenAI or Google TTS only if River is blocked and the user approves the voice change.",
+          "Proceed without generated music only if the user approves dropping the locked Ambient Pulse bed."
+        ]
+      },
+      "approval": {
+        "status": "approved",
+        "user_notes": "User approved the locked preset path on 2026-05-13.",
+        "approved_budget_usd": 1.0
+      },
+      "metadata": {
+        "project_slug": "last-rev-acord-form-processing",
+        "workflow_name": "ACORD Form Processing",
+        "provider_menu_summary": {
+          "composition_runtimes": {
+            "ffmpeg": true,
+            "remotion": true,
+            "hyperframes": true
+          },
+          "tts": "3/5 configured: elevenlabs, google_tts, openai",
+          "music_generation": "1/2 configured: elevenlabs",
+          "image_generation": "3/9 configured: google_imagen, multi, openai",
+          "video_generation": "1/16 configured: higgsfield",
+          "video_post": "9/9 configured: ffmpeg, hyperframes"
+        },
+        "runtime_doctor": "hyperframes doctor passed with Node.js v22.22.2, FFmpeg 8.1, Chrome, and Docker running.",
+        "music_library_scan": "No usable tracks found in music_library."
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "last-rev-acord-form-processing",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Pipeline for the ACORD workflow demo",
+          "options_considered": [
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.96,
+              "reason": "Locked by the Last Rev workflow-demo shortcut and fits a fully generated motion-graphics explainer."
+            },
+            {
+              "option_id": "screen-demo",
+              "label": "screen-demo",
+              "score": 0.35,
+              "reason": "Useful for real app walkthroughs, but the source is a migration script and approved preset rather than a UI recording.",
+              "rejected_because": "Wrong pipeline shape for this brief."
+            },
+            {
+              "option_id": "hybrid",
+              "label": "hybrid",
+              "score": 0.28,
+              "reason": "No source footage was supplied or needed.",
+              "rejected_because": "The Last Rev preset is generated motion graphics."
+            }
+          ],
+          "selected": "animated-explainer",
+          "reason": "The AGENT_GUIDE Last Rev shortcut explicitly routes migration-script workflow demos to animated-explainer.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Creative concept",
+          "options_considered": [
+            {
+              "option_id": "concept-a",
+              "label": "ACORD forms in minutes, not 24 hours",
+              "score": 0.94,
+              "reason": "Best balances the source's speed contrast, workflow specificity, auditability, and exception routing."
+            },
+            {
+              "option_id": "concept-b",
+              "label": "The exception queue stays human",
+              "score": 0.78,
+              "reason": "Strong for trust objections but less immediate as a master workflow demo.",
+              "rejected_because": "Secondary angle."
+            },
+            {
+              "option_id": "concept-c",
+              "label": "The per-form ROI model",
+              "score": 0.7,
+              "reason": "Strong for finance buyers but narrower than the approved preset story.",
+              "rejected_because": "Too cost-led for the main Last Rev workflow treatment."
+            }
+          ],
+          "selected": "concept-a",
+          "reason": "Concept A is locked by the approved Last Rev workflow-demo preset and is the strongest fit for this migration script.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.95,
+              "reason": "Best fit for the approved Last Rev HTML/CSS/GSAP ambient-motion template, kinetic typography, and responsive three-ratio layouts."
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.72,
+              "reason": "Available and strong for React scene components, stat cards, charts, and caption burn.",
+              "rejected_because": "Would require recreating the approved HyperFrames template instead of adapting it."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.25,
+              "reason": "Available for final muxing and encoding.",
+              "rejected_because": "FFmpeg alone cannot deliver the required ambient motion, responsive layouts, or GSAP scene animation."
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "The approved Last Rev preset depends on HyperFrames for the ambient-motion HTML/CSS/GSAP treatment, and hyperframes doctor passed.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.93
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Visual playbook",
+          "options_considered": [
+            {
+              "option_id": "last-rev-workflow",
+              "label": "Last Rev Workflow",
+              "score": 0.96,
+              "reason": "Locked by the preset and contains the exact brand, motion, caption, and quality rules."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "Flat Motion Graphics",
+              "score": 0.62,
+              "reason": "Compatible base style but not specific enough for Last Rev's approved brand treatment.",
+              "rejected_because": "Superseded by the custom Last Rev workflow playbook."
+            },
+            {
+              "option_id": "clean-professional",
+              "label": "Clean Professional",
+              "score": 0.48,
+              "reason": "Readable corporate style, but less distinctive and less motion-led.",
+              "rejected_because": "Does not preserve the approved workflow-demo look."
+            }
+          ],
+          "selected": "last-rev-workflow",
+          "reason": "The Last Rev workflow playbook is the approved visual system for this series.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration voice",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-river",
+              "label": "ElevenLabs River",
+              "score": 0.95,
+              "reason": "Locked by the approved preset and configured on this machine."
+            },
+            {
+              "option_id": "openai-tts",
+              "label": "OpenAI TTS",
+              "score": 0.7,
+              "reason": "Configured fallback with good quality.",
+              "rejected_because": "Voice change would break the approved series continuity unless explicitly approved."
+            },
+            {
+              "option_id": "google-tts",
+              "label": "Google TTS",
+              "score": 0.6,
+              "reason": "Configured fallback.",
+              "rejected_because": "Less aligned with the locked calm-authority read."
+            }
+          ],
+          "selected": "elevenlabs-river",
+          "reason": "River is part of the locked Last Rev workflow-demo audio package.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.93
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-ambient-pulse",
+              "label": "ElevenLabs Ambient Pulse",
+              "score": 0.91,
+              "reason": "Locked by the preset and configured through the music_gen provider."
+            },
+            {
+              "option_id": "user-library",
+              "label": "music_library track",
+              "score": 0.1,
+              "reason": "The music_library folder contains no usable tracks.",
+              "rejected_because": "No track available."
+            },
+            {
+              "option_id": "no-music",
+              "label": "No music",
+              "score": 0.35,
+              "reason": "Would reduce cost and avoid generation.",
+              "rejected_because": "Drops a locked part of the approved preset."
+            }
+          ],
+          "selected": "elevenlabs-ambient-pulse",
+          "reason": "Ambient Pulse is the approved Last Rev music bed and supports the calm B2B motion style.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.89
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Motion requirement",
+          "options_considered": [
+            {
+              "option_id": "motion-led",
+              "label": "Motion-led workflow demo",
+              "score": 0.94,
+              "reason": "Required by the Last Rev preset: ambient motion in every scene and foreground GSAP animation."
+            },
+            {
+              "option_id": "still-led",
+              "label": "Still-led animatic",
+              "score": 0.22,
+              "reason": "Could be cheaper but would not match the approved treatment.",
+              "rejected_because": "Still-image fallback is not approved for this preset."
+            }
+          ],
+          "selected": "motion-led",
+          "reason": "The deliverable depends on continuous ambient motion, responsive scene animation, and burned-in captions.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        }
+      ]
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "review": {
+    "stage": "proposal",
+    "round": 1,
+    "decision": "PASS",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "suggestions": 0,
+      "nitpicks": 0,
+      "playbook_violations": 0,
+      "success_criteria_met": "6/6; user approved on 2026-05-13"
+    }
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0,
+    "total_reserved_usd": 1.0,
+    "budget_remaining_usd": 0
+  },
+  "metadata": {
+    "approval": "User replied approved on 2026-05-13."
+  }
+}

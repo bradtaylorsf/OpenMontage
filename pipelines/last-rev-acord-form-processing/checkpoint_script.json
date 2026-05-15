@@ -1,0 +1,231 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-acord-form-processing",
+  "pipeline_type": "animated-explainer",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-05-13T15:33:57.429659+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "ACORD Form Processing - Last Rev Workflow Demo",
+      "total_duration_seconds": 89.442,
+      "sections": [
+        {
+          "id": "s1",
+          "label": "Set the Scene",
+          "text": "Picture the morning a carrier needs a clean answer, but the ACORD data is split across PDFs, faxes, broker exports, and email.",
+          "start_seconds": 0.0,
+          "end_seconds": 7.752,
+          "speaker_directions": "Start calm and concrete. Put the buyer in a real operations moment before naming Last Rev.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Centered hero card with ACORD source chips orbiting lightly: PDF, fax, broker export, email.",
+              "timestamp_seconds": 0.6
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "ACORD",
+              "phonetic": "AY-cord"
+            }
+          ],
+          "source_ref": "research_brief.data_points[1]; source-material/05-migration-script.ts hero and input sections"
+        },
+        {
+          "id": "s2",
+          "label": "The Stakes",
+          "text": "Manual teams or offshore processors can keep the queue moving. But each form can still wait four to twenty-four hours before underwriting sees the exception.",
+          "start_seconds": 7.752,
+          "end_seconds": 17.332,
+          "speaker_directions": "Matter-of-fact. Let the wait time land without sounding alarmist.",
+          "enhancement_cues": [
+            {
+              "type": "stat_card",
+              "description": "Vertical stat stack enters one card at a time: 4-24 hrs, 12+ ACORD form types, exception waits.",
+              "timestamp_seconds": 8.6
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.data_points[0]; source-material/05-migration-script.ts stats and problem sections"
+        },
+        {
+          "id": "s3",
+          "label": "The Guide",
+          "text": "Last Rev works beside the team. Judgment stays with your underwriters and operations leaders. Repeat processing volume comes off the existing manual or BPO line.",
+          "start_seconds": 17.332,
+          "end_seconds": 27.273,
+          "speaker_directions": "Reassuring guide tone. Emphasize that people remain in control.",
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Two balanced cards: Your team stays in control, Last Rev takes volume off the line.",
+              "timestamp_seconds": 18.0
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "BPO",
+              "phonetic": "bee pee oh"
+            }
+          ],
+          "source_ref": "decisions-locked.md non-negotiable framing; research_brief.audience_insights.misconceptions[0]"
+        },
+        {
+          "id": "s4",
+          "label": "Onboarding",
+          "text": "We start by learning your rules: form types, required fields, carrier validations, missing-field flags, routing rules, and what clean output should look like.",
+          "start_seconds": 27.273,
+          "end_seconds": 36.418,
+          "speaker_directions": "Collaborative and practical. This should feel like Last Rev embeds before automating.",
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Six-card onboarding grid around a central Your Rules hub: form types, fields, validations, missing data, routing, clean output.",
+              "timestamp_seconds": 26.0
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "templates/last-rev-workflow-demo/preset.yaml onboarding beat; source-material/05-migration-script.ts analysis and process sections"
+        },
+        {
+          "id": "s5",
+          "label": "Workflow",
+          "text": "Then the workflow runs where the work already arrives. ACORD 1, 3, 25, 125, 130, and the rest are identified, extracted, checked, and prepared for your system of record.",
+          "start_seconds": 36.418,
+          "end_seconds": 48.854,
+          "speaker_directions": "Smooth bridge from onboarding into execution. Keep the ACORD list crisp and confident.",
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Lower centered Input -> Analysis -> Output flow with ACORD forms, validation, and system-of-record output.",
+              "timestamp_seconds": 35.0
+            },
+            {
+              "type": "animation",
+              "description": "System pill cycles through Guidewire, Duck Creek, Insurity, Sapiens, Vertafore, Applied Epic.",
+              "timestamp_seconds": 42.0
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "ACORD",
+              "phonetic": "AY-cord"
+            },
+            {
+              "word": "Guidewire",
+              "phonetic": "GUIDE-wire"
+            },
+            {
+              "word": "Sapiens",
+              "phonetic": "SAY-pee-enz"
+            },
+            {
+              "word": "Vertafore",
+              "phonetic": "VER-tuh-fore"
+            }
+          ],
+          "source_ref": "research_brief.data_points[1]; research_brief.data_points[4]; source-material/05-migration-script.ts flow and FAQ sections"
+        },
+        {
+          "id": "s6",
+          "label": "Audit",
+          "text": "The output is not a black box. Every field keeps its receipt: source page, AI model, instructions, validation result, and confidence score.",
+          "start_seconds": 48.854,
+          "end_seconds": 57.778,
+          "speaker_directions": "Slow slightly on not a black box. Make auditability feel simple and useful.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Selected extracted field traces to receipt chips: source page, AI model, instructions, validation, confidence.",
+              "timestamp_seconds": 49.0
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.audience_insights.misconceptions[1]; source-material/05-migration-script.ts process and compliance sections"
+        },
+        {
+          "id": "s7",
+          "label": "Trust Curve",
+          "text": "That is how the team starts small, watches the workflow, and expands only when the guardrails are working. Anything below your confidence threshold goes to a human exception queue, your team or ours, your call.",
+          "start_seconds": 57.778,
+          "end_seconds": 70.148,
+          "speaker_directions": "Trust-building cadence. The exception queue line should sound like reassurance.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Trust slider moves from pilot to more volume while low-confidence fields route into a visible human queue.",
+              "timestamp_seconds": 57.0
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.audience_insights.misconceptions[0]; source-material/05-migration-script.ts process and FAQ confidence-threshold language"
+        },
+        {
+          "id": "s8",
+          "label": "Exception Beat",
+          "text": "As trust builds, AI handles sixty to eighty-five percent. That volume comes off the BPO line. Your team handles exceptions only.",
+          "start_seconds": 70.148,
+          "end_seconds": 79.079,
+          "speaker_directions": "Give this its own clean emphasis. Do not rush the final sentence.",
+          "enhancement_cues": [
+            {
+              "type": "stat_card",
+              "description": "Standalone 60-85% trust beat with BPO volume bar moving down and human queue still visible.",
+              "timestamp_seconds": 68.5
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "BPO",
+              "phonetic": "bee pee oh"
+            }
+          ],
+          "source_ref": "research_brief.data_points[3]; decisions-locked.md required 60-85% beat"
+        },
+        {
+          "id": "s9",
+          "label": "CTA",
+          "text": "Built around your rules. Live in as little as two weeks. Start with a six-to-eight-week pilot plan at lastrev.com/start.",
+          "start_seconds": 79.079,
+          "end_seconds": 89.442,
+          "speaker_directions": "Helpful invitation, not a hard sell. Let the URL be clear.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "CTA ladder: learn rules, pilot, expand volume, lastrev.com/start button.",
+              "timestamp_seconds": 77.0
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "proposal_packet.production_plan CTA; source-material/05-migration-script.ts FAQ pilot timing"
+        }
+      ],
+      "metadata": {
+        "word_count_estimate": 224,
+        "target_words_for_85s_at_150wpm": 213,
+        "storybrand_mapping": {
+          "character": "Carrier operations or underwriting operations leader responsible for high-volume ACORD processing",
+          "problem": "ACORD form data arrives across PDFs, faxes, broker exports, and email while manual or offshore processing adds hours and hides audit burden",
+          "guide": "Last Rev learns the team's rules and takes repeat processing volume off the existing manual or BPO line",
+          "plan": "Learn rules, run the workflow where work arrives, keep receipts and human exceptions visible",
+          "success": "Faster ACORD throughput with judgment and exceptions still owned by people",
+          "failure_to_avoid": "Overnight handoffs, queue delays, black-box output, and uncontrolled exception routing"
+        },
+        "required_phrase_on_screen": "AI handles 60-85%. Your team handles exceptions only.",
+        "cta_url": "lastrev.com/start",
+        "source_mode": "local migration script primary",
+        "timing_source": "assets/audio/narration/revision_timeline.json",
+        "tempo_fit_factor": 1.09
+      }
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "metadata": {
+    "final_duration_seconds": 89.442
+  }
+}

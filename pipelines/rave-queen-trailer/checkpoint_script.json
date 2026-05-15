@@ -1,0 +1,1065 @@
+{
+  "version": "1.0",
+  "project_id": "rave-queen-trailer",
+  "pipeline_type": "animation",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-05-12T01:35:57.436094+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "Rave Queen - Exact VO Per-Concept Storyboard Script",
+      "total_duration_seconds": 105,
+      "sections": [
+        {
+          "id": "rq-vo-01",
+          "label": "Domestic Exile",
+          "text": "Alev came to San Francisco trying to outrun a life that no longer felt like hers.",
+          "start_seconds": 0.0,
+          "end_seconds": 6.1,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev in Noy and Zara's apartment, half-lit in a doorway with a packed bag, trying to leave a life that no longer belongs to her; Noy is a dim figure behind her, Zara sits severe in the background, broken coffee cup on the floor, rain on the window.",
+              "timestamp_seconds": 0.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-02",
+          "label": "Shay Shelter",
+          "text": "Shay gave her a couch.",
+          "start_seconds": 6.1,
+          "end_seconds": 8.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Shay's Russian Hill living room at night; a worn couch made into a temporary bed, Shay standing nearby with quiet concern, Alev sitting small but awake under a black coat.",
+              "timestamp_seconds": 6.1
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-03",
+          "label": "Coffee Ritual",
+          "text": "Coffee.",
+          "start_seconds": 8.0,
+          "end_seconds": 9.9,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Extreme close-up of Turkish coffee in a copper cezve, steam curling like white ink over black negative space, tiny cyan phone reflection in the counter, no visible faces.",
+              "timestamp_seconds": 8.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-04",
+          "label": "Chosen Family",
+          "text": "A version of family.",
+          "start_seconds": 9.9,
+          "end_seconds": 11.4,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev and Shay at a small kitchen table, coffee between them, city window behind, a fragile version of family forming in silence.",
+              "timestamp_seconds": 9.9
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-05",
+          "label": "Parties Begin",
+          "text": "Then came the parties.",
+          "start_seconds": 11.4,
+          "end_seconds": 12.9,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev entering an underground San Francisco party, bodies as black silhouettes, club haze and sparse purple neon in background signs only.",
+              "timestamp_seconds": 11.4
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-06",
+          "label": "Rooftops",
+          "text": "The rooftops.",
+          "start_seconds": 12.9,
+          "end_seconds": 14.8,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Noir rooftop party above San Francisco, Alev at the edge looking over the city while beautiful strangers blur behind her, rain-slick railings and cyan skyline flecks.",
+              "timestamp_seconds": 12.9
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-07",
+          "label": "Impossible People",
+          "text": "The impossible people.",
+          "start_seconds": 14.8,
+          "end_seconds": 16.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "VIP room full of impossible people: Mr. Gold in shadow, Sarah gliding through, Scott unseen or partly obscured, Burak and Levent glimpsed in the crowd, all grayscale with purple neon reflections.",
+              "timestamp_seconds": 14.8
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-08",
+          "label": "Burak Money",
+          "text": "Burak had money.",
+          "start_seconds": 16.0,
+          "end_seconds": 17.2,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Burak alone under rain-lit street neon, broad silhouette, expensive jacket and phone glow suggesting money and pressure, no readable bank text.",
+              "timestamp_seconds": 16.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-09",
+          "label": "Levent Credibility",
+          "text": "Levent had credibility.",
+          "start_seconds": 17.2,
+          "end_seconds": 18.4,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Levent in a sharp blazer against a glass office wall and night skyline, composed and skeptical, a subtle lanyard/badge shape without readable logo.",
+              "timestamp_seconds": 17.2
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-10",
+          "label": "Sarah Between Worlds",
+          "text": "Sarah knew how to move between worlds.",
+          "start_seconds": 18.4,
+          "end_seconds": 21.1,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Sarah in a split doorway between a warm private room and a cold nightclub corridor, moving between worlds with tactical grace, Vanessa's red hair just visible behind one side.",
+              "timestamp_seconds": 18.4
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-11",
+          "label": "Vanessa Love",
+          "text": "Vanessa believed love could still mean something in this city.",
+          "start_seconds": 21.1,
+          "end_seconds": 24.9,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Vanessa with restrained dark-red hair accent, holding Sarah's hand at a table with implied marriage papers and a ring box, her expression believing love can survive the city.",
+              "timestamp_seconds": 21.1
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-12",
+          "label": "Scott Question",
+          "text": "And Scott?",
+          "start_seconds": 24.9,
+          "end_seconds": 27.2,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A charged empty VIP doorway just before Scott appears, cigarette smoke, a whiskey glass, a laptop glow, everyone's attention turning toward an unseen arrival.",
+              "timestamp_seconds": 24.9
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-13",
+          "label": "Scott Owns Ending",
+          "text": "Scott walked in like he already owned the ending.",
+          "start_seconds": 27.2,
+          "end_seconds": 30.6,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Scott walking into a black-and-white VIP room like he owns the ending, tailored coat, city lights behind him, eyes already measuring the room.",
+              "timestamp_seconds": 27.2
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-14",
+          "label": "Beautiful Precise Untouchable",
+          "text": "Beautiful. Precise. Untouchable.",
+          "start_seconds": 30.6,
+          "end_seconds": 31.8,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Scott in close-up, beautiful and precise, face cut by hard ink shadows, untouched by the chaos around him, glass and laptop edge lights reflecting cyan.",
+              "timestamp_seconds": 30.6
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-15",
+          "label": "Danger Intelligent",
+          "text": "The kind of man who makes danger feel intelligent.",
+          "start_seconds": 31.8,
+          "end_seconds": 35.2,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Scott at a table with a laptop, phone, and abstract target reflections, making danger feel intelligent rather than violent; the room feels like a chessboard.",
+              "timestamp_seconds": 31.8
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-16",
+          "label": "Dreamer Promise",
+          "text": "He arrived with a promise called Dreamer.",
+          "start_seconds": 35.2,
+          "end_seconds": 37.9,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Scott presenting Dreamer on a phone to the group; the phone shows abstract dream imagery, Alev and Burak drawn toward it while Levent and Shay stay wary.",
+              "timestamp_seconds": 35.2
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-17",
+          "label": "Not Quite Technology",
+          "text": "Not quite technology.",
+          "start_seconds": 37.9,
+          "end_seconds": 39.1,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Abstract noir close-up of Dreamer as almost-technology: phone, code-like light, biometric shapes, cables and reflections, no readable UI text.",
+              "timestamp_seconds": 37.9
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-18",
+          "label": "Not Quite Fantasy",
+          "text": "Not quite fantasy.",
+          "start_seconds": 39.1,
+          "end_seconds": 40.3,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Dreamer as almost-fantasy: dancers dissolving into water, smoke, and dream forms inside a phone glow, city black around the image.",
+              "timestamp_seconds": 39.1
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-19",
+          "label": "In Between",
+          "text": "Something in between.",
+          "start_seconds": 40.3,
+          "end_seconds": 41.5,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A liminal scene between club and dream: Alev's face reflected in a phone screen where neon fish, waveform lines, and city rain overlap.",
+              "timestamp_seconds": 40.3
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-20",
+          "label": "Everyone Wanted In",
+          "text": "Soon everyone wanted in.",
+          "start_seconds": 41.5,
+          "end_seconds": 43.1,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "The whole circle gathers around Scott's Dreamer demo at a bar table; Burak leans in, Vanessa watches, Sarah observes, Shay and Levent skeptical, Alev caught by the glow.",
+              "timestamp_seconds": 41.5
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-21",
+          "label": "Different Inside It",
+          "text": "Everyone saw something different inside it.",
+          "start_seconds": 43.1,
+          "end_seconds": 45.3,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Five fractured reflections in glossy black glass: Burak, Levent, Sarah, Vanessa, Shay, and Alev each seeing a different promise inside the same Dreamer light.",
+              "timestamp_seconds": 43.1
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-22",
+          "label": "Power Escape Status Salvation",
+          "text": "Power. Escape. Status. Salvation.",
+          "start_seconds": 45.3,
+          "end_seconds": 46.8,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Four-panel noir composition within one frame: Burak reaching for power, Alev seeking escape, Levent measuring status, Vanessa seeking salvation, all divided by hard ink gutters.",
+              "timestamp_seconds": 45.3
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-23",
+          "label": "Desire Currency",
+          "text": "But San Francisco has a way of turning desire into currency.",
+          "start_seconds": 46.8,
+          "end_seconds": 51.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "San Francisco skyline as a financial machine: club bracelets, crypto wallet glow, cash shadows, and rain streets turning desire into currency, no readable numbers.",
+              "timestamp_seconds": 46.8
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-24",
+          "label": "Clubs Crypto Intimacy Neon",
+          "text": "And somewhere between underground clubs, crypto money, curated intimacy, and sleepless neon nights\u2026",
+          "start_seconds": 51.0,
+          "end_seconds": 56.6,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Dense montage of underground clubs, crypto-money glow, curated intimacy, and sleepless neon nights; Alev moves through overlapping club, rooftop, and laptop reflections.",
+              "timestamp_seconds": 51.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-25",
+          "label": "Repeating Feeling",
+          "text": "Alev begins to notice the same feeling repeating itself.",
+          "start_seconds": 56.6,
+          "end_seconds": 60.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev in profile watching Scott repeat the same gesture to different people, three ghosted silhouettes of the pitch layered behind him like a pattern.",
+              "timestamp_seconds": 56.6
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-26",
+          "label": "Same Performance",
+          "text": "The same performance.",
+          "start_seconds": 60.0,
+          "end_seconds": 61.2,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Scott performing charm at separate tables in echoed poses, Sarah visible in one reflection, the repetition staged like a theater routine.",
+              "timestamp_seconds": 60.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-27",
+          "label": "Same Charm",
+          "text": "The same charm.",
+          "start_seconds": 61.2,
+          "end_seconds": 62.4,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Close-up of Scott's hand offering a phone and a smile reflected in glass, charm rendered as a polished weapon, Alev's wary eye in the edge of frame.",
+              "timestamp_seconds": 61.2
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-28",
+          "label": "Same Lie Faces",
+          "text": "The same lie wearing different faces.",
+          "start_seconds": 62.4,
+          "end_seconds": 64.7,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A wall of fractured mirror faces: Scott, Sarah, Burak, Levent, Vanessa, Shay, and Alev, the same lie wearing different expressions.",
+              "timestamp_seconds": 62.4
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-29",
+          "label": "Trust Expensive",
+          "text": "By the time she understands what\u2019s happening, trust has already become the most expensive thing in the room.",
+          "start_seconds": 64.7,
+          "end_seconds": 71.5,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A luxurious dark room after the party, empty chairs around a table, phones and glasses abandoned, trust feeling more expensive than money.",
+              "timestamp_seconds": 64.7
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-30",
+          "label": "City Colder",
+          "text": "Now the city feels colder.",
+          "start_seconds": 71.5,
+          "end_seconds": 73.4,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev alone on a cold San Francisco street in rain, jacket pulled close, neon reflections thinning into black water.",
+              "timestamp_seconds": 71.5
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-31",
+          "label": "Music Different",
+          "text": "The music sounds different.",
+          "start_seconds": 73.4,
+          "end_seconds": 74.9,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A club dance floor that no longer feels euphoric: DJ booth in silhouette, music visualized as harsh white sound waves through black smoke, Alev separated from the crowd.",
+              "timestamp_seconds": 73.4
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-32",
+          "label": "Closest Know More",
+          "text": "And the people closest to her may know more than they admit.",
+          "start_seconds": 74.9,
+          "end_seconds": 79.5,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A tense ensemble frame: Shay, Sarah, Vanessa, Burak, and Levent each looking in different directions as if holding back information; Alev studies them from foreground shadow.",
+              "timestamp_seconds": 74.9
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-33",
+          "label": "Never Just Romance",
+          "text": "Because this was never just a romance.",
+          "start_seconds": 79.5,
+          "end_seconds": 82.1,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev and Scott separated by a black club corridor, romantic framing fractured by mirrors and distance, no contact, no glamour softening the danger.",
+              "timestamp_seconds": 79.5
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-34",
+          "label": "Never Just Scam",
+          "text": "And never just a scam.",
+          "start_seconds": 82.1,
+          "end_seconds": 84.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A phone, wire transfer glow, broken glass, and Dreamer imagery on a table, suggesting the scam is bigger than money.",
+              "timestamp_seconds": 82.1
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-35",
+          "label": "Stage",
+          "text": "It was a stage.",
+          "start_seconds": 84.0,
+          "end_seconds": 85.6,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "The club floor transforms into a stark theater stage: velvet rope, spotlight, black crowd silhouettes, Alev at the edge of the light.",
+              "timestamp_seconds": 84.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-36",
+          "label": "Seduction",
+          "text": "A seduction.",
+          "start_seconds": 85.6,
+          "end_seconds": 87.5,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A seductive but PG-13 noir image: velvet rope, champagne glass, Sarah's hand guiding Alev toward VIP, Scott's shadow waiting beyond.",
+              "timestamp_seconds": 85.6
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-37",
+          "label": "System",
+          "text": "A system.",
+          "start_seconds": 87.5,
+          "end_seconds": 89.3,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "A noir network system: city grid, phone nodes, club doors, crypto glow, and character silhouettes connected by white lines like a conspiracy map, no readable text.",
+              "timestamp_seconds": 87.5
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-38",
+          "label": "Victim Question",
+          "text": "And somewhere inside it all, Alev is still trying to figure out whether she\u2019s the victim\u2026",
+          "start_seconds": 89.3,
+          "end_seconds": 96.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev before a cracked mirror, one reflection vulnerable and one calculating, trying to decide if she is the victim.",
+              "timestamp_seconds": 89.3
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-39",
+          "label": "Waking Up",
+          "text": "or the only one finally waking up.",
+          "start_seconds": 96.0,
+          "end_seconds": 98.7,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Alev's eyes opening in rain-lit neon, the crowd blurred behind her, her posture shifting from hunted to awake.",
+              "timestamp_seconds": 96.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-40",
+          "label": "Title Frame",
+          "text": "RAVE QUEEN",
+          "start_seconds": 98.7,
+          "end_seconds": 102.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Final title-card background only: Alev as a strong silhouette on a rain-soaked club floor with negative black space for Remotion title overlay; no embedded text.",
+              "timestamp_seconds": 98.7
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        },
+        {
+          "id": "rq-vo-41",
+          "label": "San Francisco Noir",
+          "text": "A San Francisco noir.",
+          "start_seconds": 102.0,
+          "end_seconds": 105.0,
+          "speaker_directions": "Deep movie-trailer voice using ElevenLabs voice ID iB0m5bo5Htdz0t9yE0xq; controlled, low, intimate, noir, with deliberate pauses matching line breaks. Mix target later: VO clearly forward over music.",
+          "enhancement_cues": [
+            {
+              "type": "broll",
+              "description": "Final San Francisco noir tableau: Bay Bridge, wet streets, club sign glow, Alev walking into the city as the circle fades behind her, empty space for end-title overlay; no embedded text.",
+              "timestamp_seconds": 102.0
+            }
+          ],
+          "source_ref": "User-provided exact trailer VO, May 2026 revision"
+        }
+      ],
+      "metadata": {
+        "created_at": "2026-05-12T01:35:57.380179+00:00",
+        "revision_reason": "User supplied exact VO and requested a new scene/image per VO concept.",
+        "exact_voiceover_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_elevenlabs_input_v2.txt",
+        "voice_id": "iB0m5bo5Htdz0t9yE0xq",
+        "target_voice": "deep cinematic movie-trailer voice",
+        "word_count": 244,
+        "concept_count": 41,
+        "style_playbook": "comic-book-monochrome-neon-noir-no-gold",
+        "image_model_planned": "gpt-image-2",
+        "character_sheet_image": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/assets/images/characters/rave_queen_ensemble_character_sheet_v1.png",
+        "reference_contact_sheet": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/character-reference/character_reference_contact_sheet_current.png"
+      }
+    },
+    "character_design": {
+      "version": "1.0",
+      "style": {
+        "visual_style": "animated comic-noir: stark black-and-white ink, hard shadow blocks, selective neon on backgrounds and props",
+        "palette": [
+          "black",
+          "white",
+          "charcoal",
+          "rain gray",
+          "selective electric purple",
+          "selective cyan",
+          "restrained dark red for Vanessa hair only"
+        ],
+        "line_style": "bold graphic contour lines with screen-tone shading and rain-slick highlights",
+        "texture": "wet pavement, smoky club haze, paper grain, scratched noir contrast"
+      },
+      "characters": [
+        {
+          "id": "alev",
+          "display_name": "Alev",
+          "role": "main character; refugee artist and analyst who becomes the only person able to read the con pattern",
+          "body_type": "slim, glamorous, guarded physicality; long blonde hair reads as pale grayscale highlights in noir lighting",
+          "style": "black leather, rain-lit club noir, face often half-shadowed but alert",
+          "silhouette_notes": "sharp shoulders, long hair, compact but electric stance; avoid repeating front-facing glamour poses",
+          "required_emotions": [
+            "guarded",
+            "alive on the dance floor",
+            "betrayed",
+            "calculating",
+            "defiant"
+          ],
+          "required_actions": [
+            "packs after Noy/Zara fallout",
+            "receives Turkish coffee from Shay",
+            "dances through club crowd",
+            "connects evidence on a wall",
+            "steals Scott's USB key",
+            "confronts Sarah"
+          ],
+          "required_views": [
+            "front",
+            "three-quarter",
+            "profile",
+            "over-shoulder",
+            "hand insert"
+          ],
+          "props": [
+            "Turkish coffee cup",
+            "phone",
+            "USB key",
+            "black jacket"
+          ],
+          "constraints": [
+            "keep characters grayscale; neon belongs to signs, screens, rain reflections, and props"
+          ]
+        },
+        {
+          "id": "scott",
+          "display_name": "Scott",
+          "role": "charming con architect using Dreamer to harvest Alev's tech circle",
+          "body_type": "lean, polished, predatory calm",
+          "style": "tailored dark clothes, expensive watch, tech-VIP presence",
+          "silhouette_notes": "relaxed posture that always looks rehearsed; eyes aimed past people toward leverage",
+          "required_emotions": [
+            "charming",
+            "calculating",
+            "irritated",
+            "cornered",
+            "panicked"
+          ],
+          "required_actions": [
+            "locks eyes with Sarah",
+            "pitches Dreamer",
+            "studies target board reflections",
+            "argues with Sarah",
+            "searches for missing USB"
+          ],
+          "required_views": [
+            "seated VIP",
+            "over-shoulder pitch",
+            "close-up panic"
+          ],
+          "props": [
+            "laptop",
+            "phone",
+            "USB necklace",
+            "whiskey glass"
+          ],
+          "constraints": [
+            "no colored skin, no gold hands, no heroic framing once scam is revealed"
+          ]
+        },
+        {
+          "id": "sarah",
+          "display_name": "Sarah / Sera",
+          "role": "glamorous introducer, Shay's ex, Vanessa's fiancee, and Scott's secret co-conspirator",
+          "body_type": "confident, elegant, body-forward glamour with a dangerous stillness",
+          "style": "sleek black dress, club/VIP access energy, eyes that know more than she says",
+          "silhouette_notes": "upright, composed, almost statuesque; her stillness should feel tactical",
+          "required_emotions": [
+            "seductive confidence",
+            "secretive",
+            "cornered",
+            "defensive",
+            "ashamed"
+          ],
+          "required_actions": [
+            "introduces Alev to Scott",
+            "signals Scott across VIP",
+            "holds Vanessa's hand while hiding phone",
+            "argues with Scott",
+            "faces Alev's accusation"
+          ],
+          "required_views": [
+            "front",
+            "side glance",
+            "mirror reflection",
+            "confrontation profile"
+          ],
+          "props": [
+            "phone",
+            "wine glass",
+            "engagement/wedding paperwork nearby"
+          ],
+          "constraints": [
+            "use Sarah in narration; Sera remains the source-reference filename/name"
+          ]
+        },
+        {
+          "id": "vanessa",
+          "display_name": "Vanessa",
+          "role": "Sarah's red-haired girlfriend/fiancee whose citizenship marriage plan and love are both betrayed",
+          "body_type": "elegant, watchful, wounded but not passive",
+          "style": "noir black dress with restrained red hair accent as identity marker",
+          "silhouette_notes": "soft posture that turns angular when she senses betrayal",
+          "required_emotions": [
+            "adoring",
+            "uneasy",
+            "realizing",
+            "furious",
+            "heartbroken"
+          ],
+          "required_actions": [
+            "holds Sarah's hand at the group table",
+            "reviews marriage/citizenship papers",
+            "sees Sarah's hidden Scott message",
+            "confronts Sarah"
+          ],
+          "required_views": [
+            "three-quarter",
+            "close-up with red hair accent",
+            "profile confrontation"
+          ],
+          "props": [
+            "wine glass",
+            "ring box or paperwork",
+            "phone glow"
+          ],
+          "constraints": [
+            "only character permitted a subtle red hair accent; avoid neon hair glow"
+          ]
+        },
+        {
+          "id": "shay",
+          "display_name": "Shay",
+          "role": "Alev's cousin/protective programmer and Sarah's ex; sees risk but cannot stop the circle alone",
+          "body_type": "thin, tense, restless coder physicality",
+          "style": "hoodie, glasses, rumpled black layers",
+          "silhouette_notes": "hunched shoulders, worried eyes, body always turning toward danger",
+          "required_emotions": [
+            "protective",
+            "skeptical",
+            "hurt",
+            "anxious",
+            "loyal"
+          ],
+          "required_actions": [
+            "serves coffee",
+            "questions Dreamer",
+            "watches Sarah and Scott",
+            "backs Alev in confrontation"
+          ],
+          "required_views": [
+            "doorway",
+            "over laptop",
+            "wide group table"
+          ],
+          "props": [
+            "coffee cezve",
+            "laptop",
+            "champagne bottle",
+            "phone"
+          ],
+          "constraints": [
+            "make him active in suspicion beats, not just background support"
+          ]
+        },
+        {
+          "id": "burak",
+          "display_name": "Burak",
+          "role": "wealthy Turkish-American FinTech target with family-money pressure and a need to prove himself",
+          "body_type": "broad, heavy-set, expensive casual power",
+          "style": "black jacket, jewelry, rain-slick status markers",
+          "silhouette_notes": "leans forward when tempted, wide stance, appetite for opportunity",
+          "required_emotions": [
+            "eager",
+            "proud",
+            "pressured",
+            "embarrassed",
+            "angry"
+          ],
+          "required_actions": [
+            "leans into Dreamer demo",
+            "initiates investment transfer",
+            "realizes money is gone"
+          ],
+          "required_views": [
+            "medium table",
+            "phone insert",
+            "rain street"
+          ],
+          "props": [
+            "phone",
+            "banking app glow",
+            "chain",
+            "drink"
+          ],
+          "constraints": [
+            "show he is a mark because of status and ambition, not because Alev has money"
+          ]
+        },
+        {
+          "id": "levent",
+          "display_name": "Levent",
+          "role": "tech director with credibility and access; skeptical but almost pulled in",
+          "body_type": "lean, composed, well-dressed tech executive",
+          "style": "dark blazer, sharp hair, controlled posture",
+          "silhouette_notes": "hands in pockets, head angled in analysis; skepticism should read immediately",
+          "required_emotions": [
+            "skeptical",
+            "curious",
+            "tempted",
+            "alarmed",
+            "controlled anger"
+          ],
+          "required_actions": [
+            "interrogates Dreamer pitch",
+            "almost invests more",
+            "watches Scott's story crack"
+          ],
+          "required_views": [
+            "standing three-quarter",
+            "bar table profile",
+            "evidence wall reflection"
+          ],
+          "props": [
+            "phone",
+            "Mogul-style badge/lanyard without readable logo",
+            "drink"
+          ],
+          "constraints": [
+            "do not over-color his hair in final storyboard; keep any warm accent minimal"
+          ]
+        },
+        {
+          "id": "zara",
+          "display_name": "Zara",
+          "role": "Noy's severe matriarch and Alev's opening wound from domestic exile",
+          "body_type": "older, upright, commanding",
+          "style": "black formal clothing, cigarette, high-contrast household noir",
+          "silhouette_notes": "still, judgmental, queenlike in a domestic way",
+          "required_emotions": [
+            "judgmental",
+            "cold",
+            "smug",
+            "shocked"
+          ],
+          "required_actions": [
+            "watches Alev pack",
+            "judges from chair",
+            "reacts to shattered coffee cup"
+          ],
+          "required_views": [
+            "seated",
+            "three-quarter",
+            "flashback panel"
+          ],
+          "props": [
+            "cigarette",
+            "coffee cup",
+            "armchair"
+          ],
+          "constraints": [
+            "use as opening pressure/memory, not as the central scam antagonist"
+          ]
+        },
+        {
+          "id": "noy",
+          "display_name": "Noy",
+          "role": "Alev's wounded ex whose apartment fallout launches her back into Shay's world",
+          "body_type": "slim, worn, closed-off",
+          "style": "black t-shirt, apartment shadows, fragile masculinity",
+          "silhouette_notes": "slumped shoulders, arms crossed, caught between Alev and Zara",
+          "required_emotions": [
+            "ashamed",
+            "passive",
+            "hurt",
+            "defensive"
+          ],
+          "required_actions": [
+            "stands in doorway during packing",
+            "fails to defend Alev",
+            "becomes a memory fragment"
+          ],
+          "required_views": [
+            "doorway silhouette",
+            "profile",
+            "flashback close-up"
+          ],
+          "props": [
+            "broom",
+            "broken cup",
+            "kitchen light"
+          ],
+          "constraints": [
+            "keep him as emotional backstory; avoid crowding the con plot"
+          ]
+        },
+        {
+          "id": "mrgold",
+          "display_name": "Mr. Gold",
+          "role": "underworld fixer and club-shadow presence who makes Scott's con feel physically dangerous",
+          "body_type": "large, bald, composed menace",
+          "style": "dark suit, sunglasses, nightclub booth, heavy jewelry in grayscale",
+          "silhouette_notes": "immovable seated mass; the room bends around him",
+          "required_emotions": [
+            "unreadable",
+            "amused",
+            "threatening",
+            "controlled"
+          ],
+          "required_actions": [
+            "watches Scott from VIP",
+            "occupies club booth with silent leverage",
+            "appears as danger closes in"
+          ],
+          "required_views": [
+            "seated booth",
+            "close-up with glass",
+            "background watcher"
+          ],
+          "props": [
+            "glass",
+            "booth table",
+            "club neon behind him"
+          ],
+          "constraints": [
+            "do not make him supernatural; no gold hands; purple/gold signage may be in background only"
+          ]
+        }
+      ],
+      "metadata": {
+        "created_at": "2026-05-12T01:25:03.103848+00:00",
+        "source_reference_contact_sheet": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/character-reference/character_reference_contact_sheet_current.png",
+        "generated_character_sheet": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/assets/images/characters/rave_queen_ensemble_character_sheet_v1.png",
+        "source_script": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/Rave Queen v4.pdf",
+        "note": "Sarah is the user-facing name; SERA remains the reference filename/source-script spelling."
+      }
+    }
+  },
+  "style_playbook": "comic-book-monochrome-neon-noir-no-gold",
+  "metadata": {
+    "artifact_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_script_v2.json",
+    "voiceover_input_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_elevenlabs_input_v2.txt",
+    "review_packet_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_storyboard_review_packet_v2.md",
+    "revision": "exact_vo_v2"
+  }
+}

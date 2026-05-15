@@ -1,13 +1,13 @@
 name: news-song
 version: "1.0"
 description: >
-  Hybrid music-video + news-broadcast pipeline. BYO Suno-generated song about news
-  topics, plus a sources.yaml listing the news stories the song references. The
-  pipeline whisper-transcribes the song to derive timing (like music-video),
-  captures real publisher-page screenshots via playwright (like daily-news), and
-  composes a 9:16 vertical video that interweaves Imagen-generated lyric-depiction
-  art with real news screenshots on song-beat timing. Each episode opens with a
-  date card and includes lower-third source attribution on news scenes only.
+  Music-led news episode pipeline. Each episode starts with a new BYO generated
+  song about news topics, plus a sources.yaml listing the stories the song
+  references. The pipeline whisper-transcribes the song for timing, captures
+  real publisher-page screenshots via playwright, and composes a 9:16 vertical
+  video that interweaves PS2-era lyric/metaphor visuals with real news evidence
+  beats. Default presentation uses animated source flyout cards instead of
+  karaoke lyric captions; captions remain an optional variant.
 category: animation
 stability: beta
 default_checkpoint_policy: guided
@@ -51,8 +51,9 @@ orchestration:
 
 compatible_playbooks:
   recommended:
-    - news-song
+    - ps2-dystopian-news-rap
   also_works:
+    - news-song
     - news-song-protest
     - playful-hip-hop-explainer
     - news-broadcast
@@ -74,6 +75,7 @@ stages:
       - Episode date confirmed (typically matches the music_library folder date)
       - Recurring characters identified (paths to characters/<series>/<char>/)
       - Show identity confirmed (date card title text)
+      - Caption mode confirmed (default none for PS2 news-song; optional karaoke for tests)
       - Each story.url is a DEEP article URL (not an index/landing/episode page) — flag for user replacement when a roundup URL is supplied for a single-story lyric beat. Index pages are only acceptable for multi-headline aggregator lyric moments. Government data sites (BLS, FRED) usually block headless browsers — use a news-article ABOUT the data instead.
     success_criteria:
       - Schema-valid brief artifact
@@ -102,6 +104,8 @@ stages:
       - Audio energy profile mapped, instrumental gaps identified between verses
       - Section boundaries derived from music gaps (not guessed from lyrics)
       - sources.yaml stories mapped to song sections (using stories[].notes hints if present)
+      - Visual concept uses selected playbook; default ps2-dystopian-news-rap unless user overrides
+      - Caption mode recorded in proposal_packet (default none; optional karaoke/word-by-word)
       - render_runtime LOCKED to "hyperframes" (recorded in decision_log)
       - Sample-first sub-stage proposed when production estimate >$1 or >15min
       - News-screenshot count tallied — stories with capture=video flagged as more expensive
@@ -118,8 +122,8 @@ stages:
         tools_available: [image_selector, video_compose, audio_mixer, playwright_recording]
         review_focus:
           - "Sample uses the same playbook + characters that the full build will use"
-          - "Caption timing snaps to whisper word timestamps"
-          - "First news screenshot has correct lower-third banner format (publisher + headline + date)"
+          - "No-caption variant hides lyric captions while still using whisper timestamps for cuts and source flyouts"
+          - "First news screenshot has correct source flyout card (publisher + headline + date)"
           - "Date card opener formatted correctly"
 
   # ── Capture — playwright screenshots/videos of all sources ──
@@ -162,16 +166,19 @@ stages:
     human_approval_default: true
     review_focus:
       - Every lyric phrase has start/end times from whisper word timestamps
+      - Concept beats extracted independently of sentence boundaries (one sentence may contain multiple concepts)
+      - Instrumental/no-vocal spans identified for PS2 b-roll coverage
       - News stories assigned to specific song sections per stories[].notes hints (or evenly distributed)
-      - Each news scene has duration 3-6 sec (long enough to read the lower-third)
+      - Each news scene has duration 3-5 sec (long enough to read the source flyout and source page without slowing the song)
       - Per-section accent color assigned (one color per section)
       - Beat-drop hype tags named after concepts (NOT generic VERSE 1/2/3)
       - UPPERCASE on emphasis words; normal case on connectives
       - Date card opener script defined (date string + episode title + show identity)
+      - If caption_mode is none, caption_groups are metadata only and are not rendered
     success_criteria:
       - Schema-valid script artifact
-      - All caption groups have whisper-derived start/end times
-      - script.story_slots length matches capture_manifest.captures length
+      - Song sections and timing cues have whisper-derived start/end times
+      - script.metadata.story_slots length matches capture_manifest.captures length
 
   # ── Scene plan — interweave Imagen art + news screenshots by song timing ──
   - name: scene_plan
@@ -189,15 +196,19 @@ stages:
     review_focus:
       - Date card scene placed at start (3 sec)
       - Credit card scene placed at end (3-5 sec)
-      - News scenes flagged with type=news-screenshot (carry lower-third)
-      - Imagen art scenes flagged with type=lyric-art (no lower-third)
+      - Every scene maps to exactly one primary concept beat, news evidence beat, or instrumental b-roll angle
+      - No scene is longer than 5.0 seconds; split longer ideas into fast-cut variants
+      - Instrumental/no-vocal spans use PS2 b-roll clips depicting the song's main concept from different angles
+      - News scenes flagged with scene_kind=news-screenshot (carry source flyout cards)
+      - Imagen art scenes flagged with scene_kind=lyric-art (no source flyout unless it is a deliberate evidence beat)
       - Recurring character usage references characters/<series>/<char>/character_sheet.md verbatim block
       - Hero scenes flagged for optional Kling image-to-video animation
-      - Caption-safe area (bottom 30%, top 10%) preserved in every scene composition
+      - Flyout-safe area preserved in every scene composition; caption-safe area required only when caption_mode is not none
       - Total duration matches song duration within 1 sec
     success_criteria:
       - Schema-valid scene_plan artifact
       - Every scene has start/end times aligned to script
+      - max(scene.end_seconds - scene.start_seconds) <= 5.0
       - News scenes count matches capture_manifest
 
   # ── Assets — Imagen art for lyric scenes + (optional) Kling on hero shots ──
@@ -223,14 +234,15 @@ stages:
       - Imagen prompts ONLY for lyric-art scenes — NEVER generate fake-news images
       - Per-character verbatim description block reused identically across all character appearances
       - NO hex codes / color spec text in Imagen prompts
-      - Caption-safe areas explicitly stated in every Imagen prompt
+      - Flyout-safe areas explicitly stated in every Imagen prompt; caption-safe areas only when captions are enabled
+      - Instrumental b-roll scenes have distinct PS2 camera-angle / framing prompts, not duplicate still holds
       - Hero scenes optionally animated via Kling v2.1 Pro on Higgsfield
       - News screenshots from capture stage are referenced as-is (not regenerated)
       - Cost stays within proposal budget; cost reconciled in asset_manifest
     success_criteria:
       - Schema-valid asset_manifest artifact
       - All referenced asset files exist on disk
-      - asset_manifest distinguishes lyric_art vs news_screenshot scene types
+      - asset_manifest uses subtype or metadata to distinguish lyric-art vs news-screenshot assets
 
   # ── Edit — HyperFrames composition design with mixed scene types ──
   - name: edit
@@ -247,18 +259,19 @@ stages:
     human_approval_default: false
     review_focus:
       - render_runtime = "hyperframes" (locked at proposal — silent swap is CRITICAL violation)
-      - Word-by-word caption animations use elastic.out on emphasis words
+      - edit_decisions.subtitles.enabled = false when caption_mode is none
+      - Word-by-word caption animations only appear when caption_mode is karaoke/word-by-word
       - White-flash transitions applied at major beat drops
       - Beat-drop hype tags timed to land just before each section's first vocal
-      - Lower-third banner appears ONLY on news-screenshot scenes (slides up 0.3s after cut, slides down 0.25s before next)
-      - Lower-third banner format identical across all news scenes
+      - Source flyout card appears ONLY on news/evidence scenes unless explicitly approved
+      - Source flyout card format identical across all news scenes
       - Date card opener scheduled at t=0 with 3-sec hold
       - Credit card scheduled at end with source-list summary
-      - Bottom mask (220px solid + 180px gradient) and top mask (110px solid + 90px gradient) hide artifacts on Imagen scenes
+      - Bottom/top masks hide Imagen text artifacts and reserve room for source flyouts
     success_criteria:
       - Schema-valid edit_decisions artifact
       - edit_decisions.render_runtime = "hyperframes"
-      - News-scene attribution overlays present in edit_decisions
+      - News-scene source flyout overlays present in edit_decisions
 
   # ── Compose — render via HyperFrames ──
   - name: compose
@@ -285,9 +298,9 @@ stages:
       - HyperFrames lint + validate both pass before render (0 errors)
       - Output duration matches song duration within 1 second
       - 1080x1920 vertical, H.264 + AAC, 30fps
-      - Captions visually verified at 5+ sample timestamps (sync confirmed against vocal)
+      - Caption absence verified when caption_mode is none; if enabled, captions verified at 5+ sample timestamps
       - News screenshots render without browser chrome (URL bar, scrollbar) unless intentional
-      - Lower-third banner format consistent across all news scenes
+      - Source flyout card format consistent across all news scenes
       - Date card opener visible and matches brief.episode_date
       - Hero scene Kling animations integrated cleanly
     success_criteria:

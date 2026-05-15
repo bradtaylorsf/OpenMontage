@@ -1,7 +1,8 @@
 # News-Song — Proposal Director
 
-Lift the music-video proposal pattern verbatim, then add the sources-mapping
-step. Three outputs: transcribed song, story-to-section map, proposal packet.
+Lift the music-video proposal pattern, then add sources mapping and the
+no-caption PS2 source-flyout decision. Three outputs: transcribed song,
+story-to-section map, proposal packet.
 
 ## Required actions in order
 
@@ -45,12 +46,13 @@ story_section_map:
 Propose 1-2 concepts (less variation needed than pure music video — the format
 is more locked in by the sources). Each concept specifies:
 
-- Imagen-art treatment (e.g. "three-character cartoon explaining the verse,
-  same as RAG Shelf Sprint" vs "abstract data-flow visualizations")
+- Imagen-art treatment (default: PS2-era low-poly dystopian rap visuals using
+  `styles/ps2-dystopian-news-rap.yaml`)
 - Per-section accent colors
 - Recurring character roster
-- News-scene treatment (e.g. "publisher screenshot full-frame with lower-third
-  banner" vs "split-screen with tweet/quote pull-out")
+- News-scene treatment (default: publisher screenshot full-frame with animated
+  source flyout card: publisher + headline + date)
+- Caption mode (default: `none`; optional: `karaoke` / `word-by-word` test)
 - Cost estimate
 
 ### 5. Lock render runtime
@@ -61,9 +63,9 @@ Render runtime = `hyperframes`. Hard rule. Record in decision_log as
 ### 6. Sample-first decision
 
 For any production >$1 or >15 min: propose a 15-20 sec sample (date card +
-intro + first 4 verse lines + first news scene). The sample MUST include
-at least one news scene to validate the lower-third banner pattern before
-committing to the full episode.
+intro + one PS2 lyric/metaphor scene + first news scene). The sample MUST
+include at least one news scene to validate the source flyout card pattern
+and MUST hide lyric captions when `caption_mode: none`.
 
 ## Cost calculation
 

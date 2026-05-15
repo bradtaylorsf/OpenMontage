@@ -1,0 +1,712 @@
+{
+  "finalPaddingSeconds": 0,
+  "cuts": [
+    {
+      "id": "v4-01-domestic-exile",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-01_domestic-exile.png",
+      "in_seconds": 0.0,
+      "out_seconds": 5.0,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-01_domestic-exile.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Opening hold stays at the 5s cap for readable setup."
+    },
+    {
+      "id": "v4-02-shay-shelter",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-02_shay-shelter.png",
+      "in_seconds": 5.0,
+      "out_seconds": 8.8,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-02_shay-shelter.png"
+      ],
+      "animation": "static",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Covers Shay giving Alev a couch and the start of the domestic support beat."
+    },
+    {
+      "id": "v4-03-chosen-family",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-04_chosen-family.png",
+      "in_seconds": 8.8,
+      "out_seconds": 10.8,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-04_chosen-family.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Replaces the coffee-cup closeup; keeps the family feeling without the cup image."
+    },
+    {
+      "id": "v4-04-rooftops",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-06_rooftops.png",
+      "in_seconds": 10.8,
+      "out_seconds": 13.2,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-06_rooftops.png"
+      ],
+      "animation": "pan-right",
+      "particles": "light-rays",
+      "particleColor": "#FF2DBE",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Rooftop/party energy begins on the parties cue and holds longer than v3."
+    },
+    {
+      "id": "v4-05-impossible-people",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-07_impossible-people.png",
+      "in_seconds": 13.2,
+      "out_seconds": 15.8,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-07_impossible-people.png"
+      ],
+      "animation": "ken-burns",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "The impossible people arrive slightly before the line so the viewer can settle into the ensemble."
+    },
+    {
+      "id": "v4-06-burak-levent-split",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-08_burak-money.png",
+      "in_seconds": 15.8,
+      "out_seconds": 19.38,
+      "type": "split_reveal_scene",
+      "leftImage": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-08_burak-money.png",
+      "rightImage": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-09_levent-credibility.png",
+      "rightRevealAtSeconds": 1.15,
+      "leftObjectPosition": "center",
+      "rightObjectPosition": "center",
+      "accentColor": "#B026FF",
+      "backgroundColor": "#000000",
+      "reason": "Keeps the approved Burak/Levent split timing."
+    },
+    {
+      "id": "v4-07-sarah-worlds",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-10_sarah-between-worlds.png",
+      "in_seconds": 19.38,
+      "out_seconds": 22.34,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-10_sarah-between-worlds.png"
+      ],
+      "animation": "pan-left",
+      "particles": "mist",
+      "particleColor": "#B026FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(176,38,255,0.07)",
+      "lightingTo": "transparent",
+      "reason": "Sarah stays on her worlds cue."
+    },
+    {
+      "id": "v4-08-vanessa-love",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-11_vanessa-love.png",
+      "in_seconds": 22.34,
+      "out_seconds": 26.06,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-11_vanessa-love.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Vanessa holds long enough for the love/citizenship drama undertone."
+    },
+    {
+      "id": "v4-09-scott-question",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-12_scott-question.png",
+      "in_seconds": 26.06,
+      "out_seconds": 28.4,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-12_scott-question.png"
+      ],
+      "animation": "static",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Scott entrance beat now has enough room for video motion."
+    },
+    {
+      "id": "v4-10-scott-owned-ending",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-13_scott-owns-ending.png",
+      "in_seconds": 28.4,
+      "out_seconds": 31.94,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-13_scott-owns-ending.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Scott owns the ending cue."
+    },
+    {
+      "id": "v4-11-scott-untouchable",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-14_beautiful-precise-untouchable.png",
+      "in_seconds": 31.94,
+      "out_seconds": 35.4,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-14_beautiful-precise-untouchable.png"
+      ],
+      "animation": "pan-right",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Beautiful/precise/untouchable stays distinct."
+    },
+    {
+      "id": "v4-12-danger-intelligent",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-15_danger-intelligent.png",
+      "in_seconds": 35.4,
+      "out_seconds": 39.16,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-15_danger-intelligent.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Danger feels intelligent beat."
+    },
+    {
+      "id": "v4-13-dreamer-promise",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-16_dreamer-promise.png",
+      "in_seconds": 39.16,
+      "out_seconds": 42.1,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-16_dreamer-promise.png"
+      ],
+      "animation": "ken-burns",
+      "particles": "light-rays",
+      "particleColor": "#00D8FF",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Dreamer promise beat."
+    },
+    {
+      "id": "v4-14-not-quite-tech-fantasy",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-17_not-quite-technology.png",
+      "in_seconds": 42.1,
+      "out_seconds": 45.6,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-17_not-quite-technology.png"
+      ],
+      "animation": "static",
+      "particles": "light-rays",
+      "particleColor": "#00D8FF",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Combines technology and fantasy to avoid sub-2s micro-cuts."
+    },
+    {
+      "id": "v4-15-in-between-everyone-in",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-20_everyone-wanted-in.png",
+      "in_seconds": 45.6,
+      "out_seconds": 48.98,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-20_everyone-wanted-in.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#B026FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(176,38,255,0.07)",
+      "lightingTo": "transparent",
+      "reason": "Combines \u201csomething in between\u201d and \u201ceveryone wanted in\u201d into one video-ready hold."
+    },
+    {
+      "id": "v4-16-different-inside-it",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-21_different-inside-it.png",
+      "in_seconds": 48.98,
+      "out_seconds": 52.36,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-21_different-inside-it.png"
+      ],
+      "animation": "pan-right",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Everyone sees something different."
+    },
+    {
+      "id": "v4-17-power-escape-status-salvation",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-22_power-escape-status-salvation.png",
+      "in_seconds": 52.36,
+      "out_seconds": 56.56,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-22_power-escape-status-salvation.png"
+      ],
+      "animation": "ken-burns",
+      "particles": "light-rays",
+      "particleColor": "#B026FF",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(176,38,255,0.07)",
+      "lightingTo": "transparent",
+      "reason": "Four-desire montage beat."
+    },
+    {
+      "id": "v4-18-desire-currency",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-23_desire-currency.png",
+      "in_seconds": 56.56,
+      "out_seconds": 60.86,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-23_desire-currency.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "San Francisco turns desire into currency."
+    },
+    {
+      "id": "v4-19-underground-neon-nights",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-24_clubs-crypto-intimacy-neon.png",
+      "in_seconds": 60.86,
+      "out_seconds": 65.5,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-24_clubs-crypto-intimacy-neon.png"
+      ],
+      "animation": "pan-left",
+      "particles": "light-rays",
+      "particleColor": "#00D8FF",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Underground clubs, crypto money, and curated intimacy start as one longer night-world hold."
+    },
+    {
+      "id": "v4-20-alev-notices",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-25_repeating-feeling.png",
+      "in_seconds": 65.5,
+      "out_seconds": 70.5,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-25_repeating-feeling.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Alev begins to notice; uses the full 5s cap for a slower realization beat."
+    },
+    {
+      "id": "v4-21-repeating-performance",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-26_same-performance.png",
+      "in_seconds": 70.5,
+      "out_seconds": 75.3,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-26_same-performance.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "The repeating feeling and performance combine into one hold."
+    },
+    {
+      "id": "v4-22-charm-lie-faces",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-28_same-lie-faces.png",
+      "in_seconds": 75.3,
+      "out_seconds": 79.78,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-28_same-lie-faces.png"
+      ],
+      "animation": "ken-burns",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Charm and lie/faces are merged to reduce fast cutting."
+    },
+    {
+      "id": "v4-23-trust-understood",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-29_trust-expensive.png",
+      "in_seconds": 79.78,
+      "out_seconds": 84.4,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-29_trust-expensive.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Trust becoming expensive."
+    },
+    {
+      "id": "v4-24-mirror-truth",
+      "source": "rave-queen-trailer/storyboard-comic-noir-motion-v2/10_rq-sb-10.png",
+      "in_seconds": 84.4,
+      "out_seconds": 87.44,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir-motion-v2/10_rq-sb-10.png"
+      ],
+      "animation": "pan-left",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Mirror truth bridge keeps the trust line from lingering on one frame too long."
+    },
+    {
+      "id": "v4-25-city-music-different",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-30_city-colder.png",
+      "in_seconds": 87.44,
+      "out_seconds": 91.94,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-vo-30_city-colder.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Combines the colder city and changed music into a slower atmosphere beat."
+    },
+    {
+      "id": "v4-26-closest-know-more",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-32_closest-know-more.png",
+      "in_seconds": 91.94,
+      "out_seconds": 95.78,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-32_closest-know-more.png"
+      ],
+      "animation": "ken-burns",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Closest people may know more."
+    },
+    {
+      "id": "v4-27-romance-scam",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-33_romance-scam-fracture.png",
+      "in_seconds": 95.78,
+      "out_seconds": 100.35,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-33_romance-scam-fracture.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Romance/scam fracture."
+    },
+    {
+      "id": "v4-28-stage-system",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-34_stage-seduction-system.png",
+      "in_seconds": 100.35,
+      "out_seconds": 104.8,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-34_stage-seduction-system.png"
+      ],
+      "animation": "pan-left",
+      "particles": "light-rays",
+      "particleColor": "#B026FF",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(176,38,255,0.07)",
+      "lightingTo": "transparent",
+      "reason": "Stage, seduction, system."
+    },
+    {
+      "id": "v4-29-inside-it-all",
+      "source": "rave-queen-trailer/storyboard-comic-noir-motion-v2/11_rq-sb-11.png",
+      "in_seconds": 104.8,
+      "out_seconds": 109.08,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir-motion-v2/11_rq-sb-11.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Replaces the repeated final Alev/noir frame in the 1:45 area."
+    },
+    {
+      "id": "v4-30-victim-question",
+      "source": "rave-queen-trailer/storyboard-comic-noir-motion-v2/12_rq-sb-12.png",
+      "in_seconds": 109.08,
+      "out_seconds": 111.72,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir-motion-v2/12_rq-sb-12.png"
+      ],
+      "animation": "pan-right",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Second replacement for the repeated final Alev/noir frame before the title."
+    },
+    {
+      "id": "v4-31-waking-up",
+      "source": "rave-queen-trailer/storyboard-comic-noir-motion-v2/14_rq-sb-14.png",
+      "in_seconds": 111.72,
+      "out_seconds": 114.82,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir-motion-v2/14_rq-sb-14.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "light-rays",
+      "particleColor": "#FF2DBE",
+      "particleCount": 16,
+      "particleIntensity": 0.22,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.08)",
+      "lightingTo": "transparent",
+      "reason": "Waking up reclamation beat."
+    },
+    {
+      "id": "v4-32-title-breath",
+      "source": "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-35_waking-final-noir.png",
+      "in_seconds": 114.82,
+      "out_seconds": 118.375,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard_exact_vo_v2/rq-v1-35_waking-final-noir.png"
+      ],
+      "animation": "static",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent",
+      "reason": "Final title can still use the Alev/noir frame after the lead-in has changed."
+    }
+  ],
+  "overlays": [
+    {
+      "type": "hero_title",
+      "text": "RAVE QUEEN",
+      "subtitle": "A San Francisco noir.",
+      "in_seconds": 114.82,
+      "out_seconds": 118.375,
+      "accentColor": "#FF2DBE"
+    }
+  ],
+  "captions": [],
+  "audio": {
+    "narration": {
+      "src": "rave-queen-trailer/audio/rave_queen_exact_vo_deep_trailer_v1.mp3",
+      "volume": 1.0
+    },
+    "music": {
+      "src": "rave-queen-trailer/music/rave_queen_comic_noir_elevenlabs_music_deep_trailer_105s.mp3",
+      "volume": 0.075,
+      "fadeInSeconds": 1.5,
+      "fadeOutSeconds": 5.0,
+      "offsetSeconds": 0,
+      "loop": true
+    }
+  },
+  "theme": "flat-motion-graphics",
+  "playbook": "comic-book-monochrome-neon-noir-no-gold",
+  "themeConfig": {
+    "primaryColor": "#00D8FF",
+    "accentColor": "#FF2DBE",
+    "backgroundColor": "#000000",
+    "surfaceColor": "#050505",
+    "textColor": "#F4F4F4",
+    "mutedTextColor": "#9B9B9B",
+    "headingFont": "Space Grotesk",
+    "bodyFont": "Space Grotesk",
+    "monoFont": "JetBrains Mono",
+    "chartColors": [
+      "#F4F4F4",
+      "#00D8FF",
+      "#FF2DBE",
+      "#303030"
+    ],
+    "springConfig": {
+      "damping": 18,
+      "stiffness": 90,
+      "mass": 1
+    },
+    "transitionDuration": 0.35,
+    "captionHighlightColor": "#00D8FF",
+    "captionBackgroundColor": "rgba(0,0,0,0.76)"
+  },
+  "metadata": {
+    "project_id": "rave-queen-trailer",
+    "version": "exact-vo-selected-images-v4-soft-video-slots",
+    "render_runtime": "remotion",
+    "duration_seconds": 118.375,
+    "selected_cut_count": 32,
+    "unique_image_count": 32,
+    "max_visual_slot_seconds": 5.0,
+    "video_generation_slot_cap_seconds": 5.0,
+    "uses_existing_images_only": true,
+    "new_images_generated": 0,
+    "coffee_cup_removed": true,
+    "pacing_note": "v4 removes the coffee-cup closeup, softens micro-cuts by merging several sub-2s beats, and replaces the duplicated Alev/noir lead-in frames around 1:45-1:51.",
+    "replaced_end_leadin_frames": [
+      "rave-queen-trailer/storyboard-comic-noir-motion-v2/11_rq-sb-11.png",
+      "rave-queen-trailer/storyboard-comic-noir-motion-v2/12_rq-sb-12.png"
+    ],
+    "word_timestamp_source": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/timing/rave_queen_exact_vo_full_transcript.json",
+    "created_at": "2026-05-14T04:53:05.727326+00:00"
+  }
+}

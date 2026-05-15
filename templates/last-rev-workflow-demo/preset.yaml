@@ -1,0 +1,164 @@
+name: last-rev-workflow-demo
+version: "1.0.0"
+status: approved-from-last-rev-subcontractor-bid-extraction
+source_project: projects/last-rev-subcontractor-bid-extraction
+
+pipeline:
+  id: animated-explainer
+  runtime: hyperframes
+  playbook: last-rev-workflow
+  composition_template: templates/last-rev-workflow-demo/hyperframes/build-compositions.mjs
+  preferred_source_input: Last Rev Sanity migration script at scripts/migrations/migrate-*.ts
+  duration_seconds:
+    target_min: 75
+    target_max: 90
+    preferred: 85
+  deliverables:
+    - id: landscape
+      width: 1920
+      height: 1080
+      primary: true
+    - id: square
+      width: 1080
+      height: 1080
+    - id: vertical
+      width: 1080
+      height: 1920
+
+locked_decisions:
+  concept: Concept A
+  render_runtime: HyperFrames
+  cta_url: lastrev.com/start
+  landing_page_url_required: false
+  voice:
+    provider: ElevenLabs
+    voice_name: River
+    voice_id: SAz9YHcvj6GT2YYXdXww
+    model: eleven_v3
+    style: relaxed, neutral, informative, calm authority
+    generation_notes:
+      - Generate a full batch after approval so voice character stays consistent.
+      - Use bracketed emotion tags sparingly and only when they sound natural in River.
+      - Do not use the "[clear]" tag in workflow narration.
+      - If one syllable has an artifact, prefer a surgical lead-in edit or full batch retake; do not replace a whole middle section with a mismatched retake.
+  music:
+    provider: ElevenLabs
+    model: music_v1
+    selected_direction: Ambient Pulse
+    prompt: ambient instrumental pulse, sustained synth pads, subtle forward motion, no vocals, no sharp drums, 60-80 BPM, calm B2B software confidence
+    mix_volume: 0.085
+  audio_mix:
+    narration_loudnorm_i: -18
+    final_loudnorm_i: -16
+    sample_rate_hz: 48000
+    narration_channel_rule: Normalize every narration section to mono 48 kHz before concat.
+
+story_template:
+  reading_level: grade 8 or lower for every on-screen caption
+  voiceover_shape: conversational hero-journey narrative, not bullet points
+  narrator_role: guide who helps the buyer win with their current team
+  required_storybrand_roles:
+    character: workflow owner or operations leader under time pressure
+    problem: high-volume document work spread across PDFs, email, systems, and manual/BPO queues
+    guide: Last Rev embeds with the team and takes volume off the existing line
+    plan: learn the team's rules, run the workflow, keep auditability and human exceptions visible
+    success: faster throughput with judgment still owned by the team
+    failure_to_avoid: days of waiting, re-keying, hidden black-box output, and bloated BPO spend
+  beats:
+    - id: s1
+      label: Set the Scene
+      purpose: Put the buyer in a live work moment before naming Last Rev.
+      narration_pattern: "Picture the day the team needs a clean answer, but the data is split across files, email, and systems."
+      visual_pattern: centered hero card with source chips orbiting lightly
+      duration_seconds: 7-9
+    - id: s2
+      label: Stakes
+      purpose: Show why waiting costs money and days.
+      narration_pattern: "Manual work or offshore help can keep the queue moving, but it still adds cost and delay."
+      visual_pattern: vertical stat stack that flies in one item at a time
+      duration_seconds: 8-10
+    - id: s3
+      label: Guide
+      purpose: Make the human-control promise before showing automation.
+      narration_pattern: "Last Rev works beside the team; judgment stays with them, repeat volume comes off the queue."
+      visual_pattern: two balanced cards, team control and volume off queue
+      duration_seconds: 7-9
+    - id: s4
+      label: Onboarding
+      purpose: Explain that the workflow is built around the customer's rules.
+      narration_pattern: "We meet the team, learn forms, fields, exceptions, review rules, and what clean output should look like."
+      visual_pattern: six-card rules grid around a central Your Rules hub
+      duration_seconds: 8-11
+    - id: s5
+      label: Workflow
+      purpose: Show the input-analysis-output flow after onboarding.
+      narration_pattern: "No matter where the work arrives, the workflow reads the important fields and prepares the output."
+      visual_pattern: lower, centered Input -> Analysis -> Output flow with rotating system-of-record pill
+      duration_seconds: 11-14
+    - id: s6
+      label: Audit
+      purpose: Explain why audit logs matter in plain language.
+      narration_pattern: "The output is not a black box. Every line keeps its receipt: source, model, instructions, and confidence."
+      visual_pattern: selected line item traced to receipt chips
+      duration_seconds: 7-9
+    - id: s7
+      label: Trust Curve
+      purpose: Show start-small guardrails before delegated volume.
+      narration_pattern: "The team starts with tight thresholds. Anything below the threshold goes to a human exception queue."
+      visual_pattern: pilot-to-more-volume slider, human queue visible
+      duration_seconds: 9-11
+    - id: s8
+      label: Exception Beat
+      purpose: Land the mandatory 60-85 percent claim as its own beat.
+      narration_pattern: "As trust builds, AI handles 60-85 percent of volume. That volume comes off the BPO line. The team handles exceptions only."
+      visual_pattern: centered 60-85 percent with BPO volume bar moving down
+      duration_seconds: 7-9
+    - id: s9
+      label: CTA
+      purpose: Close with the simple pilot and the URL.
+      narration_pattern: "Built around your rules, live in as little as two weeks, six-to-eight-week pilot plan, talk to Last Rev."
+      visual_pattern: CTA ladder plus lastrev.com/start button
+      duration_seconds: 8-10
+
+copy_rules:
+  must_include:
+    - "AI handles 60-85%. Your team handles exceptions only."
+    - "anything below your confidence threshold goes to a human exception queue"
+    - "your team or ours, your call"
+    - "lastrev.com/start"
+  forbidden_frames:
+    - AI replaces humans
+    - fully autonomous with no human review
+    - guaranteed accuracy
+    - all bids handled by AI
+  language_rules:
+    - Keep industry-native terms if they are in the source material.
+    - Explain AI trust in plain English before using technical terms.
+    - Keep captions short, sound-off-first, and in the same order as spoken narration.
+    - Never invent cost claims, percentages, system names, or customer names.
+    - Treat the migration script as primary source material when present.
+    - Do not ask for a landing page URL; the CTA is always lastrev.com/start.
+
+visual_template:
+  background: five drifting radial glows plus faint grid for the full runtime
+  layout:
+    - Center the main subject in every scene; avoid top-heavy compositions.
+    - Use 8 px radii for cards, buttons, caption pills, and source chips.
+    - Keep the workflow flow lower and centered, clear of captions.
+    - Use stacked stat cards, not horizontal stats, for the stakes scene.
+    - Keep the brand chip top-right and caption pill bottom-center in every scene.
+  captions:
+    mode: burnt-in plus sidecar SRT
+    max_lines: 2
+    max_chars_per_line: 38
+    max_chars_per_second: 17
+
+quality_gates:
+  - Read AGENT_GUIDE.md, the animated-explainer manifest, and every stage director before executing that stage.
+  - Run mandatory preflight and provider menu before proposal.
+  - At proposal, list Remotion and HyperFrames in options_considered; select HyperFrames for this preset unless the user overrides.
+  - Cite source-material file paths in research_brief.sources.
+  - Verify named entities from the user's source material before including them.
+  - Validate script schema, scene_plan schema, edit decisions, and final review artifact.
+  - Render 16:9, 1:1, and 9:16 from the same content.
+  - Watch or spot-check around audio joins and section boundaries before final delivery.

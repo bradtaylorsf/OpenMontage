@@ -1,0 +1,906 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-subcontractor-bid-extraction",
+  "pipeline_type": "animated-explainer",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-05-13T01:39:42.260153+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "narration-raw-s1",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s1.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-01-bid-day",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0321,
+          "duration_seconds": 6.827,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s1",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s1.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-01-bid-day",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 8.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s2",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s2.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-02-stakes-stack",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0381,
+          "duration_seconds": 9.242,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s2",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s2.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-02-stakes-stack",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 12.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s3",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s3.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-03-guide",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0423,
+          "duration_seconds": 9.334,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s3",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s3.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-03-guide",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 10.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s4",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s4.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-04-onboarding",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0417,
+          "duration_seconds": 8.452,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s4",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s4.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-04-onboarding",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 12.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s5",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s5.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-05-workflow-lower",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0513,
+          "duration_seconds": 12.353,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s5",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s5.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-05-workflow-lower",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 12.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s6",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s6.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-06-audit-why",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0486,
+          "duration_seconds": 11.192,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s6",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s6.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-06-audit-why",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 12.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s7",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s7.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-07-trust-curve",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0486,
+          "duration_seconds": 9.474,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s7",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s7.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-07-trust-curve",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 12.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s8",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s8.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-08-human-exceptions",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.021,
+          "duration_seconds": 4.783,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s8",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s8.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-08-human-exceptions",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 4.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-raw-s9",
+          "type": "narration",
+          "path": "assets/audio/narration/raw_rev2/s9.mp3",
+          "source_tool": "elevenlabs_tts",
+          "scene_id": "scene-09-cta",
+          "model": "eleven_multilingual_v2",
+          "provider": "elevenlabs",
+          "cost_usd": 0.0321,
+          "duration_seconds": 6.966,
+          "format": "mp3",
+          "subtype": "raw",
+          "generation_summary": "Revised ElevenLabs Brian narration section for the StoryBrand narrative cut."
+        },
+        {
+          "id": "narration-fitted-s9",
+          "type": "narration",
+          "path": "assets/audio/narration/fitted_rev2/s9.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-09-cta",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 8.0,
+          "format": "wav",
+          "subtype": "fitted",
+          "generation_summary": "Raw narration padded or gently time-fitted to match the approved scene duration."
+        },
+        {
+          "id": "narration-master",
+          "type": "narration",
+          "path": "assets/audio/narration/narration_master.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "global",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 90.0,
+          "format": "wav",
+          "subtype": "master",
+          "generation_summary": "Concatenated fitted narration sections for the 90-second revised master."
+        },
+        {
+          "id": "final-audio-mix",
+          "type": "audio",
+          "path": "assets/audio/final/final_mix.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "global",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 90.0,
+          "format": "wav",
+          "subtype": "final-mix",
+          "generation_summary": "Revised narration mixed with approved ElevenLabs ambient music and sparse local transition tones."
+        },
+        {
+          "id": "narration-metadata",
+          "type": "audio",
+          "path": "assets/audio/narration/narration_metadata.json",
+          "source_tool": "ffprobe",
+          "scene_id": "global",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "metadata",
+          "generation_summary": "Duration and fitting metadata for each revised narration section."
+        },
+        {
+          "id": "background-music",
+          "type": "music",
+          "path": "assets/music/background_music.mp3",
+          "source_tool": "music_gen",
+          "scene_id": "global",
+          "provider": "elevenlabs",
+          "model": "ElevenLabs Music API compose",
+          "prompt": "Slow ambient instrumental background music for a premium B2B workflow demo. 60 to 80 BPM. Sustained warm synth pads, soft low pulse, quiet airy texture, subtle hopeful harmonic motion. No vocals. No lyrics. No lead melody. No big drums. No dramatic cinematic hits. Designed to sit under a calm male voiceover at low volume without drawing attention.",
+          "cost_usd": 0.15,
+          "duration_seconds": 90.044,
+          "format": "mp3",
+          "subtype": "background",
+          "generation_summary": "Approved generated ambient instrumental music reused for the revised cut."
+        },
+        {
+          "id": "transition-whoosh",
+          "type": "sfx",
+          "path": "assets/audio/sfx/transition_whoosh.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "global",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 0.45,
+          "format": "wav",
+          "subtype": "generated-local",
+          "generation_summary": "Local FFmpeg synthetic transition tone at low volume."
+        },
+        {
+          "id": "confidence-tone",
+          "type": "sfx",
+          "path": "assets/audio/sfx/confidence_tone.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-07-trust-curve",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 0.55,
+          "format": "wav",
+          "subtype": "generated-local",
+          "generation_summary": "Local FFmpeg synthetic confirmation tone at low volume."
+        },
+        {
+          "id": "final-tone",
+          "type": "sfx",
+          "path": "assets/audio/sfx/final_tone.wav",
+          "source_tool": "ffmpeg",
+          "scene_id": "scene-09-cta",
+          "provider": "ffmpeg",
+          "cost_usd": 0,
+          "duration_seconds": 0.65,
+          "format": "wav",
+          "subtype": "generated-local",
+          "generation_summary": "Local FFmpeg synthetic CTA tone at low volume."
+        },
+        {
+          "id": "landscape-srt",
+          "type": "subtitle",
+          "path": "assets/subtitles/landscape.srt",
+          "source_tool": "subtitle_gen",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "srt",
+          "subtype": "landscape",
+          "generation_summary": "Sidecar subtitles generated from the revised script with synthetic phrase timings aligned to narration sections."
+        },
+        {
+          "id": "square-srt",
+          "type": "subtitle",
+          "path": "assets/subtitles/square.srt",
+          "source_tool": "subtitle_gen",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "srt",
+          "subtype": "square",
+          "generation_summary": "Sidecar subtitles generated from the revised script with synthetic phrase timings aligned to narration sections."
+        },
+        {
+          "id": "vertical-srt",
+          "type": "subtitle",
+          "path": "assets/subtitles/vertical.srt",
+          "source_tool": "subtitle_gen",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "srt",
+          "subtype": "vertical",
+          "generation_summary": "Sidecar subtitles generated from the revised script with synthetic phrase timings aligned to narration sections."
+        },
+        {
+          "id": "caption-json",
+          "type": "subtitle",
+          "path": "assets/subtitles/captions.json",
+          "source_tool": "subtitle_gen",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "burn-in-data",
+          "generation_summary": "Caption timing data for HyperFrames burned-in captions."
+        },
+        {
+          "id": "hyperframes-build-script",
+          "type": "animation",
+          "path": "hyperframes/build-compositions.mjs",
+          "source_tool": "agent",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "mjs",
+          "subtype": "hyperframes-source",
+          "generation_summary": "HyperFrames composition builder for three aspect ratios."
+        },
+        {
+          "id": "hyperframes-design-tokens",
+          "type": "animation",
+          "path": "assets/animation/design_tokens.json",
+          "source_tool": "agent",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "design-tokens",
+          "generation_summary": "Last Rev playbook tokens for HyperFrames composition."
+        },
+        {
+          "id": "hyperframes-scene-specs",
+          "type": "animation",
+          "path": "assets/animation/scene_specs.json",
+          "source_tool": "agent",
+          "scene_id": "global",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "scene-specs",
+          "generation_summary": "Scene implementation package for HyperFrames authoring."
+        },
+        {
+          "id": "anim-scene-01-bid-day",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-01-bid-day.json",
+          "source_tool": "agent",
+          "scene_id": "scene-01-bid-day",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-02-stakes-stack",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-02-stakes-stack.json",
+          "source_tool": "agent",
+          "scene_id": "scene-02-stakes-stack",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-03-guide",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-03-guide.json",
+          "source_tool": "agent",
+          "scene_id": "scene-03-guide",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-04-onboarding",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-04-onboarding.json",
+          "source_tool": "agent",
+          "scene_id": "scene-04-onboarding",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-05-workflow-lower",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-05-workflow-lower.json",
+          "source_tool": "agent",
+          "scene_id": "scene-05-workflow-lower",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-06-audit-why",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-06-audit-why.json",
+          "source_tool": "agent",
+          "scene_id": "scene-06-audit-why",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-07-trust-curve",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-07-trust-curve.json",
+          "source_tool": "agent",
+          "scene_id": "scene-07-trust-curve",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-08-human-exceptions",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-08-human-exceptions.json",
+          "source_tool": "agent",
+          "scene_id": "scene-08-human-exceptions",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        },
+        {
+          "id": "anim-scene-09-cta",
+          "type": "animation",
+          "path": "assets/animation/scenes/scene-09-cta.json",
+          "source_tool": "agent",
+          "scene_id": "scene-09-cta",
+          "provider": "openmontage",
+          "cost_usd": 0,
+          "format": "json",
+          "subtype": "hyperframes-scene-spec",
+          "generation_summary": "Per-scene HyperFrames implementation spec derived from the approved revised scene plan."
+        }
+      ],
+      "total_cost_usd": 1.1568,
+      "metadata": {
+        "approved_budget_usd": 2.0,
+        "previous_checkpoint_cost_usd": 0.801,
+        "revision_tts_cost_usd": 0.3558,
+        "total_cumulative_cost_usd": 1.1568,
+        "narration_voice": "Brian - Deep, Resonant and Comforting",
+        "narration_voice_id": "nPczCjzI2devNBz1zQrb",
+        "music_status": "reused approved generated ElevenLabs ambient track",
+        "visual_assets": "No AI images, no AI video, no stock footage; HyperFrames renders visuals from the revised scene plan.",
+        "duration_seconds": 90,
+        "render_runtime": "hyperframes",
+        "revision": "storybrand_narrative_v2"
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "last-rev-subcontractor-bid-extraction",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Production pipeline",
+          "options_considered": [
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.98,
+              "reason": "The brief is topic-driven, motion-graphics-led, and has no source footage dependency."
+            },
+            {
+              "option_id": "screen-demo",
+              "label": "screen-demo",
+              "score": 0.25,
+              "reason": "The workflow is being explained rather than captured from a live UI.",
+              "rejected_because": "Wrong primary medium for this run."
+            }
+          ],
+          "selected": "animated-explainer",
+          "reason": "The project is a generated workflow explainer with narration, kinetic typography, captions, music, and three aspect-ratio renders.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Creative angle",
+          "options_considered": [
+            {
+              "option_id": "concept-a",
+              "label": "Six hours, not six days",
+              "score": 0.96,
+              "reason": "Leads with the cycle-time pain and gives the BPO displacement trust beat its own scene."
+            },
+            {
+              "option_id": "concept-b",
+              "label": "The hidden BPO line item",
+              "score": 0.76,
+              "reason": "Strong for CFO-facing cost ads, but weaker for landing-page trust and human exception framing.",
+              "rejected_because": "Not the best master narrative for this run."
+            },
+            {
+              "option_id": "concept-c",
+              "label": "The bid-season queue relief",
+              "score": 0.68,
+              "reason": "Emotionally sharp during bid season, but less evergreen for the landing page hero.",
+              "rejected_because": "Too seasonal for the primary master cut."
+            }
+          ],
+          "selected": "concept-a",
+          "reason": "The user approved the recommended package: Concept A with the six-scene structure from the source script draft.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.95,
+              "reason": "Best fit for CSS radial glows, HTML kinetic typography, GSAP timing, and responsive layouts across 16:9, 1:1, and 9:16."
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.82,
+              "reason": "Strong for React scene components and caption burn, but less natural for the Last Rev CSS glow system.",
+              "rejected_because": "User chose HyperFrames after both runtimes were presented."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.22,
+              "reason": "Available for encoding, trimming, and post-processing, but not a suitable primary runtime for a motion-led kinetic typography piece.",
+              "rejected_because": "Would downgrade the approved visual approach."
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "The user approved HyperFrames for the ambient-motion aesthetic and responsive kinetic typography.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Style playbook",
+          "options_considered": [
+            {
+              "option_id": "last-rev-workflow",
+              "label": "last-rev-workflow",
+              "score": 0.96,
+              "reason": "Project-specific playbook with Last Rev palette, typography, brand chip, caption styling, and five-glow ambient background."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "flat-motion-graphics",
+              "score": 0.72,
+              "reason": "Closest preset, but it does not fully encode the Last Rev brand or ambient-motion requirement.",
+              "rejected_because": "Custom project playbook is already installed and more precise."
+            }
+          ],
+          "selected": "last-rev-workflow",
+          "reason": "The user approved the recommended package, and the custom playbook is the best match for the locked brand guide.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.96
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-generated",
+              "label": "ElevenLabs generated ambient instrumental",
+              "score": 0.92,
+              "reason": "Music generation is available and can target slow ambient instrumental with no vocals or strong drums."
+            },
+            {
+              "option_id": "music-library-existing",
+              "label": "Existing music_library tracks",
+              "score": 0.28,
+              "reason": "Three tracks were found, but they are song or news/music-video oriented and do not match the quiet ambient direction.",
+              "rejected_because": "Poor fit for the required Last Rev VO bed."
+            },
+            {
+              "option_id": "no-music",
+              "label": "Proceed without music",
+              "score": 0.05,
+              "reason": "The production spec requires music unless escalated.",
+              "rejected_because": "Would violate the approved audio approach."
+            }
+          ],
+          "selected": "elevenlabs-generated",
+          "reason": "The user approved generated ElevenLabs ambient music.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration provider",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs-tts",
+              "label": "ElevenLabs TTS",
+              "score": 0.9,
+              "reason": "Available and best fit for calm, natural, senior-operator narration."
+            },
+            {
+              "option_id": "openai-tts",
+              "label": "OpenAI TTS",
+              "score": 0.75,
+              "reason": "Available fallback with good quality, but less aligned with the brief's suggested voices.",
+              "rejected_because": "User approved the recommended package with ElevenLabs."
+            },
+            {
+              "option_id": "google-tts",
+              "label": "Google TTS",
+              "score": 0.68,
+              "reason": "Available and reliable, but not the preferred quality path for this English brand narration.",
+              "rejected_because": "ElevenLabs is available and better suited to this VO tone."
+            }
+          ],
+          "selected": "elevenlabs-tts",
+          "reason": "Use ElevenLabs for calm authority and a conversational pace around 150 wpm.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative grammar",
+          "options_considered": [
+            {
+              "option_id": "explainer-data",
+              "label": "explainer-data",
+              "score": 0.9,
+              "reason": "Best match for stat cards, comparison beats, process diagrams, and workflow-native captions."
+            },
+            {
+              "option_id": "product-reveal",
+              "label": "product-reveal",
+              "score": 0.52,
+              "reason": "Could support a landing-page-like reveal, but the approved narrative is a workflow explanation.",
+              "rejected_because": "Less precise for process and BPO economics."
+            }
+          ],
+          "selected": "explainer-data",
+          "reason": "The video is a data-backed workflow explainer with pain stats, system-of-record names, a five-step process, and trust math.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-008",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Ambient background motion",
+          "options_considered": [
+            {
+              "option_id": "five-glow-drift",
+              "label": "Five-glow ambient drift",
+              "score": 0.97,
+              "reason": "Matches the ambient-background spec and Last Rev brand guide exactly."
+            },
+            {
+              "option_id": "static-background",
+              "label": "Static dark background",
+              "score": 0.0,
+              "reason": "Would read as a slide deck and violate the hard ambient-motion requirement.",
+              "rejected_because": "Contract violation."
+            }
+          ],
+          "selected": "five-glow-drift",
+          "reason": "Every scene must include continuous ambient background motion behind the foreground.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.97
+        },
+        {
+          "decision_id": "d-009",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Flow narration timing fit",
+          "options_considered": [
+            {
+              "option_id": "extend-flow",
+              "label": "Extend Flow scene to fit original 24.1s narration",
+              "score": 0.1,
+              "reason": "Would make the Flow scene exceed the production spec hard max of 20 seconds.",
+              "rejected_because": "Production spec violation."
+            },
+            {
+              "option_id": "time-compress-audio",
+              "label": "Compress original Flow audio to 19s",
+              "score": 0.45,
+              "reason": "Would preserve every spoken word but risks rushed, unnatural voice quality.",
+              "rejected_because": "Lower audio quality than a concise rewrite."
+            },
+            {
+              "option_id": "concise-flow-vo",
+              "label": "Shorten Flow VO and keep full system list onscreen",
+              "score": 0.88,
+              "reason": "Keeps the workflow logic spoken, keeps industry-native system names visible in the green pill, and fits the approved 19s scene."
+            }
+          ],
+          "selected": "concise-flow-vo",
+          "reason": "The selected Flow VO fits at 17.5s while the full system-of-record list remains onscreen in the approved scene plan.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.88
+        },
+        {
+          "decision_id": "d-010",
+          "stage": "script",
+          "category": "concept_selection",
+          "subject": "Narrative revision strategy",
+          "options_considered": [
+            {
+              "option_id": "keep-workflow-list",
+              "label": "Keep workflow-led bullet structure",
+              "score": 0.2,
+              "reason": "Would preserve the first cut structure but keeps the delivery feeling like bullet points.",
+              "rejected_because": "The user requested a more conversational hero's journey and StoryBrand-style narrative."
+            },
+            {
+              "option_id": "literal-two-voice-dialogue",
+              "label": "Literal two-voice conversation",
+              "score": 0.55,
+              "reason": "Could make the piece feel more conversational.",
+              "rejected_because": "It would require a new casting choice and may distract from the approved single-voice workflow demo format."
+            },
+            {
+              "option_id": "storybrand-guide-arc",
+              "label": "StoryBrand guide and hero arc",
+              "score": 0.94,
+              "reason": "Makes the estimating leader the hero, positions Last Rev as the guide, adds onboarding and trust-building beats, and keeps the approved single-voice production path."
+            }
+          ],
+          "selected": "storybrand-guide-arc",
+          "reason": "The user asked for a conversation-driven narrative with hero's journey structure, less bullet-list delivery, clearer trust-building, onboarding context, and more balanced spatial composition.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.94
+        },
+        {
+          "decision_id": "d-011",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Music handling for narrative revision",
+          "options_considered": [
+            {
+              "option_id": "regenerate-elevenlabs-music",
+              "label": "Generate a new ElevenLabs ambient track",
+              "score": 0.55,
+              "reason": "Would keep every asset freshly generated for the revised cut.",
+              "rejected_because": "The approved ambient track is already 90 seconds, matches the production spec, and avoids unnecessary spend."
+            },
+            {
+              "option_id": "reuse-approved-elevenlabs-music",
+              "label": "Reuse approved ElevenLabs ambient track",
+              "score": 0.92,
+              "reason": "The existing generated track covers the full 90 seconds and still matches the calm premium B2B direction."
+            }
+          ],
+          "selected": "reuse-approved-elevenlabs-music",
+          "reason": "The revision changed narration and visual structure, not the approved ambient music direction; reusing the existing track preserves the approved sound bed and avoids waste.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        }
+      ]
+    }
+  },
+  "style_playbook": "last-rev-workflow",
+  "review": {
+    "status": "pass",
+    "summary": "Revised narration, captions, final mix, and animation specs exist on disk."
+  },
+  "cost_snapshot": {
+    "previous_cost_usd": 0.801,
+    "revision_tts_cost_usd": 0.3558,
+    "total_cumulative_cost_usd": 1.1568
+  },
+  "metadata": {
+    "revision": "storybrand_narrative_v2"
+  }
+}

@@ -6,6 +6,25 @@ The vocals already exist; this stage produces the timed caption schedule.
 ## Output: script artifact
 
 ```yaml
+metadata:
+  main_concept: "retrieval vs agentic search vs graph memory"
+  instrumental_spans:
+    - { start: 0.0, end: 3.2, section: intro, visual_role: concept-broll }
+  concept_beats:
+    - id: cb-001
+      section: verse-1
+      start: 0.74
+      end: 1.20
+      text: "AI amnesia"
+      concept: "memory failure"
+      visual_role: lyric-concept
+    - id: cb-002
+      section: verse-1
+      start: 1.20
+      end: 2.20
+      text: "RAG sprints to shelves"
+      concept: "retrieval as fast physical search"
+      visual_role: lyric-concept
 caption_groups:
   - section: intro
     accent: yellow
@@ -39,6 +58,26 @@ caption_groups:
 4. **Mark emphasis words.** Tech terms, hooks, drops, character names,
    onomatopoeia. These get UPPERCASE rendering + the accent color + an
    elastic.out scale-pop animation in compose.
+
+## Concept beats
+
+Build `metadata.concept_beats` before scene planning. A concept beat is not the
+same thing as a sentence:
+
+- One sentence can contain two or more concepts, and each concept needs its own
+  visual beat.
+- A short phrase can be a complete concept if it introduces a new image,
+  metaphor, character action, source/evidence beat, or punchline.
+- Each concept beat should be short enough to become one fast-cut visual scene;
+  if it would hold longer than 5 seconds, split it into multiple concept beats
+  with different angles or action phases.
+- Preserve instrumental/no-vocal gaps as `metadata.instrumental_spans`; these
+  become b-roll style clips depicting the song's main concept from different
+  angles.
+
+For a music-only intro or break, do not leave the video idle. Define b-roll
+beats such as establishing wide, low-angle close-up, surveillance/cutaway,
+object insert, reaction shot, or motion-detail shot around the main concept.
 
 ## Per-section accent colors
 

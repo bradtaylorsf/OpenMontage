@@ -1,0 +1,2088 @@
+{
+  "version": "1.0",
+  "project_id": "rave-queen-trailer",
+  "pipeline_type": "animation",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-05-12T01:35:57.466003+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "comic-book-monochrome-neon-noir-no-gold",
+      "scenes": [
+        {
+          "id": "rq-vo-01",
+          "type": "generated",
+          "description": "Alev in Noy and Zara's apartment, half-lit in a doorway with a packed bag, trying to leave a life that no longer belongs to her; Noy is a dim figure behind her, Zara sits severe in the background, broken coffee cup on the floor, rain on the window.",
+          "start_seconds": 0.0,
+          "end_seconds": 6.1,
+          "script_section_id": "rq-vo-01",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "fade_in",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Alev came to San Francisco trying to outrun a life that no longer felt like hers.",
+          "narrative_role": "establish_context",
+          "information_role": "Alev came to San Francisco trying to outrun a life that no longer felt like hers.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 01/41 for the animated trailer RAVE QUEEN. VO concept: \"Alev came to San Francisco trying to outrun a life that no longer felt like hers.\". Scene: Alev in Noy and Zara's apartment, half-lit in a doorway with a packed bag, trying to leave a life that no longer belongs to her; Noy is a dim figure behind her, Zara sits severe in the background, broken coffee cup on the floor, rain on the window. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Alev came to San Francisco trying to outrun a life that no longer felt like hers.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-02",
+          "type": "generated",
+          "description": "Shay's Russian Hill living room at night; a worn couch made into a temporary bed, Shay standing nearby with quiet concern, Alev sitting small but awake under a black coat.",
+          "start_seconds": 6.1,
+          "end_seconds": 8.0,
+          "script_section_id": "rq-vo-02",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Shay gave her a couch.",
+          "narrative_role": "establish_context",
+          "information_role": "Shay gave her a couch.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 02/41 for the animated trailer RAVE QUEEN. VO concept: \"Shay gave her a couch.\". Scene: Shay's Russian Hill living room at night; a worn couch made into a temporary bed, Shay standing nearby with quiet concern, Alev sitting small but awake under a black coat. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Shay gave her a couch.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-03",
+          "type": "generated",
+          "description": "Extreme close-up of Turkish coffee in a copper cezve, steam curling like white ink over black negative space, tiny cyan phone reflection in the counter, no visible faces.",
+          "start_seconds": 8.0,
+          "end_seconds": 9.9,
+          "script_section_id": "rq-vo-03",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Coffee.",
+          "narrative_role": "establish_context",
+          "information_role": "Coffee.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 03/41 for the animated trailer RAVE QUEEN. VO concept: \"Coffee.\". Scene: Extreme close-up of Turkish coffee in a copper cezve, steam curling like white ink over black negative space, tiny cyan phone reflection in the counter, no visible faces. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Coffee.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-04",
+          "type": "generated",
+          "description": "Alev and Shay at a small kitchen table, coffee between them, city window behind, a fragile version of family forming in silence.",
+          "start_seconds": 9.9,
+          "end_seconds": 11.4,
+          "script_section_id": "rq-vo-04",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: A version of family.",
+          "narrative_role": "establish_context",
+          "information_role": "A version of family.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 04/41 for the animated trailer RAVE QUEEN. VO concept: \"A version of family.\". Scene: Alev and Shay at a small kitchen table, coffee between them, city window behind, a fragile version of family forming in silence. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"A version of family.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-05",
+          "type": "generated",
+          "description": "Alev entering an underground San Francisco party, bodies as black silhouettes, club haze and sparse purple neon in background signs only.",
+          "start_seconds": 11.4,
+          "end_seconds": 12.9,
+          "script_section_id": "rq-vo-05",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "pan_right",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Then came the parties.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Then came the parties.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 05/41 for the animated trailer RAVE QUEEN. VO concept: \"Then came the parties.\". Scene: Alev entering an underground San Francisco party, bodies as black silhouettes, club haze and sparse purple neon in background signs only. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Then came the parties.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-06",
+          "type": "generated",
+          "description": "Noir rooftop party above San Francisco, Alev at the edge looking over the city while beautiful strangers blur behind her, rain-slick railings and cyan skyline flecks.",
+          "start_seconds": 12.9,
+          "end_seconds": 14.8,
+          "script_section_id": "rq-vo-06",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "pan_right",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The rooftops.",
+          "narrative_role": "introduce_subject",
+          "information_role": "The rooftops.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 06/41 for the animated trailer RAVE QUEEN. VO concept: \"The rooftops.\". Scene: Noir rooftop party above San Francisco, Alev at the edge looking over the city while beautiful strangers blur behind her, rain-slick railings and cyan skyline flecks. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The rooftops.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-07",
+          "type": "generated",
+          "description": "VIP room full of impossible people: Mr. Gold in shadow, Sarah gliding through, Scott unseen or partly obscured, Burak and Levent glimpsed in the crowd, all grayscale with purple neon reflections.",
+          "start_seconds": 14.8,
+          "end_seconds": 16.0,
+          "script_section_id": "rq-vo-07",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The impossible people.",
+          "narrative_role": "introduce_subject",
+          "information_role": "The impossible people.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 07/41 for the animated trailer RAVE QUEEN. VO concept: \"The impossible people.\". Scene: VIP room full of impossible people: Mr. Gold in shadow, Sarah gliding through, Scott unseen or partly obscured, Burak and Levent glimpsed in the crowd, all grayscale with purple neon reflections. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The impossible people.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-08",
+          "type": "generated",
+          "description": "Burak alone under rain-lit street neon, broad silhouette, expensive jacket and phone glow suggesting money and pressure, no readable bank text.",
+          "start_seconds": 16.0,
+          "end_seconds": 17.2,
+          "script_section_id": "rq-vo-08",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Burak had money.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Burak had money.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 08/41 for the animated trailer RAVE QUEEN. VO concept: \"Burak had money.\". Scene: Burak alone under rain-lit street neon, broad silhouette, expensive jacket and phone glow suggesting money and pressure, no readable bank text. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Burak had money.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-09",
+          "type": "generated",
+          "description": "Levent in a sharp blazer against a glass office wall and night skyline, composed and skeptical, a subtle lanyard/badge shape without readable logo.",
+          "start_seconds": 17.2,
+          "end_seconds": 18.4,
+          "script_section_id": "rq-vo-09",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Levent had credibility.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Levent had credibility.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 09/41 for the animated trailer RAVE QUEEN. VO concept: \"Levent had credibility.\". Scene: Levent in a sharp blazer against a glass office wall and night skyline, composed and skeptical, a subtle lanyard/badge shape without readable logo. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Levent had credibility.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-10",
+          "type": "generated",
+          "description": "Sarah in a split doorway between a warm private room and a cold nightclub corridor, moving between worlds with tactical grace, Vanessa's red hair just visible behind one side.",
+          "start_seconds": 18.4,
+          "end_seconds": 21.1,
+          "script_section_id": "rq-vo-10",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Sarah knew how to move between worlds.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Sarah knew how to move between worlds.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 10/41 for the animated trailer RAVE QUEEN. VO concept: \"Sarah knew how to move between worlds.\". Scene: Sarah in a split doorway between a warm private room and a cold nightclub corridor, moving between worlds with tactical grace, Vanessa's red hair just visible behind one side. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Sarah knew how to move between worlds.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-11",
+          "type": "generated",
+          "description": "Vanessa with restrained dark-red hair accent, holding Sarah's hand at a table with implied marriage papers and a ring box, her expression believing love can survive the city.",
+          "start_seconds": 21.1,
+          "end_seconds": 24.9,
+          "script_section_id": "rq-vo-11",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Vanessa believed love could still mean something in this city.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Vanessa believed love could still mean something in this city.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 11/41 for the animated trailer RAVE QUEEN. VO concept: \"Vanessa believed love could still mean something in this city.\". Scene: Vanessa with restrained dark-red hair accent, holding Sarah's hand at a table with implied marriage papers and a ring box, her expression believing love can survive the city. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Vanessa believed love could still mean something in this city.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-12",
+          "type": "generated",
+          "description": "A charged empty VIP doorway just before Scott appears, cigarette smoke, a whiskey glass, a laptop glow, everyone's attention turning toward an unseen arrival.",
+          "start_seconds": 24.9,
+          "end_seconds": 27.2,
+          "script_section_id": "rq-vo-12",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: And Scott?",
+          "narrative_role": "introduce_subject",
+          "information_role": "And Scott?",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 12/41 for the animated trailer RAVE QUEEN. VO concept: \"And Scott?\". Scene: A charged empty VIP doorway just before Scott appears, cigarette smoke, a whiskey glass, a laptop glow, everyone's attention turning toward an unseen arrival. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"And Scott?\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-13",
+          "type": "generated",
+          "description": "Scott walking into a black-and-white VIP room like he owns the ending, tailored coat, city lights behind him, eyes already measuring the room.",
+          "start_seconds": 27.2,
+          "end_seconds": 30.6,
+          "script_section_id": "rq-vo-13",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Scott walked in like he already owned the ending.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Scott walked in like he already owned the ending.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 13/41 for the animated trailer RAVE QUEEN. VO concept: \"Scott walked in like he already owned the ending.\". Scene: Scott walking into a black-and-white VIP room like he owns the ending, tailored coat, city lights behind him, eyes already measuring the room. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Scott walked in like he already owned the ending.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-14",
+          "type": "generated",
+          "description": "Scott in close-up, beautiful and precise, face cut by hard ink shadows, untouched by the chaos around him, glass and laptop edge lights reflecting cyan.",
+          "start_seconds": 30.6,
+          "end_seconds": 31.8,
+          "script_section_id": "rq-vo-14",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Beautiful. Precise. Untouchable.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Beautiful. Precise. Untouchable.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 14/41 for the animated trailer RAVE QUEEN. VO concept: \"Beautiful. Precise. Untouchable.\". Scene: Scott in close-up, beautiful and precise, face cut by hard ink shadows, untouched by the chaos around him, glass and laptop edge lights reflecting cyan. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Beautiful. Precise. Untouchable.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-15",
+          "type": "generated",
+          "description": "Scott at a table with a laptop, phone, and abstract target reflections, making danger feel intelligent rather than violent; the room feels like a chessboard.",
+          "start_seconds": 31.8,
+          "end_seconds": 35.2,
+          "script_section_id": "rq-vo-15",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The kind of man who makes danger feel intelligent.",
+          "narrative_role": "introduce_subject",
+          "information_role": "The kind of man who makes danger feel intelligent.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 15/41 for the animated trailer RAVE QUEEN. VO concept: \"The kind of man who makes danger feel intelligent.\". Scene: Scott at a table with a laptop, phone, and abstract target reflections, making danger feel intelligent rather than violent; the room feels like a chessboard. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The kind of man who makes danger feel intelligent.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-16",
+          "type": "generated",
+          "description": "Scott presenting Dreamer on a phone to the group; the phone shows abstract dream imagery, Alev and Burak drawn toward it while Levent and Shay stay wary.",
+          "start_seconds": 35.2,
+          "end_seconds": 37.9,
+          "script_section_id": "rq-vo-16",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: He arrived with a promise called Dreamer.",
+          "narrative_role": "introduce_subject",
+          "information_role": "He arrived with a promise called Dreamer.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 16/41 for the animated trailer RAVE QUEEN. VO concept: \"He arrived with a promise called Dreamer.\". Scene: Scott presenting Dreamer on a phone to the group; the phone shows abstract dream imagery, Alev and Burak drawn toward it while Levent and Shay stay wary. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"He arrived with a promise called Dreamer.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-17",
+          "type": "generated",
+          "description": "Abstract noir close-up of Dreamer as almost-technology: phone, code-like light, biometric shapes, cables and reflections, no readable UI text.",
+          "start_seconds": 37.9,
+          "end_seconds": 39.1,
+          "script_section_id": "rq-vo-17",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Not quite technology.",
+          "narrative_role": "build_tension",
+          "information_role": "Not quite technology.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 17/41 for the animated trailer RAVE QUEEN. VO concept: \"Not quite technology.\". Scene: Abstract noir close-up of Dreamer as almost-technology: phone, code-like light, biometric shapes, cables and reflections, no readable UI text. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Not quite technology.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-18",
+          "type": "generated",
+          "description": "Dreamer as almost-fantasy: dancers dissolving into water, smoke, and dream forms inside a phone glow, city black around the image.",
+          "start_seconds": 39.1,
+          "end_seconds": 40.3,
+          "script_section_id": "rq-vo-18",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Not quite fantasy.",
+          "narrative_role": "build_tension",
+          "information_role": "Not quite fantasy.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 18/41 for the animated trailer RAVE QUEEN. VO concept: \"Not quite fantasy.\". Scene: Dreamer as almost-fantasy: dancers dissolving into water, smoke, and dream forms inside a phone glow, city black around the image. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Not quite fantasy.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-19",
+          "type": "generated",
+          "description": "A liminal scene between club and dream: Alev's face reflected in a phone screen where neon fish, waveform lines, and city rain overlap.",
+          "start_seconds": 40.3,
+          "end_seconds": 41.5,
+          "script_section_id": "rq-vo-19",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Something in between.",
+          "narrative_role": "build_tension",
+          "information_role": "Something in between.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 19/41 for the animated trailer RAVE QUEEN. VO concept: \"Something in between.\". Scene: A liminal scene between club and dream: Alev's face reflected in a phone screen where neon fish, waveform lines, and city rain overlap. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Something in between.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-20",
+          "type": "generated",
+          "description": "The whole circle gathers around Scott's Dreamer demo at a bar table; Burak leans in, Vanessa watches, Sarah observes, Shay and Levent skeptical, Alev caught by the glow.",
+          "start_seconds": 41.5,
+          "end_seconds": 43.1,
+          "script_section_id": "rq-vo-20",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Soon everyone wanted in.",
+          "narrative_role": "build_tension",
+          "information_role": "Soon everyone wanted in.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 20/41 for the animated trailer RAVE QUEEN. VO concept: \"Soon everyone wanted in.\". Scene: The whole circle gathers around Scott's Dreamer demo at a bar table; Burak leans in, Vanessa watches, Sarah observes, Shay and Levent skeptical, Alev caught by the glow. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Soon everyone wanted in.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-21",
+          "type": "generated",
+          "description": "Five fractured reflections in glossy black glass: Burak, Levent, Sarah, Vanessa, Shay, and Alev each seeing a different promise inside the same Dreamer light.",
+          "start_seconds": 43.1,
+          "end_seconds": 45.3,
+          "script_section_id": "rq-vo-21",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Everyone saw something different inside it.",
+          "narrative_role": "build_tension",
+          "information_role": "Everyone saw something different inside it.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 21/41 for the animated trailer RAVE QUEEN. VO concept: \"Everyone saw something different inside it.\". Scene: Five fractured reflections in glossy black glass: Burak, Levent, Sarah, Vanessa, Shay, and Alev each seeing a different promise inside the same Dreamer light. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Everyone saw something different inside it.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-22",
+          "type": "generated",
+          "description": "Four-panel noir composition within one frame: Burak reaching for power, Alev seeking escape, Levent measuring status, Vanessa seeking salvation, all divided by hard ink gutters.",
+          "start_seconds": 45.3,
+          "end_seconds": 46.8,
+          "script_section_id": "rq-vo-22",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Power. Escape. Status. Salvation.",
+          "narrative_role": "build_tension",
+          "information_role": "Power. Escape. Status. Salvation.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 22/41 for the animated trailer RAVE QUEEN. VO concept: \"Power. Escape. Status. Salvation.\". Scene: Four-panel noir composition within one frame: Burak reaching for power, Alev seeking escape, Levent measuring status, Vanessa seeking salvation, all divided by hard ink gutters. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Power. Escape. Status. Salvation.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-23",
+          "type": "generated",
+          "description": "San Francisco skyline as a financial machine: club bracelets, crypto wallet glow, cash shadows, and rain streets turning desire into currency, no readable numbers.",
+          "start_seconds": 46.8,
+          "end_seconds": 51.0,
+          "script_section_id": "rq-vo-23",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: But San Francisco has a way of turning desire into currency.",
+          "narrative_role": "build_tension",
+          "information_role": "But San Francisco has a way of turning desire into currency.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 23/41 for the animated trailer RAVE QUEEN. VO concept: \"But San Francisco has a way of turning desire into currency.\". Scene: San Francisco skyline as a financial machine: club bracelets, crypto wallet glow, cash shadows, and rain streets turning desire into currency, no readable numbers. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"But San Francisco has a way of turning desire into currency.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-24",
+          "type": "generated",
+          "description": "Dense montage of underground clubs, crypto-money glow, curated intimacy, and sleepless neon nights; Alev moves through overlapping club, rooftop, and laptop reflections.",
+          "start_seconds": 51.0,
+          "end_seconds": 56.6,
+          "script_section_id": "rq-vo-24",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "pan_right",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: And somewhere between underground clubs, crypto money, curated intimacy, and sleepless neon nights\u2026",
+          "narrative_role": "build_tension",
+          "information_role": "And somewhere between underground clubs, crypto money, curated intimacy, and sleepless neon nights\u2026",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 24/41 for the animated trailer RAVE QUEEN. VO concept: \"And somewhere between underground clubs, crypto money, curated intimacy, and sleepless neon nights\u2026\". Scene: Dense montage of underground clubs, crypto-money glow, curated intimacy, and sleepless neon nights; Alev moves through overlapping club, rooftop, and laptop reflections. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"And somewhere between underground clubs, crypto money, curated intimacy, and sleepless neon nights\u2026\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-25",
+          "type": "generated",
+          "description": "Alev in profile watching Scott repeat the same gesture to different people, three ghosted silhouettes of the pitch layered behind him like a pattern.",
+          "start_seconds": 56.6,
+          "end_seconds": 60.0,
+          "script_section_id": "rq-vo-25",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Alev begins to notice the same feeling repeating itself.",
+          "narrative_role": "build_tension",
+          "information_role": "Alev begins to notice the same feeling repeating itself.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 25/41 for the animated trailer RAVE QUEEN. VO concept: \"Alev begins to notice the same feeling repeating itself.\". Scene: Alev in profile watching Scott repeat the same gesture to different people, three ghosted silhouettes of the pitch layered behind him like a pattern. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Alev begins to notice the same feeling repeating itself.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-26",
+          "type": "generated",
+          "description": "Scott performing charm at separate tables in echoed poses, Sarah visible in one reflection, the repetition staged like a theater routine.",
+          "start_seconds": 60.0,
+          "end_seconds": 61.2,
+          "script_section_id": "rq-vo-26",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The same performance.",
+          "narrative_role": "build_tension",
+          "information_role": "The same performance.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 26/41 for the animated trailer RAVE QUEEN. VO concept: \"The same performance.\". Scene: Scott performing charm at separate tables in echoed poses, Sarah visible in one reflection, the repetition staged like a theater routine. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The same performance.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-27",
+          "type": "generated",
+          "description": "Close-up of Scott's hand offering a phone and a smile reflected in glass, charm rendered as a polished weapon, Alev's wary eye in the edge of frame.",
+          "start_seconds": 61.2,
+          "end_seconds": 62.4,
+          "script_section_id": "rq-vo-27",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The same charm.",
+          "narrative_role": "build_tension",
+          "information_role": "The same charm.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 27/41 for the animated trailer RAVE QUEEN. VO concept: \"The same charm.\". Scene: Close-up of Scott's hand offering a phone and a smile reflected in glass, charm rendered as a polished weapon, Alev's wary eye in the edge of frame. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The same charm.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-28",
+          "type": "generated",
+          "description": "A wall of fractured mirror faces: Scott, Sarah, Burak, Levent, Vanessa, Shay, and Alev, the same lie wearing different expressions.",
+          "start_seconds": 62.4,
+          "end_seconds": 64.7,
+          "script_section_id": "rq-vo-28",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The same lie wearing different faces.",
+          "narrative_role": "build_tension",
+          "information_role": "The same lie wearing different faces.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 28/41 for the animated trailer RAVE QUEEN. VO concept: \"The same lie wearing different faces.\". Scene: A wall of fractured mirror faces: Scott, Sarah, Burak, Levent, Vanessa, Shay, and Alev, the same lie wearing different expressions. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The same lie wearing different faces.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-29",
+          "type": "generated",
+          "description": "A luxurious dark room after the party, empty chairs around a table, phones and glasses abandoned, trust feeling more expensive than money.",
+          "start_seconds": 64.7,
+          "end_seconds": 71.5,
+          "script_section_id": "rq-vo-29",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: By the time she understands what\u2019s happening, trust has already become the most expensive thing in the room.",
+          "narrative_role": "build_tension",
+          "information_role": "By the time she understands what\u2019s happening, trust has already become the most expensive thing in the room.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 29/41 for the animated trailer RAVE QUEEN. VO concept: \"By the time she understands what\u2019s happening, trust has already become the most expensive thing in the room.\". Scene: A luxurious dark room after the party, empty chairs around a table, phones and glasses abandoned, trust feeling more expensive than money. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"By the time she understands what\u2019s happening, trust has already become the most expensive thing in the room.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-30",
+          "type": "generated",
+          "description": "Alev alone on a cold San Francisco street in rain, jacket pulled close, neon reflections thinning into black water.",
+          "start_seconds": 71.5,
+          "end_seconds": 73.4,
+          "script_section_id": "rq-vo-30",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "pan_right",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Now the city feels colder.",
+          "narrative_role": "build_tension",
+          "information_role": "Now the city feels colder.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 30/41 for the animated trailer RAVE QUEEN. VO concept: \"Now the city feels colder.\". Scene: Alev alone on a cold San Francisco street in rain, jacket pulled close, neon reflections thinning into black water. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Now the city feels colder.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-31",
+          "type": "generated",
+          "description": "A club dance floor that no longer feels euphoric: DJ booth in silhouette, music visualized as harsh white sound waves through black smoke, Alev separated from the crowd.",
+          "start_seconds": 73.4,
+          "end_seconds": 74.9,
+          "script_section_id": "rq-vo-31",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: The music sounds different.",
+          "narrative_role": "build_tension",
+          "information_role": "The music sounds different.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 31/41 for the animated trailer RAVE QUEEN. VO concept: \"The music sounds different.\". Scene: A club dance floor that no longer feels euphoric: DJ booth in silhouette, music visualized as harsh white sound waves through black smoke, Alev separated from the crowd. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"The music sounds different.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-32",
+          "type": "generated",
+          "description": "A tense ensemble frame: Shay, Sarah, Vanessa, Burak, and Levent each looking in different directions as if holding back information; Alev studies them from foreground shadow.",
+          "start_seconds": 74.9,
+          "end_seconds": 79.5,
+          "script_section_id": "rq-vo-32",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: And the people closest to her may know more than they admit.",
+          "narrative_role": "build_tension",
+          "information_role": "And the people closest to her may know more than they admit.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 32/41 for the animated trailer RAVE QUEEN. VO concept: \"And the people closest to her may know more than they admit.\". Scene: A tense ensemble frame: Shay, Sarah, Vanessa, Burak, and Levent each looking in different directions as if holding back information; Alev studies them from foreground shadow. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"And the people closest to her may know more than they admit.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-33",
+          "type": "generated",
+          "description": "Alev and Scott separated by a black club corridor, romantic framing fractured by mirrors and distance, no contact, no glamour softening the danger.",
+          "start_seconds": 79.5,
+          "end_seconds": 82.1,
+          "script_section_id": "rq-vo-33",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: Because this was never just a romance.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Because this was never just a romance.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 33/41 for the animated trailer RAVE QUEEN. VO concept: \"Because this was never just a romance.\". Scene: Alev and Scott separated by a black club corridor, romantic framing fractured by mirrors and distance, no contact, no glamour softening the danger. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"Because this was never just a romance.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-34",
+          "type": "generated",
+          "description": "A phone, wire transfer glow, broken glass, and Dreamer imagery on a table, suggesting the scam is bigger than money.",
+          "start_seconds": 82.1,
+          "end_seconds": 84.0,
+          "script_section_id": "rq-vo-34",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: And never just a scam.",
+          "narrative_role": "emotional_beat",
+          "information_role": "And never just a scam.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 34/41 for the animated trailer RAVE QUEEN. VO concept: \"And never just a scam.\". Scene: A phone, wire transfer glow, broken glass, and Dreamer imagery on a table, suggesting the scam is bigger than money. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"And never just a scam.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-35",
+          "type": "generated",
+          "description": "The club floor transforms into a stark theater stage: velvet rope, spotlight, black crowd silhouettes, Alev at the edge of the light.",
+          "start_seconds": 84.0,
+          "end_seconds": 85.6,
+          "script_section_id": "rq-vo-35",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: It was a stage.",
+          "narrative_role": "emotional_beat",
+          "information_role": "It was a stage.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 35/41 for the animated trailer RAVE QUEEN. VO concept: \"It was a stage.\". Scene: The club floor transforms into a stark theater stage: velvet rope, spotlight, black crowd silhouettes, Alev at the edge of the light. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"It was a stage.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-36",
+          "type": "generated",
+          "description": "A seductive but PG-13 noir image: velvet rope, champagne glass, Sarah's hand guiding Alev toward VIP, Scott's shadow waiting beyond.",
+          "start_seconds": 85.6,
+          "end_seconds": 87.5,
+          "script_section_id": "rq-vo-36",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: A seduction.",
+          "narrative_role": "emotional_beat",
+          "information_role": "A seduction.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 36/41 for the animated trailer RAVE QUEEN. VO concept: \"A seduction.\". Scene: A seductive but PG-13 noir image: velvet rope, champagne glass, Sarah's hand guiding Alev toward VIP, Scott's shadow waiting beyond. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"A seduction.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-37",
+          "type": "generated",
+          "description": "A noir network system: city grid, phone nodes, club doors, crypto glow, and character silhouettes connected by white lines like a conspiracy map, no readable text.",
+          "start_seconds": 87.5,
+          "end_seconds": 89.3,
+          "script_section_id": "rq-vo-37",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: A system.",
+          "narrative_role": "emotional_beat",
+          "information_role": "A system.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 37/41 for the animated trailer RAVE QUEEN. VO concept: \"A system.\". Scene: A noir network system: city grid, phone nodes, club doors, crypto glow, and character silhouettes connected by white lines like a conspiracy map, no readable text. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"A system.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-38",
+          "type": "generated",
+          "description": "Alev before a cracked mirror, one reflection vulnerable and one calculating, trying to decide if she is the victim.",
+          "start_seconds": 89.3,
+          "end_seconds": 96.0,
+          "script_section_id": "rq-vo-38",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: And somewhere inside it all, Alev is still trying to figure out whether she\u2019s the victim\u2026",
+          "narrative_role": "resolution",
+          "information_role": "And somewhere inside it all, Alev is still trying to figure out whether she\u2019s the victim\u2026",
+          "hero_moment": false,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 38/41 for the animated trailer RAVE QUEEN. VO concept: \"And somewhere inside it all, Alev is still trying to figure out whether she\u2019s the victim\u2026\". Scene: Alev before a cracked mirror, one reflection vulnerable and one calculating, trying to decide if she is the victim. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"And somewhere inside it all, Alev is still trying to figure out whether she\u2019s the victim\u2026\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-39",
+          "type": "generated",
+          "description": "Alev's eyes opening in rain-lit neon, the crowd blurred behind her, her posture shifting from hunted to awake.",
+          "start_seconds": 96.0,
+          "end_seconds": 98.7,
+          "script_section_id": "rq-vo-39",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: or the only one finally waking up.",
+          "narrative_role": "resolution",
+          "information_role": "or the only one finally waking up.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 39/41 for the animated trailer RAVE QUEEN. VO concept: \"or the only one finally waking up.\". Scene: Alev's eyes opening in rain-lit neon, the crowd blurred behind her, her posture shifting from hunted to awake. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"or the only one finally waking up.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-40",
+          "type": "generated",
+          "description": "Final title-card background only: Alev as a strong silhouette on a rain-soaked club floor with negative black space for Remotion title overlay; no embedded text.",
+          "start_seconds": 98.7,
+          "end_seconds": 102.0,
+          "script_section_id": "rq-vo-40",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "hard_cut",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: RAVE QUEEN",
+          "narrative_role": "resolution",
+          "information_role": "RAVE QUEEN",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 40/41 for the animated trailer RAVE QUEEN. VO concept: \"RAVE QUEEN\". Scene: Final title-card background only: Alev as a strong silhouette on a rain-soaked club floor with negative black space for Remotion title overlay; no embedded text. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"RAVE QUEEN\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "rq-vo-41",
+          "type": "generated",
+          "description": "Final San Francisco noir tableau: Bay Bridge, wet streets, club sign glow, Alev walking into the city as the circle fades behind her, empty space for end-title overlay; no embedded text.",
+          "start_seconds": 102.0,
+          "end_seconds": 105.0,
+          "script_section_id": "rq-vo-41",
+          "framing": "16:9 GPT Image 2 comic-noir storyboard frame; first-frame-ready for Remotion parallax animation.",
+          "movement": "Subtle Remotion push/pan/parallax later; image should contain layered foreground, midground, and background when possible.",
+          "transition_in": "hard_cut",
+          "transition_out": "fade_out",
+          "overlay_notes": "No text inside generated image. Any title/VO captions are added in Remotion.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "pan_right",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "medium",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Exact VO concept frame: A San Francisco noir.",
+          "narrative_role": "resolution",
+          "information_role": "A San Francisco noir.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "comic-noir",
+            "black-and-white",
+            "hard-ink-lines",
+            "screen-tone",
+            "rain",
+            "selective-neon",
+            "no-gold-hands"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "Create storyboard frame 41/41 for the animated trailer RAVE QUEEN. VO concept: \"A San Francisco noir.\". Scene: Final San Francisco noir tableau: Bay Bridge, wet streets, club sign glow, Alev walking into the city as the circle fades behind her, empty space for end-title overlay; no embedded text. Use the supplied reference contact sheet and ensemble character sheet to preserve character likenesses and roles. Visual system: animated comic-noir storyboard, stark black-and-white ink, hard contrast lines, screen-tone grain, rain-slick San Francisco night, selective purple/cyan neon only on background signs, screens, props, and wet reflections; characters remain grayscale except Vanessa may keep a restrained dark-red hair accent; no gold hands, no glowing skin, no readable text, no captions, no logos, no speech bubbles, no watermarks. Composition must feel like the first frame of a video shot, with clear staging for later Remotion parallax, not a poster. Use varied camera angles and poses; avoid repeating Alev front-facing or looking-right poses. Do not render the words \"A San Francisco noir.\" or any other readable text inside the image.",
+              "source": "generate"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "created_at": "2026-05-12T01:35:57.380179+00:00",
+        "revision_reason": "One generated storyboard frame per exact VO concept.",
+        "concept_count": 41,
+        "image_model_planned": "gpt-image-2",
+        "image_quality_planned": "medium",
+        "image_size_planned": "2048x1152",
+        "render_runtime": "remotion",
+        "tts_provider_planned": "elevenlabs",
+        "music_provider_planned": "elevenlabs",
+        "character_sheet_image": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/assets/images/characters/rave_queen_ensemble_character_sheet_v1.png",
+        "reference_contact_sheet": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/character-reference/character_reference_contact_sheet_current.png"
+      }
+    },
+    "character_design": {
+      "version": "1.0",
+      "style": {
+        "visual_style": "animated comic-noir: stark black-and-white ink, hard shadow blocks, selective neon on backgrounds and props",
+        "palette": [
+          "black",
+          "white",
+          "charcoal",
+          "rain gray",
+          "selective electric purple",
+          "selective cyan",
+          "restrained dark red for Vanessa hair only"
+        ],
+        "line_style": "bold graphic contour lines with screen-tone shading and rain-slick highlights",
+        "texture": "wet pavement, smoky club haze, paper grain, scratched noir contrast"
+      },
+      "characters": [
+        {
+          "id": "alev",
+          "display_name": "Alev",
+          "role": "main character; refugee artist and analyst who becomes the only person able to read the con pattern",
+          "body_type": "slim, glamorous, guarded physicality; long blonde hair reads as pale grayscale highlights in noir lighting",
+          "style": "black leather, rain-lit club noir, face often half-shadowed but alert",
+          "silhouette_notes": "sharp shoulders, long hair, compact but electric stance; avoid repeating front-facing glamour poses",
+          "required_emotions": [
+            "guarded",
+            "alive on the dance floor",
+            "betrayed",
+            "calculating",
+            "defiant"
+          ],
+          "required_actions": [
+            "packs after Noy/Zara fallout",
+            "receives Turkish coffee from Shay",
+            "dances through club crowd",
+            "connects evidence on a wall",
+            "steals Scott's USB key",
+            "confronts Sarah"
+          ],
+          "required_views": [
+            "front",
+            "three-quarter",
+            "profile",
+            "over-shoulder",
+            "hand insert"
+          ],
+          "props": [
+            "Turkish coffee cup",
+            "phone",
+            "USB key",
+            "black jacket"
+          ],
+          "constraints": [
+            "keep characters grayscale; neon belongs to signs, screens, rain reflections, and props"
+          ]
+        },
+        {
+          "id": "scott",
+          "display_name": "Scott",
+          "role": "charming con architect using Dreamer to harvest Alev's tech circle",
+          "body_type": "lean, polished, predatory calm",
+          "style": "tailored dark clothes, expensive watch, tech-VIP presence",
+          "silhouette_notes": "relaxed posture that always looks rehearsed; eyes aimed past people toward leverage",
+          "required_emotions": [
+            "charming",
+            "calculating",
+            "irritated",
+            "cornered",
+            "panicked"
+          ],
+          "required_actions": [
+            "locks eyes with Sarah",
+            "pitches Dreamer",
+            "studies target board reflections",
+            "argues with Sarah",
+            "searches for missing USB"
+          ],
+          "required_views": [
+            "seated VIP",
+            "over-shoulder pitch",
+            "close-up panic"
+          ],
+          "props": [
+            "laptop",
+            "phone",
+            "USB necklace",
+            "whiskey glass"
+          ],
+          "constraints": [
+            "no colored skin, no gold hands, no heroic framing once scam is revealed"
+          ]
+        },
+        {
+          "id": "sarah",
+          "display_name": "Sarah / Sera",
+          "role": "glamorous introducer, Shay's ex, Vanessa's fiancee, and Scott's secret co-conspirator",
+          "body_type": "confident, elegant, body-forward glamour with a dangerous stillness",
+          "style": "sleek black dress, club/VIP access energy, eyes that know more than she says",
+          "silhouette_notes": "upright, composed, almost statuesque; her stillness should feel tactical",
+          "required_emotions": [
+            "seductive confidence",
+            "secretive",
+            "cornered",
+            "defensive",
+            "ashamed"
+          ],
+          "required_actions": [
+            "introduces Alev to Scott",
+            "signals Scott across VIP",
+            "holds Vanessa's hand while hiding phone",
+            "argues with Scott",
+            "faces Alev's accusation"
+          ],
+          "required_views": [
+            "front",
+            "side glance",
+            "mirror reflection",
+            "confrontation profile"
+          ],
+          "props": [
+            "phone",
+            "wine glass",
+            "engagement/wedding paperwork nearby"
+          ],
+          "constraints": [
+            "use Sarah in narration; Sera remains the source-reference filename/name"
+          ]
+        },
+        {
+          "id": "vanessa",
+          "display_name": "Vanessa",
+          "role": "Sarah's red-haired girlfriend/fiancee whose citizenship marriage plan and love are both betrayed",
+          "body_type": "elegant, watchful, wounded but not passive",
+          "style": "noir black dress with restrained red hair accent as identity marker",
+          "silhouette_notes": "soft posture that turns angular when she senses betrayal",
+          "required_emotions": [
+            "adoring",
+            "uneasy",
+            "realizing",
+            "furious",
+            "heartbroken"
+          ],
+          "required_actions": [
+            "holds Sarah's hand at the group table",
+            "reviews marriage/citizenship papers",
+            "sees Sarah's hidden Scott message",
+            "confronts Sarah"
+          ],
+          "required_views": [
+            "three-quarter",
+            "close-up with red hair accent",
+            "profile confrontation"
+          ],
+          "props": [
+            "wine glass",
+            "ring box or paperwork",
+            "phone glow"
+          ],
+          "constraints": [
+            "only character permitted a subtle red hair accent; avoid neon hair glow"
+          ]
+        },
+        {
+          "id": "shay",
+          "display_name": "Shay",
+          "role": "Alev's cousin/protective programmer and Sarah's ex; sees risk but cannot stop the circle alone",
+          "body_type": "thin, tense, restless coder physicality",
+          "style": "hoodie, glasses, rumpled black layers",
+          "silhouette_notes": "hunched shoulders, worried eyes, body always turning toward danger",
+          "required_emotions": [
+            "protective",
+            "skeptical",
+            "hurt",
+            "anxious",
+            "loyal"
+          ],
+          "required_actions": [
+            "serves coffee",
+            "questions Dreamer",
+            "watches Sarah and Scott",
+            "backs Alev in confrontation"
+          ],
+          "required_views": [
+            "doorway",
+            "over laptop",
+            "wide group table"
+          ],
+          "props": [
+            "coffee cezve",
+            "laptop",
+            "champagne bottle",
+            "phone"
+          ],
+          "constraints": [
+            "make him active in suspicion beats, not just background support"
+          ]
+        },
+        {
+          "id": "burak",
+          "display_name": "Burak",
+          "role": "wealthy Turkish-American FinTech target with family-money pressure and a need to prove himself",
+          "body_type": "broad, heavy-set, expensive casual power",
+          "style": "black jacket, jewelry, rain-slick status markers",
+          "silhouette_notes": "leans forward when tempted, wide stance, appetite for opportunity",
+          "required_emotions": [
+            "eager",
+            "proud",
+            "pressured",
+            "embarrassed",
+            "angry"
+          ],
+          "required_actions": [
+            "leans into Dreamer demo",
+            "initiates investment transfer",
+            "realizes money is gone"
+          ],
+          "required_views": [
+            "medium table",
+            "phone insert",
+            "rain street"
+          ],
+          "props": [
+            "phone",
+            "banking app glow",
+            "chain",
+            "drink"
+          ],
+          "constraints": [
+            "show he is a mark because of status and ambition, not because Alev has money"
+          ]
+        },
+        {
+          "id": "levent",
+          "display_name": "Levent",
+          "role": "tech director with credibility and access; skeptical but almost pulled in",
+          "body_type": "lean, composed, well-dressed tech executive",
+          "style": "dark blazer, sharp hair, controlled posture",
+          "silhouette_notes": "hands in pockets, head angled in analysis; skepticism should read immediately",
+          "required_emotions": [
+            "skeptical",
+            "curious",
+            "tempted",
+            "alarmed",
+            "controlled anger"
+          ],
+          "required_actions": [
+            "interrogates Dreamer pitch",
+            "almost invests more",
+            "watches Scott's story crack"
+          ],
+          "required_views": [
+            "standing three-quarter",
+            "bar table profile",
+            "evidence wall reflection"
+          ],
+          "props": [
+            "phone",
+            "Mogul-style badge/lanyard without readable logo",
+            "drink"
+          ],
+          "constraints": [
+            "do not over-color his hair in final storyboard; keep any warm accent minimal"
+          ]
+        },
+        {
+          "id": "zara",
+          "display_name": "Zara",
+          "role": "Noy's severe matriarch and Alev's opening wound from domestic exile",
+          "body_type": "older, upright, commanding",
+          "style": "black formal clothing, cigarette, high-contrast household noir",
+          "silhouette_notes": "still, judgmental, queenlike in a domestic way",
+          "required_emotions": [
+            "judgmental",
+            "cold",
+            "smug",
+            "shocked"
+          ],
+          "required_actions": [
+            "watches Alev pack",
+            "judges from chair",
+            "reacts to shattered coffee cup"
+          ],
+          "required_views": [
+            "seated",
+            "three-quarter",
+            "flashback panel"
+          ],
+          "props": [
+            "cigarette",
+            "coffee cup",
+            "armchair"
+          ],
+          "constraints": [
+            "use as opening pressure/memory, not as the central scam antagonist"
+          ]
+        },
+        {
+          "id": "noy",
+          "display_name": "Noy",
+          "role": "Alev's wounded ex whose apartment fallout launches her back into Shay's world",
+          "body_type": "slim, worn, closed-off",
+          "style": "black t-shirt, apartment shadows, fragile masculinity",
+          "silhouette_notes": "slumped shoulders, arms crossed, caught between Alev and Zara",
+          "required_emotions": [
+            "ashamed",
+            "passive",
+            "hurt",
+            "defensive"
+          ],
+          "required_actions": [
+            "stands in doorway during packing",
+            "fails to defend Alev",
+            "becomes a memory fragment"
+          ],
+          "required_views": [
+            "doorway silhouette",
+            "profile",
+            "flashback close-up"
+          ],
+          "props": [
+            "broom",
+            "broken cup",
+            "kitchen light"
+          ],
+          "constraints": [
+            "keep him as emotional backstory; avoid crowding the con plot"
+          ]
+        },
+        {
+          "id": "mrgold",
+          "display_name": "Mr. Gold",
+          "role": "underworld fixer and club-shadow presence who makes Scott's con feel physically dangerous",
+          "body_type": "large, bald, composed menace",
+          "style": "dark suit, sunglasses, nightclub booth, heavy jewelry in grayscale",
+          "silhouette_notes": "immovable seated mass; the room bends around him",
+          "required_emotions": [
+            "unreadable",
+            "amused",
+            "threatening",
+            "controlled"
+          ],
+          "required_actions": [
+            "watches Scott from VIP",
+            "occupies club booth with silent leverage",
+            "appears as danger closes in"
+          ],
+          "required_views": [
+            "seated booth",
+            "close-up with glass",
+            "background watcher"
+          ],
+          "props": [
+            "glass",
+            "booth table",
+            "club neon behind him"
+          ],
+          "constraints": [
+            "do not make him supernatural; no gold hands; purple/gold signage may be in background only"
+          ]
+        }
+      ],
+      "metadata": {
+        "created_at": "2026-05-12T01:25:03.103848+00:00",
+        "source_reference_contact_sheet": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/character-reference/character_reference_contact_sheet_current.png",
+        "generated_character_sheet": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/assets/images/characters/rave_queen_ensemble_character_sheet_v1.png",
+        "source_script": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/Rave Queen v4.pdf",
+        "note": "Sarah is the user-facing name; SERA remains the reference filename/source-script spelling."
+      }
+    }
+  },
+  "style_playbook": "comic-book-monochrome-neon-noir-no-gold",
+  "metadata": {
+    "artifact_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_scene_plan_v2.json",
+    "review_packet_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/rave-queen-trailer/artifacts/rave_queen_exact_vo_storyboard_review_packet_v2.md",
+    "revision": "exact_vo_per_concept_v2"
+  }
+}

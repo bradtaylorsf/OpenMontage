@@ -1,0 +1,230 @@
+{
+  "version": "1.0",
+  "project_id": "last-rev-acord-form-processing",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Pipeline for the ACORD workflow demo",
+      "options_considered": [
+        {
+          "option_id": "animated-explainer",
+          "label": "animated-explainer",
+          "score": 0.96,
+          "reason": "Locked by the Last Rev workflow-demo shortcut and fits a fully generated motion-graphics explainer."
+        },
+        {
+          "option_id": "screen-demo",
+          "label": "screen-demo",
+          "score": 0.35,
+          "reason": "Useful for real app walkthroughs, but the source is a migration script and approved preset rather than a UI recording.",
+          "rejected_because": "Wrong pipeline shape for this brief."
+        },
+        {
+          "option_id": "hybrid",
+          "label": "hybrid",
+          "score": 0.28,
+          "reason": "No source footage was supplied or needed.",
+          "rejected_because": "The Last Rev preset is generated motion graphics."
+        }
+      ],
+      "selected": "animated-explainer",
+      "reason": "The AGENT_GUIDE Last Rev shortcut explicitly routes migration-script workflow demos to animated-explainer.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.96
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Creative concept",
+      "options_considered": [
+        {
+          "option_id": "concept-a",
+          "label": "ACORD forms in minutes, not 24 hours",
+          "score": 0.94,
+          "reason": "Best balances the source's speed contrast, workflow specificity, auditability, and exception routing."
+        },
+        {
+          "option_id": "concept-b",
+          "label": "The exception queue stays human",
+          "score": 0.78,
+          "reason": "Strong for trust objections but less immediate as a master workflow demo.",
+          "rejected_because": "Secondary angle."
+        },
+        {
+          "option_id": "concept-c",
+          "label": "The per-form ROI model",
+          "score": 0.7,
+          "reason": "Strong for finance buyers but narrower than the approved preset story.",
+          "rejected_because": "Too cost-led for the main Last Rev workflow treatment."
+        }
+      ],
+      "selected": "concept-a",
+      "reason": "Concept A is locked by the approved Last Rev workflow-demo preset and is the strongest fit for this migration script.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.95,
+          "reason": "Best fit for the approved Last Rev HTML/CSS/GSAP ambient-motion template, kinetic typography, and responsive three-ratio layouts."
+        },
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.72,
+          "reason": "Available and strong for React scene components, stat cards, charts, and caption burn.",
+          "rejected_because": "Would require recreating the approved HyperFrames template instead of adapting it."
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.25,
+          "reason": "Available for final muxing and encoding.",
+          "rejected_because": "FFmpeg alone cannot deliver the required ambient motion, responsive layouts, or GSAP scene animation."
+        }
+      ],
+      "selected": "hyperframes",
+      "reason": "The approved Last Rev preset depends on HyperFrames for the ambient-motion HTML/CSS/GSAP treatment, and hyperframes doctor passed.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.93
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "playbook_selection",
+      "subject": "Visual playbook",
+      "options_considered": [
+        {
+          "option_id": "last-rev-workflow",
+          "label": "Last Rev Workflow",
+          "score": 0.96,
+          "reason": "Locked by the preset and contains the exact brand, motion, caption, and quality rules."
+        },
+        {
+          "option_id": "flat-motion-graphics",
+          "label": "Flat Motion Graphics",
+          "score": 0.62,
+          "reason": "Compatible base style but not specific enough for Last Rev's approved brand treatment.",
+          "rejected_because": "Superseded by the custom Last Rev workflow playbook."
+        },
+        {
+          "option_id": "clean-professional",
+          "label": "Clean Professional",
+          "score": 0.48,
+          "reason": "Readable corporate style, but less distinctive and less motion-led.",
+          "rejected_because": "Does not preserve the approved workflow-demo look."
+        }
+      ],
+      "selected": "last-rev-workflow",
+      "reason": "The Last Rev workflow playbook is the approved visual system for this series.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narration voice",
+      "options_considered": [
+        {
+          "option_id": "elevenlabs-river",
+          "label": "ElevenLabs River",
+          "score": 0.95,
+          "reason": "Locked by the approved preset and configured on this machine."
+        },
+        {
+          "option_id": "openai-tts",
+          "label": "OpenAI TTS",
+          "score": 0.7,
+          "reason": "Configured fallback with good quality.",
+          "rejected_because": "Voice change would break the approved series continuity unless explicitly approved."
+        },
+        {
+          "option_id": "google-tts",
+          "label": "Google TTS",
+          "score": 0.6,
+          "reason": "Configured fallback.",
+          "rejected_because": "Less aligned with the locked calm-authority read."
+        }
+      ],
+      "selected": "elevenlabs-river",
+      "reason": "River is part of the locked Last Rev workflow-demo audio package.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.93
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Background music",
+      "options_considered": [
+        {
+          "option_id": "elevenlabs-ambient-pulse",
+          "label": "ElevenLabs Ambient Pulse",
+          "score": 0.91,
+          "reason": "Locked by the preset and configured through the music_gen provider."
+        },
+        {
+          "option_id": "user-library",
+          "label": "music_library track",
+          "score": 0.1,
+          "reason": "The music_library folder contains no usable tracks.",
+          "rejected_because": "No track available."
+        },
+        {
+          "option_id": "no-music",
+          "label": "No music",
+          "score": 0.35,
+          "reason": "Would reduce cost and avoid generation.",
+          "rejected_because": "Drops a locked part of the approved preset."
+        }
+      ],
+      "selected": "elevenlabs-ambient-pulse",
+      "reason": "Ambient Pulse is the approved Last Rev music bed and supports the calm B2B motion style.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.89
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "proposal",
+      "category": "motion_commitment",
+      "subject": "Motion requirement",
+      "options_considered": [
+        {
+          "option_id": "motion-led",
+          "label": "Motion-led workflow demo",
+          "score": 0.94,
+          "reason": "Required by the Last Rev preset: ambient motion in every scene and foreground GSAP animation."
+        },
+        {
+          "option_id": "still-led",
+          "label": "Still-led animatic",
+          "score": 0.22,
+          "reason": "Could be cheaper but would not match the approved treatment.",
+          "rejected_because": "Still-image fallback is not approved for this preset."
+        }
+      ],
+      "selected": "motion-led",
+      "reason": "The deliverable depends on continuous ambient motion, responsive scene animation, and burned-in captions.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.92
+    }
+  ]
+}

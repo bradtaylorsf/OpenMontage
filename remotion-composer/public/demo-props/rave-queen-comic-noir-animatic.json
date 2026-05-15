@@ -1,0 +1,338 @@
+{
+  "finalPaddingSeconds": 0,
+  "cuts": [
+    {
+      "id": "rq-sb-01",
+      "source": "rave-queen-trailer/storyboard-comic-noir/01_rq-sb-01.png",
+      "in_seconds": 0,
+      "out_seconds": 7,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/01_rq-sb-01.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.16,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-02",
+      "source": "rave-queen-trailer/storyboard-comic-noir/02_rq-sb-02.png",
+      "in_seconds": 7,
+      "out_seconds": 14,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/02_rq-sb-02.png"
+      ],
+      "animation": "static",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.16,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-03",
+      "source": "rave-queen-trailer/storyboard-comic-noir/03_rq-sb-03.png",
+      "in_seconds": 14,
+      "out_seconds": 22,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/03_rq-sb-03.png"
+      ],
+      "animation": "pan-right",
+      "particles": "light-rays",
+      "particleColor": "#FF2DBE",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.10)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-04",
+      "source": "rave-queen-trailer/storyboard-comic-noir/04_rq-sb-04.png",
+      "in_seconds": 22,
+      "out_seconds": 30,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/04_rq-sb-04.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "light-rays",
+      "particleColor": "#00D8FF",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.10)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-05",
+      "source": "rave-queen-trailer/storyboard-comic-noir/05_rq-sb-05.png",
+      "in_seconds": 30,
+      "out_seconds": 40,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/05_rq-sb-05.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "sparkles",
+      "particleColor": "#FF2DBE",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-06",
+      "source": "rave-queen-trailer/storyboard-comic-noir/06_rq-sb-06.png",
+      "in_seconds": 40,
+      "out_seconds": 48,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/06_rq-sb-06.png"
+      ],
+      "animation": "pan-left",
+      "particles": "light-rays",
+      "particleColor": "#00D8FF",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-07",
+      "source": "rave-queen-trailer/storyboard-comic-noir/07_rq-sb-07.png",
+      "in_seconds": 48,
+      "out_seconds": 56,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/07_rq-sb-07.png"
+      ],
+      "animation": "static",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.16,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-08",
+      "source": "rave-queen-trailer/storyboard-comic-noir/08_rq-sb-08.png",
+      "in_seconds": 56,
+      "out_seconds": 65,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/08_rq-sb-08.png"
+      ],
+      "animation": "parallax",
+      "particles": "sparkles",
+      "particleColor": "#00D8FF",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.10)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-09",
+      "source": "rave-queen-trailer/storyboard-comic-noir/09_rq-sb-09.png",
+      "in_seconds": 65,
+      "out_seconds": 72,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/09_rq-sb-09.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-10",
+      "source": "rave-queen-trailer/storyboard-comic-noir/10_rq-sb-10.png",
+      "in_seconds": 72,
+      "out_seconds": 79,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/10_rq-sb-10.png"
+      ],
+      "animation": "static",
+      "particles": "mist",
+      "particleColor": "#00D8FF",
+      "particleCount": 10,
+      "particleIntensity": 0.16,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-11",
+      "source": "rave-queen-trailer/storyboard-comic-noir/11_rq-sb-11.png",
+      "in_seconds": 79,
+      "out_seconds": 84,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/11_rq-sb-11.png"
+      ],
+      "animation": "zoom-out",
+      "particles": "mist",
+      "particleColor": "#FF2DBE",
+      "particleCount": 10,
+      "particleIntensity": 0.16,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-12",
+      "source": "rave-queen-trailer/storyboard-comic-noir/12_rq-sb-12.png",
+      "in_seconds": 84,
+      "out_seconds": 90,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/12_rq-sb-12.png"
+      ],
+      "animation": "zoom-in",
+      "particles": "sparkles",
+      "particleColor": "#00D8FF",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-13",
+      "source": "rave-queen-trailer/storyboard-comic-noir/13_rq-sb-13.png",
+      "in_seconds": 90,
+      "out_seconds": 97,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/13_rq-sb-13.png"
+      ],
+      "animation": "parallax",
+      "particles": "sparkles",
+      "particleColor": "#FF2DBE",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(0,216,255,0.06)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-sb-14",
+      "source": "rave-queen-trailer/storyboard-comic-noir/14_rq-sb-14.png",
+      "in_seconds": 97,
+      "out_seconds": 105,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/14_rq-sb-14.png"
+      ],
+      "animation": "parallax",
+      "particles": "light-rays",
+      "particleColor": "#00D8FF",
+      "particleCount": 18,
+      "particleIntensity": 0.24,
+      "backgroundColor": "#000000",
+      "vignette": true,
+      "lightingFrom": "rgba(255,45,190,0.10)",
+      "lightingTo": "transparent"
+    },
+    {
+      "id": "rq-title-card",
+      "source": "rave-queen-trailer/storyboard-comic-noir/15_title_card_rave_queen.png",
+      "in_seconds": 102,
+      "out_seconds": 105,
+      "type": "anime_scene",
+      "images": [
+        "rave-queen-trailer/storyboard-comic-noir/15_title_card_rave_queen.png"
+      ],
+      "animation": "static",
+      "particles": "sparkles",
+      "particleColor": "#00D8FF",
+      "particleCount": 8,
+      "particleIntensity": 0.14,
+      "backgroundColor": "#000000",
+      "vignette": false
+    }
+  ],
+  "overlays": [],
+  "captions": [],
+  "audio": {
+    "narration": {
+      "src": "rave-queen-trailer/audio/rave_queen_comic_noir_vo_deep_trailer_forward_plus4db_105s.mp3",
+      "volume": 1.0
+    },
+    "music": {
+      "src": "rave-queen-trailer/music/rave_queen_comic_noir_elevenlabs_music_deep_trailer_105s.mp3",
+      "volume": 0.09,
+      "fadeInSeconds": 1.5,
+      "fadeOutSeconds": 4.0,
+      "offsetSeconds": 0,
+      "loop": false
+    }
+  },
+  "theme": "flat-motion-graphics",
+  "playbook": "comic-book-monochrome-neon-noir-no-gold",
+  "themeConfig": {
+    "primaryColor": "#00D8FF",
+    "accentColor": "#FF2DBE",
+    "backgroundColor": "#000000",
+    "surfaceColor": "#050505",
+    "textColor": "#F4F4F4",
+    "mutedTextColor": "#9B9B9B",
+    "headingFont": "Space Grotesk",
+    "bodyFont": "Space Grotesk",
+    "monoFont": "JetBrains Mono",
+    "chartColors": [
+      "#F4F4F4",
+      "#00D8FF",
+      "#FF2DBE",
+      "#303030"
+    ],
+    "springConfig": {
+      "damping": 18,
+      "stiffness": 90,
+      "mass": 1
+    },
+    "transitionDuration": 0.35,
+    "captionHighlightColor": "#00D8FF",
+    "captionBackgroundColor": "rgba(0,0,0,0.76)"
+  },
+  "metadata": {
+    "project_id": "rave-queen-trailer",
+    "render_runtime": "remotion",
+    "target_duration_seconds": 105,
+    "audio_revision": "vo-forward-plus4db-music-0.09",
+    "audio_mix_notes": "VO bed boosted +4 dB from the approved ElevenLabs narration; music bed reduced from 0.18 to 0.09 for narration clarity."
+  }
+}

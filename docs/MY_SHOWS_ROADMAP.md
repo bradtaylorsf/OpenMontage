@@ -34,8 +34,8 @@ projects/
   music-videos/
     rag-shelf-sprint/             ← move existing project here
     [next-song]/
-  daily-news/
-    YYYY-MM-DD/                   ← one folder per episode, dated
+  news-songs/
+    YYYY-MM-DD/                   ← one folder per music-led news episode
   ww2-diaries/
     [character-slug]-[episode]/
   documentaries/
@@ -43,6 +43,7 @@ projects/
 
 styles/                           ← reusable visual playbooks
   playful-hip-hop-explainer.yaml  ← extracted from RAG project (TBD)
+  ps2-dystopian-news-rap.yaml     ← default for music-led news songs
   news-broadcast.yaml             ← TBD
   wartime-diary.yaml              ← TBD
   observational-doc.yaml          ← TBD
@@ -84,6 +85,9 @@ underlying mechanics (karaoke captions, beat-drop tags, character anchor).
 **Validated patterns from RAG Shelf Sprint:**
 - Whisper-transcribe full song first, derive section boundaries from music gaps
 - Word-level caption timing snaps to whisper word timestamps
+- Concept beats drive visual scenes; one sentence can become multiple fast cuts
+- No scene should exceed 5 seconds; split longer holds into multiple angles
+- Instrumental/no-vocal gaps get b-roll style visuals around the main concept
 - Per-section accent color (RAG=yellow, Agent=red, Graph=cyan)
 - Beat-drop tags between sections (renamed from VERSE 1/2/3 to actual concept names)
 - Sample-first workflow: 18-sec preview before committing to full build
@@ -101,33 +105,61 @@ underlying mechanics (karaoke captions, beat-drop tags, character anchor).
 
 ---
 
-## Show Type 2 — Daily News (recurring)
+## Show Type 2 — News Songs (music-led, PS2 political rap)
 
-**Concept:** Daily automated run that fetches top headlines + screenshots the
-source pages, then composes them into a fast-paced news montage with TTS
-narration.
+**Concept:** Brad makes a different generated song for each news episode,
+drops the `.mp3`, lyrics, and `sources.yaml` into
+`music_library/news-song-YYYY-MM-DD/`, then the agent builds a music video that
+uses the song as the spine. Real publisher screenshots appear as evidence
+beats; generated PS2-era visuals carry the mood, metaphors, and chorus energy.
 
-**Pipeline:** **Doesn't exist yet — needs new `daily-news` pipeline.**
+**Pipeline:** `news-song` (exists, beta). It is basically `music-video` plus a
+`capture` stage for real source screenshots. It is no longer intended as a
+TTS newsreader or daily broadcast format.
 
-Proposed stages:
-- `fetch` — pull top N headlines via web search; cache JSON of headline + URL + summary
-- `capture` — visit each URL via Playwright, screenshot above-the-fold
-- `script` — TTS-friendly narration script per story (5-10 sec each)
-- `scene_plan` — sequence of headline cards + screenshot cuts + narration timing
-- `assets` — TTS narration for each story; lower-third headline graphics
-- `compose` — render full episode, output to `projects/daily-news/YYYY-MM-DD/renders/`
+**Default style playbook:** `styles/ps2-dystopian-news-rap.yaml`
 
-**New tools needed:**
-- `headline_fetcher` — pulls top stories from configurable sources (NYT API, AP, RSS)
-- `web_page_screenshot` — Playwright wrapper that takes 1080×1920 above-the-fold screenshots
+**Style language:**
+- PS2-era video game cinematic
+- Low-poly 3D characters and city environments
+- Early 2000s rendering limitations, compressed textures, visible polygon edges
+- Dramatic urban lighting, foggy streets, neon/CRT reflections
+- Gritty political rap mood, surveillance camera energy, VHS/CRT artifacts
+- Recognizable silhouettes and cinematic camera moves over detailed facial realism
 
-**Style playbook:** `styles/news-broadcast.yaml` — clean palette, ticker-tape
-lower-third with source attribution, fast cuts (2-3 sec per story), tight motion.
+**No-caption default:** The first version should be rendered without karaoke
+lyric captions. Whisper still runs because word timestamps are useful for cuts,
+beat drops, and source flyout timing, but the lyrics should not appear on
+screen unless Brad explicitly asks for a caption test.
 
-**Schedule:** Use the `/schedule` skill (already in the toolkit) to fire daily
-at a fixed time. The episode is named by date so it's deterministic.
+**News evidence treatment:** Replace the old lower-third/caption stack with
+animated source flyout cards:
+- Publisher
+- Headline
+- Date
+- Optional one-line evidence note
 
-**Effort to build:** ~3-4 hours one-time.
+The flyout card should appear on real news screenshots only, enter after the
+screenshot is visible, and leave before the cut. It should feel like a PS2 HUD /
+CRT news overlay, not a clean cable-news lower third.
+
+**Validated / desired patterns:**
+- Whisper-transcribe the full song first; derive section boundaries from music gaps
+- Use audio energy and word timestamps for cuts, not for visible captions by default
+- Concept beats drive generated visuals; one sentence can split into multiple PS2 clips
+- No visual scene longer than 5 seconds
+- Instrumental/no-vocal gaps use fast-cut PS2 b-roll from different angles on the main concept
+- Interweave generated PS2 lyric/metaphor scenes with real news screenshots
+- Keep news screenshots real; never generate fake article pages or fake news anchors
+- Use sample-first: 15-20 sec no-caption PS2 sample before committing to full episode
+
+**Cost per episode (estimated):**
+- Imagen images (~15-25): $0.60-1.00
+- 5-10 hero scenes via Kling/Higgsfield: $1.50-3.00
+- Source screenshots: $0 local Playwright
+- Whisper transcription: $0 local
+- Render: $0 local HyperFrames
+- **Total: ~$2-5 per episode**
 
 ---
 
@@ -206,10 +238,16 @@ Do these in order. Each unlocks the next.
 6. **Build one test diary entry** end-to-end via `cinematic` pipeline + ElevenLabs.
    ~$1 + 30 min. Validates the pattern.
 
-### Tier 3 — Third Show ✅ PIPELINE BUILT (2026-05-08, minimal-tools variant)
-7. ✅ **Built `daily-news` pipeline** at `pipeline_defs/daily-news.yaml` + 9 director skills under `skills/pipelines/daily-news/`. Uses existing tools (`web_search` for headlines, `playwright_recording` in screenshot mode for source pages, `tts_selector` for narration). Custom `headline_fetcher` / `web_page_screenshot` tools deferred until existing tools prove inadequate.
-8. ✅ **Built `news-broadcast` playbook** at `styles/news-broadcast.yaml` (schema-valid)
-9. ⏸ **Schedule daily run** via `/schedule` skill — wait until first manual episode validates the pipeline end-to-end
+### Tier 3 — News Songs ✅ UPDATED DIRECTION (2026-05-10)
+7. ✅ **Built `news-song` pipeline** at `pipeline_defs/news-song.yaml` + director skills under `skills/pipelines/news-song/`.
+8. ✅ **Added `ps2-dystopian-news-rap` playbook** at `styles/ps2-dystopian-news-rap.yaml`.
+9. ✅ **Changed default news-song treatment** to no lyric captions + PS2 source flyout cards.
+10. ⏭ **Next validation:** render a 15-20 sec no-caption PS2 sample from an existing news-song episode.
+
+### Parked — Daily TTS News
+The `daily-news` pipeline and `news-broadcast` playbook exist, but they are no
+longer the active Show Type 2 direction. Keep them as a future automation track
+only if Brad later wants a non-music newsreader format.
 
 ### Tier 4 — Fourth Show (~1 hour)
 10. **Build a doc playbook** for the first documentary topic. 30 min.
@@ -235,8 +273,8 @@ Do these in order. Each unlocks the next.
   URLs). For production, swap to a more durable host (S3/R2) when scaling beyond
   ~50 uploads/day.
 - **Whisper transcription works on music** with `medium.en` model. Word-level
-  timestamps drive caption timing accurately. For non-English vocals, use
-  `medium` (no `.en` suffix) and pass `--language`.
+  timestamps drive cuts, beat accents, flyouts, and optional captions. For
+  non-English vocals, use `medium` (no `.en` suffix) and pass `--language`.
 - **Sample-first is the validated workflow.** For any production >$0.50 or >15
   min, build a 10-20 sec sample end-to-end first. Caught two real quality issues
   on the RAG build that would have multiplied across 40 images.
@@ -245,8 +283,8 @@ Do these in order. Each unlocks the next.
 
 ## Open Questions for Future Sessions
 
-- Should `daily-news` use the agent to script narration, or pull verbatim from
-  source articles? (Affects writing tone + IP/attribution.)
+- Does the no-caption PS2 source-flyout version feel cleaner than karaoke
+  captions for news songs? Validate with one 15-20 sec sample before deciding.
 - For WWII diaries, do we want one ElevenLabs voice per character or use voice
   cloning from a single reference clip per character?
 - For documentaries, when do we use `documentary-montage` (retrieval-first) vs
