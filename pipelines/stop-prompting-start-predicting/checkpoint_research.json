@@ -1,0 +1,268 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-05-15T21:58:25.847199+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "Stop prompting. Start predicting: teaching AI as workflows for AnswerAI",
+      "research_date": "2026-05-15",
+      "research_summary": "The strongest angle is not that prompts are obsolete; it is that prompts are only the visible front door. Current agent guidance from OpenAI and Anthropic frames useful AI systems as workflows with tools, state, checks, and orchestration. That maps directly to Brad's creator position: teach people the pattern shift from asking AI for one answer to designing systems that can take the next useful step.",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "Agents SDK",
+            "url": "https://developers.openai.com/api/docs/guides/agents",
+            "source": "official docs",
+            "angle": "Defines agents as applications that plan, call tools, collaborate, and keep state.",
+            "what_it_covers": "Technical framing for agents and SDK paths.",
+            "what_it_misses": "A creator-friendly 30-second metaphor for non-specialist learners.",
+            "engagement_signal": "Official current developer documentation"
+          },
+          {
+            "title": "Agent Builder",
+            "url": "https://developers.openai.com/api/docs/guides/agent-builder",
+            "source": "official docs",
+            "angle": "Agents become useful when assembled as workflows with tools and control-flow logic.",
+            "what_it_covers": "Visual workflow composition and deployment.",
+            "what_it_misses": "A concise teaching hook around prediction as a habit.",
+            "engagement_signal": "Official current developer documentation"
+          },
+          {
+            "title": "Building effective agents",
+            "url": "https://www.anthropic.com/engineering/building-effective-agents",
+            "source": "engineering blog",
+            "angle": "Start simple, then compose patterns like chaining, routing, parallelization, and evaluator-optimizer.",
+            "what_it_covers": "Practical workflow patterns for agentic systems.",
+            "what_it_misses": "Brandable language for creators teaching AI quickly.",
+            "engagement_signal": "Widely referenced agent pattern guide"
+          }
+        ],
+        "saturated_angles": [
+          "AI as magic answer machine",
+          "Generic prompt engineering tips",
+          "Overbroad autonomous-agent hype"
+        ],
+        "underserved_gaps": [
+          "A short, teachable distinction between prompt-first AI use and workflow-first AI design.",
+          "Founder/educator framing that makes agentic AI feel practical instead of mystical."
+        ]
+      },
+      "trending": {
+        "recent_developments": [
+          {
+            "headline": "Agent tooling and visual workflow builders are now first-class developer surfaces.",
+            "url": "https://developers.openai.com/api/docs/guides/agent-builder",
+            "date": "2026",
+            "relevance": "Supports positioning around workflows rather than isolated prompts."
+          },
+          {
+            "headline": "Enterprise reliability discussions increasingly focus on context and governance, not only model intelligence.",
+            "url": "https://www.techradar.com/pro/ai-agents-arent-lacking-intelligence-theyre-lacking-context",
+            "date": "2026-04-17",
+            "relevance": "Supports the video's emphasis on outcome, tools, and checks."
+          }
+        ],
+        "active_discussions": [
+          {
+            "platform": "reddit",
+            "topic_or_url": "https://www.reddit.com/r/ArtificialInteligence/comments/1rqmluu/are_ai_agents_actually_the_future_or_just_prompt/",
+            "sentiment": "Skepticism about agent hype, with recurring interest in orchestration, planning, tool use, memory, and goals.",
+            "key_quotes": []
+          },
+          {
+            "platform": "reddit",
+            "topic_or_url": "https://www.reddit.com/r/AI_Agents/comments/1snagk0/how_are_you_actually_using_ai_agents_in_real/",
+            "sentiment": "Practitioners ask where agents get context, how tools connect, and where reliability breaks.",
+            "key_quotes": []
+          }
+        ],
+        "timeliness_window": "evergreen with strong 2026 relevance"
+      },
+      "data_points": [
+        {
+          "claim": "OpenAI describes agents as applications that plan, call tools, collaborate across specialists, and keep enough state to complete multi-step work.",
+          "source_url": "https://developers.openai.com/api/docs/guides/agents",
+          "source_name": "OpenAI Agents SDK docs",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "script_anchor"
+        },
+        {
+          "claim": "OpenAI defines an agent workflow as a combination of agents, tools, and control-flow logic that encapsulates the steps and actions for a task.",
+          "source_url": "https://developers.openai.com/api/docs/guides/agent-builder",
+          "source_name": "OpenAI Agent Builder docs",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "diagram"
+        },
+        {
+          "claim": "Anthropic frames the augmented LLM as the building block of agentic systems, enhanced by retrieval, tools, and memory.",
+          "source_url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source_name": "Anthropic Engineering",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "script_anchor"
+        },
+        {
+          "claim": "Anthropic's prompt-chaining workflow decomposes tasks into steps and can add programmatic checks between steps.",
+          "source_url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source_name": "Anthropic Engineering",
+          "credibility": "primary_source",
+          "surprise_factor": "expected",
+          "usable_as": "visual_flow"
+        },
+        {
+          "claim": "Community discussions around AI agents often ask whether agents are more than prompt chains, pointing to planning, tool choice, memory, and environment interaction as the practical distinction.",
+          "source_url": "https://www.reddit.com/r/ArtificialInteligence/comments/1rqmluu/are_ai_agents_actually_the_future_or_just_prompt/",
+          "source_name": "Reddit AI discussion",
+          "credibility": "anecdotal",
+          "surprise_factor": "expected",
+          "usable_as": "audience_misconception"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "Are agents actually different from prompt chains?",
+          "Where should an agent get context from in a real workflow?",
+          "How do tools, RAG, manual prompts, and human approval fit together?",
+          "Where do agents break or feel unreliable in practice?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "Better AI use is mostly better prompt phrasing.",
+            "reality": "Production-grade usefulness increasingly depends on workflow design, tools, context, checks, and state.",
+            "source": "OpenAI Agent Builder and Anthropic workflow patterns"
+          },
+          {
+            "myth": "An agent means full autonomy.",
+            "reality": "Many useful systems are structured workflows with clear control points and human approval where needed.",
+            "source": "Anthropic Building Effective Agents"
+          }
+        ],
+        "knowledge_level": "AI-curious builders, educators, founders, and creators who know prompting but need a memorable bridge into workflow design.",
+        "pain_points": [
+          "Prompt tips feel disposable and hard to operationalize.",
+          "Agent hype feels vague without a workflow pattern.",
+          "Creators need short language that teaches AI without sounding corporate."
+        ]
+      },
+      "expert_voices": [
+        {
+          "name": "OpenAI developer documentation",
+          "title_or_affiliation": "OpenAI",
+          "position": "Frames agents around planning, tool use, collaboration, and state.",
+          "source_url": "https://developers.openai.com/api/docs/guides/agents",
+          "contrarian": false
+        },
+        {
+          "name": "Anthropic Engineering",
+          "title_or_affiliation": "Anthropic",
+          "position": "Recommends starting with simple composable patterns and understanding the underlying prompts and responses.",
+          "source_url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "contrarian": false
+        }
+      ],
+      "angles_discovered": [
+        {
+          "name": "Stop Prompting Start Predicting",
+          "hook": "Most people use AI like a search box. The real move is prediction.",
+          "type": "evergreen",
+          "why_now": "Agent docs and community conversations are shifting from prompts toward workflows, tools, and checks.",
+          "grounded_in": [
+            "OpenAI Agents SDK",
+            "OpenAI Agent Builder",
+            "Anthropic workflow patterns"
+          ]
+        },
+        {
+          "name": "The Agent Hype Filter",
+          "hook": "If it cannot use tools, remember context, or recover, it is probably just a prompt chain.",
+          "type": "contrarian",
+          "why_now": "Community discussions are skeptical of agent branding and ask what actually works in real workflows.",
+          "grounded_in": [
+            "Reddit agent skepticism",
+            "Anthropic simple-pattern guidance"
+          ]
+        },
+        {
+          "name": "Teach AI As A Habit",
+          "hook": "The skill is not asking better. It is building the next step into the system.",
+          "type": "narrative",
+          "why_now": "Fits Brad's creator role: short AI lessons that become repeatable creator/founder habits.",
+          "grounded_in": [
+            "User creative intake",
+            "OpenAI workflow definition"
+          ]
+        }
+      ],
+      "visual_references": [
+        {
+          "description": "OpenAI Agent Builder visual canvas",
+          "url": "https://developers.openai.com/api/docs/guides/agent-builder",
+          "what_works": "Node-and-edge workflow metaphors make abstract orchestration concrete."
+        },
+        {
+          "description": "Anthropic workflow diagrams",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "what_works": "Simple blocks and arrows communicate agent patterns quickly."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developers.openai.com/api/docs/guides/agents",
+          "title": "Agents SDK",
+          "used_for": "Agent definition and workflow framing",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/agent-builder",
+          "title": "Agent Builder",
+          "used_for": "Workflow definition and visual workflow framing",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "title": "Building effective agents",
+          "used_for": "Agentic workflow patterns",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1rqmluu/are_ai_agents_actually_the_future_or_just_prompt/",
+          "title": "Are AI agents actually the future, or just prompt chains with better marketing?",
+          "used_for": "Audience skepticism and common questions",
+          "reliability": "anecdotal"
+        },
+        {
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1snagk0/how_are_you_actually_using_ai_agents_in_real/",
+          "title": "How are you actually using AI agents in real workflows right now?",
+          "used_for": "Real-workflow audience questions",
+          "reliability": "anecdotal"
+        },
+        {
+          "url": "https://www.techradar.com/pro/ai-agents-arent-lacking-intelligence-theyre-lacking-context",
+          "title": "AI agents are not lacking intelligence, they are lacking context",
+          "used_for": "Current context-engineering relevance",
+          "reliability": "secondary"
+        }
+      ],
+      "metadata": {
+        "user_context": "User creates music videos, explainers, teaches AI, and is CEO of AnswerAI."
+      }
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "decision": "PASS",
+    "findings": []
+  },
+  "cost_snapshot": {
+    "spent_usd": 0
+  }
+}

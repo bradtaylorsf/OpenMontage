@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-05-15T22:03:55.243502+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/stop-prompting-start-predicting.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30.0,
+          "duration_seconds": 30.058667,
+          "file_size_bytes": 3183915,
+          "platform_target": "youtube_landscape"
+        }
+      ],
+      "warnings": [],
+      "verification_notes": [
+        "Post-render final_review passed.",
+        "Remotion render_runtime matched proposal and edit decisions.",
+        "Narration, music, and subtitles were present in final review."
+      ],
+      "render_grammar": "explainer-teacher",
+      "slideshow_risk_score": {
+        "average": 0.17,
+        "verdict": "strong"
+      },
+      "decision_log_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/pipelines/stop-prompting-start-predicting/decision_log.json",
+      "final_review_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/artifacts/final_review.json",
+      "metadata": {
+        "render_runtime": "remotion",
+        "tts_provider": "macos_say",
+        "tts_voice": "Samantha",
+        "music_provider": "pixabay_music",
+        "total_cost_usd": 0
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/stop-prompting-start-predicting.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 30.06,
+          "resolution": "1920x1080",
+          "fps": 30.0,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 3183915,
+          "issues": [],
+          "target_duration": 30,
+          "duration_drift_pct": 0.2
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 4,
+          "frame_paths": [
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/.final_review_frames/review_frame_0.png",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/.final_review_frames/review_frame_1.png",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/.final_review_frames/review_frame_2.png",
+            "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/.final_review_frames/review_frame_3.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": []
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": []
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "silent_downgrade_detected": false,
+          "runtime_swap_detected": false,
+          "issues": [],
+          "renderer_family_used": "explainer-teacher",
+          "render_runtime_used": "remotion",
+          "runtime_swap_check": "ok \u2014 proposal and edit agree (proposal_packet.production_plan.render_runtime)",
+          "motion_ratio_actual": 0.0
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "issues": [],
+          "coverage_ratio": 1.0
+        },
+        "transcript_comparison": {
+          "transcript_matches_script": true,
+          "word_accuracy": 0.924,
+          "script_word_count": 66,
+          "transcript_word_count": 64,
+          "spurious_punctuation_words": [],
+          "issues": []
+        }
+      },
+      "issues_found": [],
+      "recommended_action": "present_to_user"
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "status": "pass",
+    "issues_found": [],
+    "recommended_action": "present_to_user"
+  },
+  "cost_snapshot": {
+    "total_cost_usd": 0
+  },
+  "metadata": {
+    "render_runtime": "remotion",
+    "renderer_family": "explainer-teacher",
+    "output_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/renders/stop-prompting-start-predicting.mp4"
+  }
+}

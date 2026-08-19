@@ -1,0 +1,567 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-05-15T21:58:25.991416+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "renderer_family": "explainer-teacher",
+      "render_runtime": "remotion",
+      "cuts": [
+        {
+          "id": "cut-1",
+          "source": "",
+          "type": "hero_title",
+          "text": "Stop Prompting.",
+          "heroSubtitle": "Start Predicting.",
+          "in_seconds": 0,
+          "out_seconds": 4.5,
+          "layer": "primary",
+          "transition_in": "fade",
+          "transition_out": "cut",
+          "transition_duration": 0.25,
+          "accentColor": "#00C2FF",
+          "reason": "Opening thesis and scroll-stopper."
+        },
+        {
+          "id": "cut-2",
+          "source": "",
+          "type": "comparison",
+          "title": "Search box vs. system",
+          "leftLabel": "Prompting",
+          "leftValue": "Ask -> Wait -> Ask again",
+          "rightLabel": "Predicting",
+          "rightValue": "Outcome -> Tools -> Checks",
+          "in_seconds": 4.5,
+          "out_seconds": 10,
+          "layer": "primary",
+          "transition_in": "slide-up",
+          "transition_out": "cut",
+          "transition_duration": 0.25,
+          "accentColor": "#FFB000",
+          "reason": "Visualizes the behavior change."
+        },
+        {
+          "id": "cut-3",
+          "source": "",
+          "type": "kpi_grid",
+          "title": "Prediction is a workflow",
+          "chartData": [
+            {
+              "label": "Outcome",
+              "value": 1,
+              "suffix": " goal",
+              "icon": "GOAL"
+            },
+            {
+              "label": "Tools",
+              "value": 3,
+              "suffix": " connected",
+              "icon": "TOOLS"
+            },
+            {
+              "label": "Checks",
+              "value": 2,
+              "suffix": " gates",
+              "icon": "CHECKS"
+            }
+          ],
+          "columns": 3,
+          "chartAnimation": "cascade",
+          "in_seconds": 10,
+          "out_seconds": 16,
+          "layer": "primary",
+          "transition_in": "fade",
+          "transition_out": "cut",
+          "transition_duration": 0.25,
+          "accentColor": "#FF5C7A",
+          "reason": "Concrete system ingredients."
+        },
+        {
+          "id": "cut-4",
+          "source": "",
+          "type": "callout",
+          "title": "The shift",
+          "text": "AI stops answering one prompt at a time and starts owning the next useful step.",
+          "callout_type": "tip",
+          "in_seconds": 16,
+          "out_seconds": 23,
+          "layer": "primary",
+          "transition_in": "zoom",
+          "transition_out": "fade",
+          "transition_duration": 0.3,
+          "accentColor": "#00C2FF",
+          "reason": "Aha moment: chatbot to workflow."
+        },
+        {
+          "id": "cut-5",
+          "source": "",
+          "type": "text_card",
+          "text": "Teach the pattern.\nBuild the habit.\nAnswerAI",
+          "fontSize": 76,
+          "in_seconds": 23,
+          "out_seconds": 29,
+          "layer": "primary",
+          "transition_in": "fade",
+          "transition_out": "fade",
+          "transition_duration": 0.35,
+          "accentColor": "#FFB000",
+          "reason": "Creator/founder close."
+        }
+      ],
+      "audio": {
+        "narration": {
+          "segments": [
+            {
+              "asset_id": "narration-full",
+              "start_seconds": 0,
+              "end_seconds": 22.68
+            }
+          ]
+        },
+        "music": {
+          "asset_id": "music-bg",
+          "volume": 0.08,
+          "fade_in_seconds": 0.8,
+          "fade_out_seconds": 2.5,
+          "ducking": {
+            "enabled": true,
+            "threshold_db": -3,
+            "reduction_db": -8,
+            "attack_ms": 150,
+            "release_ms": 450
+          }
+        },
+        "sfx": []
+      },
+      "music": {
+        "asset_id": "music-bg",
+        "volume": 0.08,
+        "ducking": true,
+        "fade_in_seconds": 0.8,
+        "fade_out_seconds": 2.5
+      },
+      "subtitles": {
+        "enabled": true,
+        "style": "word-by-word",
+        "source": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/assets/subtitles/captions.json",
+        "font": "Space Grotesk",
+        "font_size": 42,
+        "color": "#F7F7F2",
+        "outline_color": "#101113",
+        "background": "#101113BB",
+        "position": "bottom-center",
+        "max_words_per_line": 6
+      },
+      "slideshow_risk_score": {
+        "average": 0.17,
+        "verdict": "strong"
+      },
+      "metadata": {
+        "target_duration_seconds": 30,
+        "proposal_render_runtime": "remotion",
+        "playbook": "custom-answerai-neon",
+        "primary_color": "#00C2FF",
+        "accent_color": "#FFB000",
+        "background_color": "#101113",
+        "surface_color": "#1B1D22",
+        "text_color": "#F7F7F2",
+        "chart_colors": [
+          "#00C2FF",
+          "#FFB000",
+          "#FF5C7A",
+          "#7DFFB2",
+          "#B58CFF"
+        ],
+        "heading_font": "Space Grotesk",
+        "body_font": "Space Grotesk",
+        "delivery_promise": {
+          "promise_type": "teacher_explainer",
+          "motion_required": false,
+          "source_required": false,
+          "tone_mode": "educational-kinetic",
+          "quality_floor": "presentable",
+          "approved_fallback": null
+        },
+        "captions": [
+          {
+            "word": "Most",
+            "startMs": 50,
+            "endMs": 342
+          },
+          {
+            "word": "people",
+            "startMs": 357,
+            "endMs": 747
+          },
+          {
+            "word": "use",
+            "startMs": 762,
+            "endMs": 1054
+          },
+          {
+            "word": "A",
+            "startMs": 1069,
+            "endMs": 1362
+          },
+          {
+            "word": "I",
+            "startMs": 1377,
+            "endMs": 1669
+          },
+          {
+            "word": "like",
+            "startMs": 1684,
+            "endMs": 1977
+          },
+          {
+            "word": "a",
+            "startMs": 1992,
+            "endMs": 2284
+          },
+          {
+            "word": "search",
+            "startMs": 2299,
+            "endMs": 2689
+          },
+          {
+            "word": "box",
+            "startMs": 2704,
+            "endMs": 2997
+          },
+          {
+            "word": "Ask",
+            "startMs": 3012,
+            "endMs": 3304
+          },
+          {
+            "word": "Wait",
+            "startMs": 3319,
+            "endMs": 3612
+          },
+          {
+            "word": "Ask",
+            "startMs": 3627,
+            "endMs": 3919
+          },
+          {
+            "word": "again",
+            "startMs": 3934,
+            "endMs": 4259
+          },
+          {
+            "word": "But",
+            "startMs": 4274,
+            "endMs": 4567
+          },
+          {
+            "word": "the",
+            "startMs": 4582,
+            "endMs": 4874
+          },
+          {
+            "word": "real",
+            "startMs": 4889,
+            "endMs": 5182
+          },
+          {
+            "word": "move",
+            "startMs": 5197,
+            "endMs": 5489
+          },
+          {
+            "word": "is",
+            "startMs": 5504,
+            "endMs": 5797
+          },
+          {
+            "word": "prediction",
+            "startMs": 5812,
+            "endMs": 6455
+          },
+          {
+            "word": "Define",
+            "startMs": 6470,
+            "endMs": 6860
+          },
+          {
+            "word": "the",
+            "startMs": 6875,
+            "endMs": 7168
+          },
+          {
+            "word": "outcome",
+            "startMs": 7183,
+            "endMs": 7638
+          },
+          {
+            "word": "Connect",
+            "startMs": 7653,
+            "endMs": 8108
+          },
+          {
+            "word": "the",
+            "startMs": 8123,
+            "endMs": 8415
+          },
+          {
+            "word": "tools",
+            "startMs": 8430,
+            "endMs": 8755
+          },
+          {
+            "word": "Set",
+            "startMs": 8770,
+            "endMs": 9063
+          },
+          {
+            "word": "the",
+            "startMs": 9078,
+            "endMs": 9370
+          },
+          {
+            "word": "checks",
+            "startMs": 9385,
+            "endMs": 9775
+          },
+          {
+            "word": "Then",
+            "startMs": 9790,
+            "endMs": 10083
+          },
+          {
+            "word": "let",
+            "startMs": 10098,
+            "endMs": 10390
+          },
+          {
+            "word": "the",
+            "startMs": 10405,
+            "endMs": 10698
+          },
+          {
+            "word": "system",
+            "startMs": 10713,
+            "endMs": 11102
+          },
+          {
+            "word": "take",
+            "startMs": 11117,
+            "endMs": 11410
+          },
+          {
+            "word": "the",
+            "startMs": 11425,
+            "endMs": 11717
+          },
+          {
+            "word": "next",
+            "startMs": 11732,
+            "endMs": 12025
+          },
+          {
+            "word": "useful",
+            "startMs": 12040,
+            "endMs": 12430
+          },
+          {
+            "word": "step",
+            "startMs": 12445,
+            "endMs": 12737
+          },
+          {
+            "word": "before",
+            "startMs": 12752,
+            "endMs": 13142
+          },
+          {
+            "word": "you",
+            "startMs": 13157,
+            "endMs": 13450
+          },
+          {
+            "word": "ask",
+            "startMs": 13465,
+            "endMs": 13757
+          },
+          {
+            "word": "That",
+            "startMs": 13772,
+            "endMs": 14065
+          },
+          {
+            "word": "is",
+            "startMs": 14080,
+            "endMs": 14372
+          },
+          {
+            "word": "where",
+            "startMs": 14387,
+            "endMs": 14712
+          },
+          {
+            "word": "A",
+            "startMs": 14727,
+            "endMs": 15020
+          },
+          {
+            "word": "I",
+            "startMs": 15035,
+            "endMs": 15327
+          },
+          {
+            "word": "stops",
+            "startMs": 15342,
+            "endMs": 15667
+          },
+          {
+            "word": "being",
+            "startMs": 15682,
+            "endMs": 16007
+          },
+          {
+            "word": "a",
+            "startMs": 16022,
+            "endMs": 16315
+          },
+          {
+            "word": "chatbot",
+            "startMs": 16330,
+            "endMs": 16785
+          },
+          {
+            "word": "and",
+            "startMs": 16800,
+            "endMs": 17092
+          },
+          {
+            "word": "starts",
+            "startMs": 17107,
+            "endMs": 17497
+          },
+          {
+            "word": "becoming",
+            "startMs": 17512,
+            "endMs": 18032
+          },
+          {
+            "word": "a",
+            "startMs": 18047,
+            "endMs": 18340
+          },
+          {
+            "word": "workflow",
+            "startMs": 18355,
+            "endMs": 18875
+          },
+          {
+            "word": "Teach",
+            "startMs": 18890,
+            "endMs": 19215
+          },
+          {
+            "word": "the",
+            "startMs": 19230,
+            "endMs": 19522
+          },
+          {
+            "word": "pattern",
+            "startMs": 19537,
+            "endMs": 19992
+          },
+          {
+            "word": "Build",
+            "startMs": 20007,
+            "endMs": 20332
+          },
+          {
+            "word": "the",
+            "startMs": 20347,
+            "endMs": 20640
+          },
+          {
+            "word": "habit",
+            "startMs": 20655,
+            "endMs": 20980
+          },
+          {
+            "word": "Answer",
+            "startMs": 20995,
+            "endMs": 21385
+          },
+          {
+            "word": "A",
+            "startMs": 21400,
+            "endMs": 21692
+          },
+          {
+            "word": "I",
+            "startMs": 21707,
+            "endMs": 21999
+          },
+          {
+            "word": "makes",
+            "startMs": 22014,
+            "endMs": 22339
+          },
+          {
+            "word": "intelligence",
+            "startMs": 22354,
+            "endMs": 22628
+          },
+          {
+            "word": "useful",
+            "startMs": 22643,
+            "endMs": 22628
+          }
+        ],
+        "script_text": "Most people use A I like a search box. Ask. Wait. Ask again. But the real move is prediction. Define the outcome. Connect the tools. Set the checks. Then let the system take the next useful step before you ask. That is where A I stops being a chatbot and starts becoming a workflow. Teach the pattern. Build the habit. Answer A I makes intelligence useful."
+      }
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "decision": "PASS",
+    "findings": [],
+    "slideshow_risk_score": {
+      "average": 0.17,
+      "verdict": "strong",
+      "dimensions": {
+        "repetition": {
+          "score": 0.0,
+          "reason": "Good variety"
+        },
+        "decorative_visuals": {
+          "score": 0.0,
+          "reason": "Most scenes have clear communicative purpose"
+        },
+        "weak_motion": {
+          "score": 0.0,
+          "reason": "Camera movement appears purposeful"
+        },
+        "weak_shot_intent": {
+          "score": 0.0,
+          "reason": "Strong shot intent coverage"
+        },
+        "typography_overreliance": {
+          "score": 1.0,
+          "reason": "Balanced text and visual content"
+        },
+        "unsupported_cinematic_claims": {
+          "score": 0.0,
+          "reason": "Not claiming cinematic treatment"
+        }
+      },
+      "render_runtime": "remotion"
+    }
+  },
+  "cost_snapshot": {
+    "spent_usd": 0
+  }
+}

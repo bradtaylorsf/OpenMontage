@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-05-15T21:58:25.967467+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "narration-full",
+          "type": "narration",
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/assets/audio/narration_full.wav",
+          "source_tool": "tts_selector",
+          "scene_id": "global",
+          "model": "macos_say/Samantha",
+          "provider": "macos_say",
+          "cost_usd": 0,
+          "duration_seconds": 22.68,
+          "format": "wav",
+          "generation_summary": "Generated locally with macOS say through tts_selector."
+        },
+        {
+          "id": "music-bg",
+          "type": "music",
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/assets/music/background_music.mp3",
+          "source_tool": "pixabay_music",
+          "scene_id": "global",
+          "provider": "pixabay_music",
+          "cost_usd": 0,
+          "duration_seconds": 122.04,
+          "format": "mp3",
+          "license": "Pixabay Content License (free, no attribution required)",
+          "generation_summary": "Downloaded no-key stock track 'Upbeat Happy Corporate' by kornevmusic."
+        },
+        {
+          "id": "captions-json",
+          "type": "subtitle",
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/assets/subtitles/captions.json",
+          "source_tool": "script_timed_captions",
+          "scene_id": "global",
+          "provider": "local",
+          "cost_usd": 0,
+          "format": "json",
+          "generation_summary": "Corrected script captions distributed over measured local TTS duration."
+        },
+        {
+          "id": "narration-transcript",
+          "type": "subtitle",
+          "path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/assets/audio/narration_full_transcript.json",
+          "source_tool": "transcriber",
+          "scene_id": "global",
+          "provider": "whisperx/faster-whisper",
+          "cost_usd": 0,
+          "format": "json",
+          "generation_summary": "Tiny faster-whisper transcript used for final audio review."
+        }
+      ],
+      "total_cost_usd": 0,
+      "metadata": {
+        "music_status": "available",
+        "narration_status": "available",
+        "generation_summary": {
+          "narration_sections": 1,
+          "music_tracks": 1,
+          "remotion_component_scenes": 5
+        }
+      }
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "decision": "PASS",
+    "findings": []
+  },
+  "cost_snapshot": {
+    "spent_usd": 0
+  }
+}

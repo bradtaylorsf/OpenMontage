@@ -1,0 +1,220 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-05-15T21:58:25.941386+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "custom-answerai-neon",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "type": "text_card",
+          "description": "Hero title: Stop prompting. Start predicting. Charcoal background, cyan title, amber subtitle, pulse timed to beat.",
+          "start_seconds": 0,
+          "end_seconds": 4.5,
+          "script_section_id": "s1",
+          "framing": "Full-screen centered hero typography; N/A camera, Remotion native scene.",
+          "movement": "Words scale in with spring motion; subtle animated background grid.",
+          "transition_in": "fade",
+          "transition_out": "cut",
+          "overlay_notes": "No separate overlay; exact text rendered in Remotion.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Stop the scroll with a crisp thesis line before the explanation begins.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Viewer learns the core contrast: prompting versus predicting.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "charcoal",
+            "cyan",
+            "amber",
+            "grid",
+            "music-video pulse"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene-2",
+          "type": "animation",
+          "description": "Comparison card: prompt loop on left, prediction workflow on right.",
+          "start_seconds": 4.5,
+          "end_seconds": 10,
+          "script_section_id": "s2",
+          "framing": "Split-screen comparison layout; N/A camera, Remotion native scene.",
+          "movement": "Left side repeats Ask, Wait, Ask again; right side reveals Goal, Tools, Checks.",
+          "transition_in": "slide-up",
+          "transition_out": "cut",
+          "overlay_notes": "Labels rendered exactly in Remotion comparison component.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "neon",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Make the behavioral shift visible as a before/after decision.",
+          "narrative_role": "comparison",
+          "information_role": "Viewer sees the prompt loop contrasted with workflow design.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "split-screen",
+            "motion graphics",
+            "contrast"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene-3",
+          "type": "diagram",
+          "description": "KPI grid as workflow nodes: one outcome, three tools, two checks.",
+          "start_seconds": 10,
+          "end_seconds": 16,
+          "script_section_id": "s3",
+          "framing": "Three-card grid across the middle; N/A camera, Remotion native scene.",
+          "movement": "Cards cascade in, values count up, accent strokes pulse once.",
+          "transition_in": "fade",
+          "transition_out": "cut",
+          "overlay_notes": "No separate overlay; node labels are component text.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "high_key",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Turn the abstract phrase next useful step into a concrete system recipe.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Viewer learns the three ingredients: outcome, tools, checks.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "dashboard",
+            "node cards",
+            "cyan amber coral"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene-4",
+          "type": "animation",
+          "description": "Callout: chatbot to workflow. The callout floats over animated grid motion.",
+          "start_seconds": 16,
+          "end_seconds": 23,
+          "script_section_id": "s4",
+          "framing": "Large central callout box; N/A camera, Remotion native scene.",
+          "movement": "Callout draws in, border glows, background particles drift slowly.",
+          "transition_in": "zoom",
+          "transition_out": "fade",
+          "overlay_notes": "Exact callout text rendered in Remotion.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "zoom_in",
+            "lens_mm": 85,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Deliver the aha moment with a simple sentence the viewer can repeat.",
+          "narrative_role": "resolution",
+          "information_role": "Viewer understands that workflow ownership is the practical distinction.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "glow",
+            "callout",
+            "workflow"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene-5",
+          "type": "text_card",
+          "description": "Closing brand card: Teach the pattern. Build the habit. AnswerAI.",
+          "start_seconds": 23,
+          "end_seconds": 29,
+          "script_section_id": "s5",
+          "framing": "Centered stacked CTA text; N/A camera, Remotion native scene.",
+          "movement": "Each line rises on beat; final brand text holds cleanly.",
+          "transition_in": "fade",
+          "transition_out": "fade",
+          "overlay_notes": "Exact brand text rendered in Remotion, not AI-generated image text.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "neon",
+            "depth_of_field": "deep",
+            "color_temperature": "mixed"
+          },
+          "shot_intent": "Land the creator/founder identity and leave a reusable phrase.",
+          "narrative_role": "call_to_action",
+          "information_role": "Viewer remembers the teaching habit and AnswerAI association.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "brand card",
+            "charcoal",
+            "cyan",
+            "amber"
+          ],
+          "required_assets": []
+        }
+      ],
+      "metadata": {
+        "renderer_family": "explainer-teacher",
+        "render_runtime": "remotion"
+      }
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "decision": "PASS",
+    "findings": [],
+    "slideshow_risk_score": {
+      "average": 0.17,
+      "verdict": "strong",
+      "dimensions": {
+        "repetition": {
+          "score": 0.0,
+          "reason": "Good variety"
+        },
+        "decorative_visuals": {
+          "score": 0.0,
+          "reason": "Most scenes have clear communicative purpose"
+        },
+        "weak_motion": {
+          "score": 0.0,
+          "reason": "Camera movement appears purposeful"
+        },
+        "weak_shot_intent": {
+          "score": 0.0,
+          "reason": "Strong shot intent coverage"
+        },
+        "typography_overreliance": {
+          "score": 1.0,
+          "reason": "Balanced text and visual content"
+        },
+        "unsupported_cinematic_claims": {
+          "score": 0.0,
+          "reason": "Not claiming cinematic treatment"
+        }
+      },
+      "render_runtime": "remotion"
+    }
+  },
+  "cost_snapshot": {
+    "spent_usd": 0
+  }
+}

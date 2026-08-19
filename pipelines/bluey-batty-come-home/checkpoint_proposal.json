@@ -1,0 +1,541 @@
+{
+  "version": "1.0",
+  "project_id": "bluey-batty-come-home",
+  "pipeline_type": "animation",
+  "stage": "proposal",
+  "status": "completed",
+  "timestamp": "2026-05-16T01:49:57.518379+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "Bluey and Batty Come Home",
+          "hook": "A tiny fish comes home, and the whole aquarium becomes a family adventure.",
+          "narrative_structure": "journey",
+          "visual_approach": "Sixteen bright 16:9 storybook aquarium scenes generated as cartoon keyframes, animated into gentle clips, then composed with warm narration and soft underwater music.",
+          "suggested_playbook": "custom-storybook-aquarium",
+          "target_audience": "Brad's kids and family viewing",
+          "target_platform": "generic",
+          "target_duration_seconds": 109.0,
+          "key_points": [
+            "Bluey safely comes home and becomes the story hero.",
+            "Bluey and Batty care for baby fish together.",
+            "The fish family shares a magical aquarium adventure and ends with a cozy bedtime beat."
+          ],
+          "core_message": "Coming home means being safe, loved, and ready for new adventures.",
+          "cta": "Watch together as a bedtime family episode.",
+          "tone": "warm, playful, cozy, childlike, gentle",
+          "grounded_in": [
+            "User-provided transcript tata-bluey.txt",
+            "Storyboard CSV with 16 Higgsfield scenes"
+          ],
+          "why_this_works": "It preserves the childlike source story while turning each beat into a clear visual scene with a family-safe aquarium world."
+        },
+        {
+          "id": "c2",
+          "title": "The Pineapple House Bedtime Story",
+          "hook": "The aquarium turns into a tiny bedtime world inside a pineapple house.",
+          "narrative_structure": "story",
+          "visual_approach": "A softer still-led Remotion version using generated illustrations, slow camera drift, captions, and bedtime pacing instead of full AI video clips.",
+          "suggested_playbook": "custom-storybook-aquarium",
+          "target_audience": "Young kids at bedtime",
+          "target_platform": "generic",
+          "target_duration_seconds": 109.0,
+          "key_points": [
+            "Bluey returns home safely.",
+            "The pineapple house becomes the emotional center of the story.",
+            "The episode lands on sleepy comfort rather than spectacle."
+          ],
+          "core_message": "A safe home can feel magical.",
+          "cta": "Play as a calm bedtime episode.",
+          "tone": "sleepy, tender, magical, calm",
+          "grounded_in": [
+            "User transcript emphasizes home, pineapple house, bedtime"
+          ],
+          "why_this_works": "It reduces visual risk and cost while leaning into the strongest emotional motif in the source material."
+        },
+        {
+          "id": "c3",
+          "title": "Aquarium Theme Park Adventure",
+          "hook": "Tiny baby fish turn a home tank into an underwater theme park.",
+          "narrative_structure": "journey",
+          "visual_approach": "A more energetic clip-led treatment emphasizing the tunnel, theme park, and roller coaster scenes, with faster cuts and bouncier music.",
+          "suggested_playbook": "custom-storybook-aquarium",
+          "target_audience": "Kids who like playful adventure scenes",
+          "target_platform": "generic",
+          "target_duration_seconds": 75,
+          "key_points": [
+            "The fish family forms quickly around Bluey and Batty.",
+            "The pineapple house opens into a bigger imaginary world.",
+            "The roller coaster adventure resolves into home and bedtime."
+          ],
+          "core_message": "Family adventures are best when everyone comes home together.",
+          "cta": "Watch as a playful family short.",
+          "tone": "bright, excited, whimsical, safe",
+          "grounded_in": [
+            "Storyboard scenes 10-13 focus on the mountain tunnel and theme park trip"
+          ],
+          "why_this_works": "It foregrounds the most visually dynamic scenes, but would require more generation variance and less of the original transcript rhythm."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "User approved the recommended path: Remotion composition plus a Higgsfield two-scene sample before full batch generation.",
+        "modifications": [
+          "animation_mode: clip_video_plus_remotion_composition",
+          "reuse_strategy: one shared bright storybook aquarium visual system across 16 scene prompts",
+          "audio_architecture: single_narrator plus gentle underwater music",
+          "sample_gate: generate first two scenes before full episode batch"
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animation",
+        "playbook": "custom-storybook-aquarium",
+        "stages": [
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "Use the user transcript and storyboard voiceover hints as the approved episode narration."
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [],
+            "approach": "Convert the 16 storyboard CSV rows into timed scene beats with image and motion prompts."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "higgsfield generate create nano_banana_2",
+                "provider": "higgsfield",
+                "role": "Generate cartoon start frames for each scene",
+                "available": true,
+                "estimated_cost_usd": 0.64,
+                "why_this_provider": "The existing storyboard was authored around this model for cartoon/keyframe generation."
+              },
+              {
+                "tool_name": "higgsfield generate create kling3_0",
+                "provider": "higgsfield",
+                "role": "Animate approved start frames into short video clips",
+                "available": true,
+                "estimated_cost_usd": 6.72,
+                "why_this_provider": "The storyboard already includes Kling 3.0 image-to-video prompts and it is available through the authenticated Higgsfield CLI."
+              },
+              {
+                "tool_name": "tts_selector",
+                "provider": "elevenlabs/openai/google/macos_say",
+                "role": "Generate warm narration after the sample look is approved",
+                "available": true,
+                "estimated_cost_usd": 0.204,
+                "why_this_provider": "Multiple TTS providers are available; final voice can be chosen after visual sample approval."
+              },
+              {
+                "tool_name": "music_gen",
+                "provider": "elevenlabs",
+                "role": "Generate a gentle underwater music bed for the full episode",
+                "available": true,
+                "estimated_cost_usd": 0.1817,
+                "why_this_provider": "A custom lullaby is a better fit than the current music library tracks."
+              }
+            ],
+            "approach": "Generate a two-scene sample first, review it, then batch the remaining scenes after approval.",
+            "fallback_if_unavailable": "Stop and ask before changing provider or moving to still-led animation."
+          },
+          {
+            "stage": "edit",
+            "tools": [],
+            "approach": "Assemble scene clips, narration, captions, music ducking, and gentle transitions."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "provider": "ffmpeg/remotion",
+                "role": "Render the final Remotion composition",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Remotion is the approved runtime for narration, clips, captions, and transitions."
+              },
+              {
+                "tool_name": "audio_mixer",
+                "provider": "ffmpeg",
+                "role": "Mix narration and music",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Local FFmpeg audio mixing is available and deterministic."
+              }
+            ],
+            "approach": "Use Remotion as the locked render runtime and FFmpeg for audio/render support.",
+            "fallback_if_unavailable": "Escalate if Remotion becomes unavailable; do not silently swap runtime."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "Clip-based Higgsfield sample vs still-led Remotion animatic",
+            "recommendation": "Use clip-based sample first.",
+            "quality_impact": "Higher motion and storybook magic, with more generation variance and cost."
+          },
+          {
+            "tradeoff": "Generated custom music vs existing library track",
+            "recommendation": "Use generated gentle underwater music for the final after sample approval.",
+            "quality_impact": "Better emotional fit; small extra cost."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Full clip-led episode using Higgsfield scene videos and Remotion final composition",
+            "total_cost_usd": 7.75,
+            "quality_level": "premium",
+            "what_changes": "Best matches the approved storyboard and produces real motion."
+          },
+          {
+            "description": "Still-led Remotion animatic using generated images only",
+            "total_cost_usd": 1.25,
+            "quality_level": "budget",
+            "what_changes": "Lower cost but no true AI-generated scene motion."
+          },
+          {
+            "description": "Local/free draft using macOS TTS and existing music, no new video generation",
+            "total_cost_usd": 0,
+            "quality_level": "free",
+            "what_changes": "Useful as a rough timing mockup only."
+          }
+        ],
+        "delivery_promise": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "source_required": false,
+          "tone_mode": "playful bedtime storybook",
+          "quality_floor": "presentable",
+          "approved_fallback": null
+        },
+        "renderer_family": "animation-first",
+        "render_runtime": "remotion",
+        "music_source": {
+          "source_type": "ai_generated",
+          "provider": "elevenlabs",
+          "mood_direction": "gentle underwater lullaby, warm bedtime sparkle, unobtrusive",
+          "estimated_cost_usd": 0.1817
+        },
+        "voice_selection": {
+          "provider": "tts_selector",
+          "voice_id": "warm-childrens-narrator-tbd",
+          "rationale": "Choose a gentle narrator after visual sample approval so voice and pacing match the final look.",
+          "estimated_cost_usd": 0.204
+        },
+        "decision_log_ref": "/Users/bradtaylor/Documents/GitHub/OpenMontage/pipelines/bluey-batty-come-home/decision_log.json",
+        "provider_rankings": {
+          "video": [
+            {
+              "tool_name": "higgsfield_video/higgsfield CLI",
+              "provider": "higgsfield",
+              "weighted_score": 0.425,
+              "task_fit": 0.1,
+              "output_quality": 0.9,
+              "explanation": "Only configured video generation provider and matches storyboard commands."
+            }
+          ],
+          "image": [
+            {
+              "tool_name": "google_imagen",
+              "provider": "google_imagen",
+              "weighted_score": 0.444,
+              "task_fit": 0.1,
+              "output_quality": 0.7,
+              "explanation": "Available and cost-efficient, but storyboard uses Higgsfield Nano Banana."
+            },
+            {
+              "tool_name": "openai_image",
+              "provider": "openai",
+              "weighted_score": 0.405,
+              "task_fit": 0.1,
+              "output_quality": 0.7,
+              "explanation": "Available for complex image instructions; higher estimated cost."
+            }
+          ],
+          "tts": [
+            {
+              "tool_name": "macos_say_tts",
+              "provider": "macos_say",
+              "weighted_score": 0.46,
+              "task_fit": 0.1,
+              "output_quality": 0.7,
+              "explanation": "Free draft fallback."
+            },
+            {
+              "tool_name": "elevenlabs_tts",
+              "provider": "elevenlabs",
+              "weighted_score": 0.375,
+              "task_fit": 0.1,
+              "output_quality": 0.4,
+              "explanation": "Good production narrator option by tool metadata and available."
+            }
+          ],
+          "music": [
+            {
+              "tool_name": "music_gen",
+              "provider": "elevenlabs",
+              "weighted_score": 0.8,
+              "task_fit": 0.8,
+              "output_quality": 0.8,
+              "explanation": "Available generated music path for a custom lullaby."
+            }
+          ]
+        }
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 7.75,
+        "line_items": [
+          {
+            "tool": "higgsfield nano_banana_2",
+            "operation": "16 scene start frames",
+            "quantity": 16,
+            "estimated_usd": 0.64,
+            "notes": "Approximate based on available image generation cost envelope; actual Higgsfield credits may vary."
+          },
+          {
+            "tool": "higgsfield kling3_0",
+            "operation": "16 short image-to-video clips",
+            "quantity": 16,
+            "estimated_usd": 6.72,
+            "notes": "Approximate from OpenMontage Higgsfield video estimate at 7 seconds each."
+          },
+          {
+            "tool": "tts_selector",
+            "operation": "full narration",
+            "quantity": 1,
+            "estimated_usd": 0.204,
+            "notes": "Estimate using ElevenLabs text length pricing."
+          },
+          {
+            "tool": "music_gen",
+            "operation": "109 second gentle music bed",
+            "quantity": 1,
+            "estimated_usd": 0.1817,
+            "notes": "Estimate using ElevenLabs music duration pricing."
+          },
+          {
+            "tool": "video_compose/audio_mixer",
+            "operation": "local final render and mix",
+            "quantity": 1,
+            "estimated_usd": 0,
+            "notes": "Local Remotion/FFmpeg."
+          }
+        ],
+        "budget_cap_usd": 8,
+        "budget_verdict": "within_budget",
+        "savings_options": [
+          "Stop after sample if the fish style is off.",
+          "Use still-led Remotion animation instead of generated video clips.",
+          "Use macOS local TTS and an existing library track for drafts."
+        ]
+      },
+      "approval": {
+        "status": "approved",
+        "user_notes": "User approved the recommended path and asked to begin.",
+        "approved_budget_usd": 8
+      },
+      "metadata": {
+        "source_storyboard_csv": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/bluey-batty-come-home/bluey_batty_higgsfield_storyboard.csv",
+        "source_transcript": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/bluey-batty-come-home/tata-bluey.txt",
+        "scene_count": 16,
+        "total_duration_seconds": 109.0,
+        "sample_scenes": [
+          "scene_01",
+          "scene_02"
+        ]
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "bluey-batty-come-home",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Pipeline for Bluey/Batty episode",
+          "options_considered": [
+            {
+              "option_id": "animation",
+              "label": "animation",
+              "score": 0.95,
+              "reason": "Storyboard is generated cartoon/animation-first with no source footage."
+            },
+            {
+              "option_id": "hybrid",
+              "label": "hybrid",
+              "score": 0.4,
+              "reason": "Could work for source plus support assets, but there is no usable footage."
+            },
+            {
+              "option_id": "character-animation",
+              "label": "character-animation beta",
+              "score": 0.35,
+              "reason": "Could create rigs, but beta roughness is unnecessary for a quick episode sample.",
+              "rejected_because": "Higher setup overhead and beta stability."
+            }
+          ],
+          "selected": "animation",
+          "reason": "Animation pipeline best matches a generated storybook episode.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Composition runtime",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.9,
+              "reason": "Best for combining generated clips, narration, captions, and storybook transitions."
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.55,
+              "reason": "Available and strong for HTML/GSAP kinetic work, but this episode is clip/narration-led.",
+              "rejected_because": "Less aligned with this visual approach."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.45,
+              "reason": "Good for simple concat/mix, but not the best runtime for designed transitions/captions.",
+              "rejected_because": "Would reduce designed composition flexibility."
+            }
+          ],
+          "selected": "remotion",
+          "reason": "User approved Remotion after seeing the runtime tradeoff.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "provider_selection",
+          "subject": "Visual/video generation path",
+          "options_considered": [
+            {
+              "option_id": "higgsfield_storyboard",
+              "label": "Higgsfield Nano Banana 2 + Kling 3.0",
+              "score": 0.92,
+              "reason": "Directly matches commands embedded in the storyboard CSV and CLI is authenticated."
+            },
+            {
+              "option_id": "google_openai_images",
+              "label": "Google/OpenAI still frames + Remotion",
+              "score": 0.65,
+              "reason": "Available and cheaper, but would be still-led rather than true motion.",
+              "rejected_because": "Approved plan is motion-led sample."
+            },
+            {
+              "option_id": "local_free_draft",
+              "label": "Local/free draft",
+              "score": 0.35,
+              "reason": "No spend, but not a finished episode.",
+              "rejected_because": "Does not meet motion-led promise."
+            }
+          ],
+          "selected": "higgsfield_storyboard",
+          "reason": "User approved the sample-first Higgsfield path.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.85
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Music plan",
+          "options_considered": [
+            {
+              "option_id": "ai_lullaby",
+              "label": "Generated underwater lullaby",
+              "score": 0.82,
+              "reason": "Best emotional fit for a cozy children's fish story."
+            },
+            {
+              "option_id": "library_tracks",
+              "label": "Existing music library tracks",
+              "score": 0.45,
+              "reason": "Available, but titles/durations suggest they may not fit the bedtime aquarium tone.",
+              "rejected_because": "Less tailored."
+            },
+            {
+              "option_id": "none",
+              "label": "No music",
+              "score": 0.25,
+              "reason": "Would make the episode feel unfinished.",
+              "rejected_because": "Music is important to the storybook feel."
+            }
+          ],
+          "selected": "ai_lullaby",
+          "reason": "User approved the plan that included generated gentle underwater music.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.75
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "motion_commitment",
+          "subject": "Sample-before-batch commitment",
+          "options_considered": [
+            {
+              "option_id": "sample_first",
+              "label": "Generate 2-scene sample first",
+              "score": 0.95,
+              "reason": "Controls cost and confirms fish style before full generation."
+            },
+            {
+              "option_id": "batch_all",
+              "label": "Generate full 16-scene batch immediately",
+              "score": 0.45,
+              "reason": "Faster if perfect, expensive if style is wrong.",
+              "rejected_because": "Higher risk."
+            }
+          ],
+          "selected": "sample_first",
+          "reason": "User approved sample-first and asked to begin.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        }
+      ]
+    }
+  },
+  "style_playbook": "custom-storybook-aquarium",
+  "review": {
+    "stage": "proposal",
+    "round": 1,
+    "decision": "PASS",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "suggestions": 0,
+      "nitpicks": 0,
+      "success_criteria_met": "creative direction, renderer runtime, provider path, music plan, and sample gate approved by user"
+    }
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0,
+    "total_reserved_usd": 0,
+    "budget_remaining_usd": 8
+  },
+  "metadata": {
+    "approved_in_chat": true,
+    "sample_next": true
+  }
+}

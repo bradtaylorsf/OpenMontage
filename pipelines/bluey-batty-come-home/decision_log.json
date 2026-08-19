@@ -1,0 +1,314 @@
+{
+  "version": "1.0",
+  "project_id": "bluey-batty-come-home",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Pipeline for Bluey/Batty episode",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation",
+          "score": 0.95,
+          "reason": "Storyboard is generated cartoon/animation-first with no source footage."
+        },
+        {
+          "option_id": "hybrid",
+          "label": "hybrid",
+          "score": 0.4,
+          "reason": "Could work for source plus support assets, but there is no usable footage."
+        },
+        {
+          "option_id": "character-animation",
+          "label": "character-animation beta",
+          "score": 0.35,
+          "reason": "Could create rigs, but beta roughness is unnecessary for a quick episode sample.",
+          "rejected_because": "Higher setup overhead and beta stability."
+        }
+      ],
+      "selected": "animation",
+      "reason": "Animation pipeline best matches a generated storybook episode.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.9,
+          "reason": "Best for combining generated clips, narration, captions, and storybook transitions."
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.55,
+          "reason": "Available and strong for HTML/GSAP kinetic work, but this episode is clip/narration-led.",
+          "rejected_because": "Less aligned with this visual approach."
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.45,
+          "reason": "Good for simple concat/mix, but not the best runtime for designed transitions/captions.",
+          "rejected_because": "Would reduce designed composition flexibility."
+        }
+      ],
+      "selected": "remotion",
+      "reason": "User approved Remotion after seeing the runtime tradeoff.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "provider_selection",
+      "subject": "Visual/video generation path",
+      "options_considered": [
+        {
+          "option_id": "higgsfield_storyboard",
+          "label": "Higgsfield Nano Banana 2 + Kling 3.0",
+          "score": 0.92,
+          "reason": "Directly matches commands embedded in the storyboard CSV and CLI is authenticated."
+        },
+        {
+          "option_id": "google_openai_images",
+          "label": "Google/OpenAI still frames + Remotion",
+          "score": 0.65,
+          "reason": "Available and cheaper, but would be still-led rather than true motion.",
+          "rejected_because": "Approved plan is motion-led sample."
+        },
+        {
+          "option_id": "local_free_draft",
+          "label": "Local/free draft",
+          "score": 0.35,
+          "reason": "No spend, but not a finished episode.",
+          "rejected_because": "Does not meet motion-led promise."
+        }
+      ],
+      "selected": "higgsfield_storyboard",
+      "reason": "User approved the sample-first Higgsfield path.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Music plan",
+      "options_considered": [
+        {
+          "option_id": "ai_lullaby",
+          "label": "Generated underwater lullaby",
+          "score": 0.82,
+          "reason": "Best emotional fit for a cozy children's fish story."
+        },
+        {
+          "option_id": "library_tracks",
+          "label": "Existing music library tracks",
+          "score": 0.45,
+          "reason": "Available, but titles/durations suggest they may not fit the bedtime aquarium tone.",
+          "rejected_because": "Less tailored."
+        },
+        {
+          "option_id": "none",
+          "label": "No music",
+          "score": 0.25,
+          "reason": "Would make the episode feel unfinished.",
+          "rejected_because": "Music is important to the storybook feel."
+        }
+      ],
+      "selected": "ai_lullaby",
+      "reason": "User approved the plan that included generated gentle underwater music.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.75
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "motion_commitment",
+      "subject": "Sample-before-batch commitment",
+      "options_considered": [
+        {
+          "option_id": "sample_first",
+          "label": "Generate 2-scene sample first",
+          "score": 0.95,
+          "reason": "Controls cost and confirms fish style before full generation."
+        },
+        {
+          "option_id": "batch_all",
+          "label": "Generate full 16-scene batch immediately",
+          "score": 0.45,
+          "reason": "Faster if perfect, expensive if style is wrong.",
+          "rejected_because": "Higher risk."
+        }
+      ],
+      "selected": "sample_first",
+      "reason": "User approved sample-first and asked to begin.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "assets",
+      "category": "voice_selection",
+      "subject": "Narration source revision",
+      "options_considered": [
+        {
+          "option_id": "provided_tata_bluey_mp3",
+          "label": "Use tata-bluey.mp3",
+          "score": 1.0,
+          "reason": "User explicitly requested the source recording instead of generated narration."
+        },
+        {
+          "option_id": "generated_elevenlabs_sample",
+          "label": "Keep generated ElevenLabs narration",
+          "score": 0.2,
+          "reason": "Technically clean but no longer matches the user request.",
+          "rejected_because": "User asked not to use generated narration."
+        }
+      ],
+      "selected": "provided_tata_bluey_mp3",
+      "reason": "The child-recorded source audio is the requested narration and becomes the timing clock for the edit.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.98
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "edit",
+      "category": "fallback_decision",
+      "subject": "Use provided source images for visual revision",
+      "options_considered": [
+        {
+          "option_id": "source_image_remotion_retime",
+          "label": "Source images animated in Remotion",
+          "score": 0.9,
+          "reason": "Uses bluey-momma.png and batty-daddy.png exactly, avoids new paid generation, and can be retimed to the full MP3."
+        },
+        {
+          "option_id": "higgsfield_batch_with_references",
+          "label": "Generate full Higgsfield batch with source references",
+          "score": 0.65,
+          "reason": "Could create more scene variety, but would be paid batch generation and needs a new sample approval gate.",
+          "rejected_because": "The immediate user request was to use the source images and audio."
+        },
+        {
+          "option_id": "keep_previous_sample_style",
+          "label": "Keep previous generated sample visuals",
+          "score": 0.35,
+          "reason": "Already rendered but uses generated fish designs instead of the provided source images.",
+          "rejected_because": "Does not honor the source-image request."
+        }
+      ],
+      "selected": "source_image_remotion_retime",
+      "reason": "The user revised the plan toward exact source media; this produces a reviewable full-length draft without more provider spend.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.86
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "edit",
+      "category": "music_source",
+      "subject": "Music in source-audio revision",
+      "options_considered": [
+        {
+          "option_id": "no_music_source_voice_forward",
+          "label": "No music under source narration",
+          "score": 0.82,
+          "reason": "Keeps the child recording clear and avoids masking quiet words."
+        },
+        {
+          "option_id": "generated_lullaby_underbed",
+          "label": "Generated underwater lullaby underbed",
+          "score": 0.5,
+          "reason": "Could add polish, but risks competing with the source narration and adds generation cost.",
+          "rejected_because": "Source narration clarity is more important in this revision."
+        }
+      ],
+      "selected": "no_music_source_voice_forward",
+      "reason": "This revision prioritizes the requested original audio with no added bed music.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d-009",
+      "stage": "assets",
+      "category": "provider_selection",
+      "subject": "Full CSV storyboard start-frame image batch",
+      "options_considered": [
+        {
+          "option_id": "higgsfield_nano_banana_2_csv_referenced",
+          "label": "Higgsfield Nano Banana Pro from CSV prompts with source fish references",
+          "score": 0.94,
+          "reason": "Matches the storyboard CSV suggested image command and can use the provided Bluey/Batty images as references."
+        },
+        {
+          "option_id": "keep_two_image_source_animatic",
+          "label": "Keep two source images only",
+          "score": 0.3,
+          "reason": "Uses the provided images but does not produce the scene-specific image set from the CSV.",
+          "rejected_because": "User clarified they wanted all storyboard images made from the CSV."
+        },
+        {
+          "option_id": "generate_video_clips_now",
+          "label": "Generate all video clips immediately",
+          "score": 0.55,
+          "reason": "Would advance toward the full episode, but it is the next paid batch after image approval.",
+          "rejected_because": "Current correction requested the images, not the full motion batch."
+        }
+      ],
+      "selected": "higgsfield_nano_banana_2_csv_referenced",
+      "reason": "The user clarified that the CSV storyboard image set was the expected asset deliverable; this produced scene_01_start.png through scene_16_start.png.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-010",
+      "stage": "compose",
+      "category": "render_runtime_selection",
+      "subject": "Storyboard timing preview render path",
+      "options_considered": [
+        {
+          "option_id": "ffmpeg_hard_cut_animatic",
+          "label": "FFmpeg hard-cut storyboard animatic",
+          "score": 0.95,
+          "reason": "Best matches the user request to just use the approved images for timing review with no motion or paid generation."
+        },
+        {
+          "option_id": "remotion_camera_animatic",
+          "label": "Remotion camera-motion animatic",
+          "score": 0.62,
+          "reason": "Could add gentle camera moves, but that would make the timing preview less literal.",
+          "rejected_because": "User asked for a storyboard video that just uses the images."
+        },
+        {
+          "option_id": "hyperframes_storyboard",
+          "label": "HyperFrames storyboard preview",
+          "score": 0.35,
+          "reason": "Available for designed HTML/GSAP motion, but unnecessary for a hard-cut timing check.",
+          "rejected_because": "Adds authoring overhead without improving this timing-only preview."
+        }
+      ],
+      "selected": "ffmpeg_hard_cut_animatic",
+      "reason": "A local FFmpeg render gives an exact, low-risk still-image timing preview against tata-bluey.mp3 before paid video clip generation.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    }
+  ]
+}

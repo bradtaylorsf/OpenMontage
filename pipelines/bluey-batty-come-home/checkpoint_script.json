@@ -1,0 +1,304 @@
+{
+  "version": "1.0",
+  "project_id": "bluey-batty-come-home",
+  "pipeline_type": "animation",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-05-16T01:51:06.545546+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "Bluey and Batty Come Home",
+      "total_duration_seconds": 109,
+      "sections": [
+        {
+          "id": "scene_01",
+          "label": "Introduce Bluey as the beloved pet fish in a cozy tank.",
+          "text": "Once upon a time, there was a pet fish named Bluey.",
+          "start_seconds": 0,
+          "end_seconds": 7,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate Bluey gently swimming forward with a happy tail wiggle. Camera slowly pushes in as bubbles rise and plants sway. Keep the shot calm, cute, and magical, like the opening of a child's narrated story.",
+              "timestamp_seconds": 0
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_02",
+          "label": "Bluey leaves the tank and is safely brought home.",
+          "text": "Bluey got out of the tank and came home with us.",
+          "start_seconds": 7,
+          "end_seconds": 14,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the water bag softly bobbing as Bluey swims in small circles. Camera tracks alongside the bag with warm light flickering through it. Keep Bluey expressive and safe, not scared.",
+              "timestamp_seconds": 7
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_03",
+          "label": "Bluey discovers she has eggs.",
+          "text": "Then Bluey had eggs.",
+          "start_seconds": 14,
+          "end_seconds": 21,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate Bluey drifting closer to the glowing eggs, blinking happily. Tiny bubbles rise around the eggs and the camera tilts down slowly to reveal them.",
+              "timestamp_seconds": 14
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_04",
+          "label": "Bluey gets ready for the babies to arrive.",
+          "text": "Soon, she was going to have baby fish.",
+          "start_seconds": 21,
+          "end_seconds": 28,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate soft glowing bubbles circling Bluey as she smiles calmly. Use a gentle camera push-in and warm magical lighting to suggest the babies arriving.",
+              "timestamp_seconds": 21
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_05",
+          "label": "The baby fish appear and Bluey begins caring for them.",
+          "text": "Bluey took care of all the little babies.",
+          "start_seconds": 28,
+          "end_seconds": 35,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the baby fish popping out from behind leaves and swimming in tiny circles around Bluey. Bluey gently turns to guide them, like a proud mama.",
+              "timestamp_seconds": 28
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_06",
+          "label": "The mama fish work together to protect the babies.",
+          "text": "The mamas helped each other watch the babies.",
+          "start_seconds": 35,
+          "end_seconds": 42,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the two mama fish trading places: one swims with the babies while the other keeps watch near the plants. Use graceful looping movement and a protective, loving mood.",
+              "timestamp_seconds": 35
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_07",
+          "label": "Batty, the daddy fish, promises to protect the babies.",
+          "text": "Batty was the daddy fish, and he was gentle with the babies.",
+          "start_seconds": 42,
+          "end_seconds": 49,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate Batty slowly bowing his head and backing up politely to show he is safe and gentle. The baby fish peek out, then swim closer as Bluey relaxes.",
+              "timestamp_seconds": 42
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_08",
+          "label": "Batty plays with the baby fish.",
+          "text": "Papa Batty played with them and did fun stuff with them.",
+          "start_seconds": 49,
+          "end_seconds": 56,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate Batty gently blowing bubbles for the baby fish to chase. The babies dart playfully around him while the camera pans with their motion.",
+              "timestamp_seconds": 49
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_09",
+          "label": "The family lives in a pineapple house.",
+          "text": "Their house was a pineapple house.",
+          "start_seconds": 56,
+          "end_seconds": 63,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the family swimming toward the pineapple house. Babies circle the doorway, then Bluey and Batty guide them inside. Camera gently follows them through the entrance.",
+              "timestamp_seconds": 56
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_10",
+          "label": "The pineapple house connects to a secret little mountain tunnel.",
+          "text": "They swam through the pineapple house into a little mountain.",
+          "start_seconds": 63,
+          "end_seconds": 70,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the fish family swimming through the pineapple doorway into the glowing mountain tunnel. Camera glides behind them like a gentle adventure ride.",
+              "timestamp_seconds": 63
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_11",
+          "label": "The family begins a magical theme park trip.",
+          "text": "Then they went on a trip to a magical theme park.",
+          "start_seconds": 70,
+          "end_seconds": 77,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the fish family entering the underwater theme park as bubble balloons float upward and the coral castle sparkles. Use an excited slow reveal with a wide camera pullback.",
+              "timestamp_seconds": 70
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_12",
+          "label": "The fish family celebrates at the park.",
+          "text": "They were so happy.",
+          "start_seconds": 77,
+          "end_seconds": 84,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the baby fish doing joyful loops while Bluey and Batty smile and nuzzle gently. Camera floats in a smooth semicircle around the happy family.",
+              "timestamp_seconds": 77
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_13",
+          "label": "They ride underwater roller coasters.",
+          "text": "They rode the roller coasters.",
+          "start_seconds": 84,
+          "end_seconds": 91,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the roller coaster gliding along coral tracks with a gentle swoop, not too scary. Camera follows alongside the pearl car as bubbles trail behind and the babies cheer.",
+              "timestamp_seconds": 84
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_14",
+          "label": "The family returns home tired and happy.",
+          "text": "That night, they went back home.",
+          "start_seconds": 91,
+          "end_seconds": 97,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate the family slowly swimming home, tired but smiling. The camera drifts behind them toward the softly glowing pineapple house.",
+              "timestamp_seconds": 91
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_15",
+          "label": "Batty tucks the baby fish into bed.",
+          "text": "Papa Batty put the babies into their beds.",
+          "start_seconds": 97,
+          "end_seconds": 103,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate Batty moving from bed to bed, gently tucking in each baby fish. Bluey smiles from the doorway. Use slow, sleepy camera movement and warm night lighting.",
+              "timestamp_seconds": 97
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        },
+        {
+          "id": "scene_16",
+          "label": "The baby fish sleep happily under fin-like blankets.",
+          "text": "Then they slept happily all night long.",
+          "start_seconds": 103,
+          "end_seconds": 109,
+          "speaker_directions": "Warm, gentle bedtime-story narration with childlike wonder; leave room for the visual action.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Animate blankets gently settling over the baby fish as they yawn and fall asleep. Bubbles rise slowly, moonlight shimmers, and the camera pulls back for a peaceful storybook ending.",
+              "timestamp_seconds": 103
+            }
+          ],
+          "source_ref": "User-provided storyboard CSV and tata-bluey transcript"
+        }
+      ],
+      "metadata": {
+        "source_storyboard_csv": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/bluey-batty-come-home/bluey_batty_higgsfield_storyboard.csv",
+        "audio_architecture": "single_narrator",
+        "animation_mode": "clip_video_plus_remotion_composition",
+        "word_count": 130,
+        "approval_basis": "User approved the proposal and asked to begin; script text is taken directly from the provided storyboard voiceover hints."
+      }
+    }
+  },
+  "style_playbook": "custom-storybook-aquarium",
+  "review": {
+    "stage": "script",
+    "round": 1,
+    "decision": "PASS",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "suggestions": 0,
+      "nitpicks": 0,
+      "success_criteria_met": "Derived from approved user storyboard and validated against schema."
+    }
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0,
+    "total_reserved_usd": 0,
+    "budget_remaining_usd": 8
+  },
+  "metadata": {
+    "approved_source_storyboard": true
+  }
+}

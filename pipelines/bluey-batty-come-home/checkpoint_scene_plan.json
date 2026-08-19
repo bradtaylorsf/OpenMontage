@@ -1,0 +1,754 @@
+{
+  "version": "1.0",
+  "project_id": "bluey-batty-come-home",
+  "pipeline_type": "animation",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-05-16T01:51:06.576608+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "custom-storybook-aquarium",
+      "scenes": [
+        {
+          "id": "scene_01",
+          "type": "generated",
+          "description": "Introduce Bluey as the beloved pet fish in a cozy tank.",
+          "start_seconds": 0,
+          "end_seconds": 7,
+          "script_section_id": "scene_01",
+          "framing": "close up storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate Bluey gently swimming forward with a happy tail wiggle. Camera slowly pushes in as bubbles rise and plants sway. Keep the shot calm, cute, and magical, like the opening of a child's narrated story.",
+          "transition_in": "fade",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "close_up",
+            "camera_movement": "dolly_in",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: Introduce Bluey as the beloved pet fish in a cozy tank.",
+          "narrative_role": "introduce_subject",
+          "information_role": "Once upon a time, there was a pet fish named Bluey.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_01 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_01 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_02",
+          "type": "generated",
+          "description": "Bluey leaves the tank and is safely brought home.",
+          "start_seconds": 7,
+          "end_seconds": 14,
+          "script_section_id": "scene_02",
+          "framing": "medium storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the water bag softly bobbing as Bluey swims in small circles. Camera tracks alongside the bag with warm light flickering through it. Keep Bluey expressive and safe, not scared.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: Bluey leaves the tank and is safely brought home.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Bluey got out of the tank and came home with us.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_02 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_02 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_03",
+          "type": "generated",
+          "description": "Bluey discovers she has eggs.",
+          "start_seconds": 14,
+          "end_seconds": 21,
+          "script_section_id": "scene_03",
+          "framing": "medium close storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate Bluey drifting closer to the glowing eggs, blinking happily. Tiny bubbles rise around the eggs and the camera tilts down slowly to reveal them.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "tilt_down",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: Bluey discovers she has eggs.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Then Bluey had eggs.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_03 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_03 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_04",
+          "type": "generated",
+          "description": "Bluey gets ready for the babies to arrive.",
+          "start_seconds": 21,
+          "end_seconds": 28,
+          "script_section_id": "scene_04",
+          "framing": "medium storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate soft glowing bubbles circling Bluey as she smiles calmly. Use a gentle camera push-in and warm magical lighting to suggest the babies arriving.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "zoom_in",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: Bluey gets ready for the babies to arrive.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Soon, she was going to have baby fish.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_04 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_04 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_05",
+          "type": "generated",
+          "description": "The baby fish appear and Bluey begins caring for them.",
+          "start_seconds": 28,
+          "end_seconds": 35,
+          "script_section_id": "scene_05",
+          "framing": "medium wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the baby fish popping out from behind leaves and swimming in tiny circles around Bluey. Bluey gently turns to guide them, like a proud mama.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "orbital",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: The baby fish appear and Bluey begins caring for them.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Bluey took care of all the little babies.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_05 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_05 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_06",
+          "type": "generated",
+          "description": "The mama fish work together to protect the babies.",
+          "start_seconds": 35,
+          "end_seconds": 42,
+          "script_section_id": "scene_06",
+          "framing": "wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the two mama fish trading places: one swims with the babies while the other keeps watch near the plants. Use graceful looping movement and a protective, loving mood.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_left",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: The mama fish work together to protect the babies.",
+          "narrative_role": "emotional_beat",
+          "information_role": "The mamas helped each other watch the babies.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_06 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_06 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_07",
+          "type": "generated",
+          "description": "Batty, the daddy fish, promises to protect the babies.",
+          "start_seconds": 42,
+          "end_seconds": 49,
+          "script_section_id": "scene_07",
+          "framing": "medium close storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate Batty slowly bowing his head and backing up politely to show he is safe and gentle. The baby fish peek out, then swim closer as Bluey relaxes.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "dolly_in",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: Batty, the daddy fish, promises to protect the babies.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Batty was the daddy fish, and he was gentle with the babies.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_07 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_07 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_08",
+          "type": "generated",
+          "description": "Batty plays with the baby fish.",
+          "start_seconds": 49,
+          "end_seconds": 56,
+          "script_section_id": "scene_08",
+          "framing": "medium storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate Batty gently blowing bubbles for the baby fish to chase. The babies dart playfully around him while the camera pans with their motion.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "pan_right",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: Batty plays with the baby fish.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Papa Batty played with them and did fun stuff with them.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_08 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_08 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_09",
+          "type": "generated",
+          "description": "The family lives in a pineapple house.",
+          "start_seconds": 56,
+          "end_seconds": 63,
+          "script_section_id": "scene_09",
+          "framing": "wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the family swimming toward the pineapple house. Babies circle the doorway, then Bluey and Batty guide them inside. Camera gently follows them through the entrance.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "dolly_out",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: The family lives in a pineapple house.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Their house was a pineapple house.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_09 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_09 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_10",
+          "type": "generated",
+          "description": "The pineapple house connects to a secret little mountain tunnel.",
+          "start_seconds": 63,
+          "end_seconds": 70,
+          "script_section_id": "scene_10",
+          "framing": "medium wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the fish family swimming through the pineapple doorway into the glowing mountain tunnel. Camera glides behind them like a gentle adventure ride.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: The pineapple house connects to a secret little mountain tunnel.",
+          "narrative_role": "transition",
+          "information_role": "They swam through the pineapple house into a little mountain.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_10 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_10 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_11",
+          "type": "generated",
+          "description": "The family begins a magical theme park trip.",
+          "start_seconds": 70,
+          "end_seconds": 77,
+          "script_section_id": "scene_11",
+          "framing": "establishing storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the fish family entering the underwater theme park as bubble balloons float upward and the coral castle sparkles. Use an excited slow reveal with a wide camera pullback.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "establishing",
+            "camera_movement": "dolly_out",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: The family begins a magical theme park trip.",
+          "narrative_role": "transition",
+          "information_role": "Then they went on a trip to a magical theme park.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_11 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_11 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_12",
+          "type": "generated",
+          "description": "The fish family celebrates at the park.",
+          "start_seconds": 77,
+          "end_seconds": 84,
+          "script_section_id": "scene_12",
+          "framing": "medium wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the baby fish doing joyful loops while Bluey and Batty smile and nuzzle gently. Camera floats in a smooth semicircle around the happy family.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "orbital",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: The fish family celebrates at the park.",
+          "narrative_role": "emotional_beat",
+          "information_role": "They were so happy.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_12 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_12 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_13",
+          "type": "generated",
+          "description": "They ride underwater roller coasters.",
+          "start_seconds": 84,
+          "end_seconds": 91,
+          "script_section_id": "scene_13",
+          "framing": "wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the roller coaster gliding along coral tracks with a gentle swoop, not too scary. Camera follows alongside the pearl car as bubbles trail behind and the babies cheer.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "medium",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Advance the episode beat: They ride underwater roller coasters.",
+          "narrative_role": "deliver_payload",
+          "information_role": "They rode the roller coasters.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_13 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_13 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_14",
+          "type": "generated",
+          "description": "The family returns home tired and happy.",
+          "start_seconds": 91,
+          "end_seconds": 97,
+          "script_section_id": "scene_14",
+          "framing": "wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate the family slowly swimming home, tired but smiling. The camera drifts behind them toward the softly glowing pineapple house.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "dolly_in",
+            "lens_mm": 35,
+            "lighting_key": "blue_hour",
+            "depth_of_field": "medium",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Advance the episode beat: The family returns home tired and happy.",
+          "narrative_role": "emotional_beat",
+          "information_role": "That night, they went back home.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_14 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_14 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_15",
+          "type": "generated",
+          "description": "Batty tucks the baby fish into bed.",
+          "start_seconds": 97,
+          "end_seconds": 103,
+          "script_section_id": "scene_15",
+          "framing": "medium storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate Batty moving from bed to bed, gently tucking in each baby fish. Bluey smiles from the doorway. Use slow, sleepy camera movement and warm night lighting.",
+          "transition_in": "soft dissolve",
+          "transition_out": "soft dissolve",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "pan_right",
+            "lens_mm": 35,
+            "lighting_key": "blue_hour",
+            "depth_of_field": "medium",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Advance the episode beat: Batty tucks the baby fish into bed.",
+          "narrative_role": "emotional_beat",
+          "information_role": "Papa Batty put the babies into their beds.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_15 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_15 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene_16",
+          "type": "generated",
+          "description": "The baby fish sleep happily under fin-like blankets.",
+          "start_seconds": 103,
+          "end_seconds": 109,
+          "script_section_id": "scene_16",
+          "framing": "wide storybook aquarium framing; subject separated from soft plants and bubbles.",
+          "movement": "Animate blankets gently settling over the baby fish as they yawn and fall asleep. Bubbles rise slowly, moonlight shimmers, and the camera pulls back for a peaceful storybook ending.",
+          "transition_in": "soft dissolve",
+          "transition_out": "fade to bedtime blue",
+          "overlay_notes": "No in-world text, logos, watermarks, or branded characters. Captions may be added at final compose only.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "dolly_out",
+            "lens_mm": 35,
+            "lighting_key": "blue_hour",
+            "depth_of_field": "medium",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Advance the episode beat: The baby fish sleep happily under fin-like blankets.",
+          "narrative_role": "resolution",
+          "information_role": "Then they slept happily all night long.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "storybook cartoon",
+            "bright aquarium water",
+            "soft bubbles",
+            "rounded shapes",
+            "family friendly"
+          ],
+          "required_assets": [
+            {
+              "type": "image",
+              "description": "scene_16 start frame generated from storyboard prompt",
+              "source": "generate"
+            },
+            {
+              "type": "video",
+              "description": "scene_16 animated clip generated from start frame",
+              "source": "generate"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "render_runtime": "remotion",
+        "visual_system": "Bright 16:9 children storybook cartoon aquarium film with consistent Bluey/Batty/baby fish character guide.",
+        "source_storyboard_csv": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/bluey-batty-come-home/bluey_batty_higgsfield_storyboard.csv",
+        "sample_scenes": [
+          "scene_01",
+          "scene_02"
+        ],
+        "approval_basis": "Proceeding under the approved sample-first plan."
+      }
+    }
+  },
+  "style_playbook": "custom-storybook-aquarium",
+  "review": {
+    "stage": "scene_plan",
+    "round": 1,
+    "decision": "PASS",
+    "findings": [],
+    "summary": {
+      "critical": 0,
+      "suggestions": 0,
+      "nitpicks": 0,
+      "success_criteria_met": "Derived from approved user storyboard and validated against schema."
+    }
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0,
+    "total_reserved_usd": 0,
+    "budget_remaining_usd": 8
+  },
+  "metadata": {
+    "approved_source_storyboard": true
+  }
+}

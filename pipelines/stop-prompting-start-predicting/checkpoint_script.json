@@ -1,0 +1,132 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-05-15T21:58:25.917073+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "Stop Prompting. Start Predicting.",
+      "total_duration_seconds": 30,
+      "sections": [
+        {
+          "id": "s1",
+          "label": "Hook",
+          "text": "Most people use A I like a search box. Ask. Wait. Ask again.",
+          "start_seconds": 0,
+          "end_seconds": 4.5,
+          "speaker_directions": "Measured opening with short pauses after Ask, Wait, and Ask again.",
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Large title: Stop prompting. Start predicting.",
+              "timestamp_seconds": 0.5
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "AI",
+              "phonetic": "A I"
+            }
+          ],
+          "source_ref": "user brief plus OpenAI Agents SDK definition of agents as tool-using, stateful applications"
+        },
+        {
+          "id": "s2",
+          "label": "The Flip",
+          "text": "But the real move is prediction. Define the outcome. Connect the tools. Set the checks.",
+          "start_seconds": 4.5,
+          "end_seconds": 10,
+          "speaker_directions": "Build momentum through the three verbs: define, connect, set.",
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Compare prompt loop against workflow design: outcome, tools, checks.",
+              "timestamp_seconds": 5
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "OpenAI Agent Builder workflow definition and Anthropic workflow patterns"
+        },
+        {
+          "id": "s3",
+          "label": "Mechanism",
+          "text": "Then let the system take the next useful step before you ask.",
+          "start_seconds": 10,
+          "end_seconds": 16,
+          "speaker_directions": "Slight pause before next useful step.",
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Outcome routes into tools and checks, then advances to next step.",
+              "timestamp_seconds": 11
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "OpenAI and Anthropic agent workflow guidance"
+        },
+        {
+          "id": "s4",
+          "label": "Aha",
+          "text": "That is where A I stops being a chatbot and starts becoming a workflow.",
+          "start_seconds": 16,
+          "end_seconds": 23,
+          "speaker_directions": "Make this the reveal. Slow slightly on workflow.",
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Callout: chatbot to workflow",
+              "timestamp_seconds": 17
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "AI",
+              "phonetic": "A I"
+            }
+          ],
+          "source_ref": "Audience discussions asking whether agents are prompt chains or workflows"
+        },
+        {
+          "id": "s5",
+          "label": "Landing",
+          "text": "Teach the pattern. Build the habit. Answer A I makes intelligence useful.",
+          "start_seconds": 23,
+          "end_seconds": 29,
+          "speaker_directions": "Confident founder close. Let the final brand line land.",
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "AnswerAI closing card with teaching/action language.",
+              "timestamp_seconds": 24
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "AnswerAI",
+              "phonetic": "Answer A I"
+            }
+          ],
+          "source_ref": "User-provided company and creator positioning"
+        }
+      ],
+      "metadata": {
+        "word_count": 66,
+        "narration_duration_seconds": 22.68
+      }
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "decision": "PASS",
+    "findings": []
+  },
+  "cost_snapshot": {
+    "spent_usd": 0
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "version": "1.0",
+  "project_id": "stop-prompting-start-predicting",
+  "pipeline_type": "animated-explainer",
+  "stage": "proposal",
+  "status": "completed",
+  "timestamp": "2026-05-15T21:58:25.879396+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "Stop Prompting. Start Predicting.",
+          "hook": "Most people use AI like a search box. The real move is prediction.",
+          "narrative_structure": "problem_solution",
+          "visual_approach": "High-contrast Remotion motion graphics: search-loop comparison, workflow nodes, neon founder close, synced captions, light music-video pacing.",
+          "suggested_playbook": "custom-answerai-neon",
+          "target_audience": "AI-curious creators, founders, and builders who know prompting but need workflow thinking.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 30,
+          "key_points": [
+            "Prompting is a loop: ask, wait, ask again.",
+            "Prediction means defining outcomes, connecting tools, and setting checks.",
+            "The teaching goal is a repeatable workflow habit, not a one-off answer."
+          ],
+          "core_message": "The next AI skill is designing systems that take the next useful step.",
+          "cta": "Teach the pattern. Build the habit.",
+          "tone": "Confident, crisp, founder-educator, lightly kinetic.",
+          "grounded_in": [
+            "OpenAI Agent Builder",
+            "Anthropic workflow patterns",
+            "user creator/CEO context"
+          ],
+          "why_this_works": "It compresses the research-backed shift from prompt-response to workflows into a line Brad can own as an AI educator and CEO."
+        },
+        {
+          "id": "c2",
+          "title": "The Agent Hype Filter",
+          "hook": "Is it an agent, or just a prompt chain with a logo?",
+          "narrative_structure": "myth_busting",
+          "visual_approach": "Checklist-style kinetic typography with green/red gates for planning, tools, memory, and recovery.",
+          "suggested_playbook": "custom-answerai-neon",
+          "target_audience": "Builders skeptical of agent hype.",
+          "target_platform": "linkedin",
+          "target_duration_seconds": 30,
+          "key_points": [
+            "Useful agents need tools and state.",
+            "Not every branded agent is autonomous.",
+            "The workflow contract matters more than the label."
+          ],
+          "core_message": "Judge AI systems by what decisions they can safely own.",
+          "cta": "Ask what it can do without babysitting.",
+          "tone": "Contrarian and practical.",
+          "grounded_in": [
+            "Reddit audience skepticism",
+            "Anthropic workflow guidance"
+          ],
+          "why_this_works": "It meets the audience's skepticism directly, but is less personal to Brad's educator/music-video blend than c1."
+        },
+        {
+          "id": "c3",
+          "title": "The AI Teacher's Loop",
+          "hook": "A good AI lesson should end with a habit, not a fact.",
+          "narrative_structure": "story",
+          "visual_approach": "Creator-facing lesson arc: hook, metaphor, worked example, habit card.",
+          "suggested_playbook": "custom-answerai-neon",
+          "target_audience": "Educators and creators making AI explainers.",
+          "target_platform": "youtube",
+          "target_duration_seconds": 30,
+          "key_points": [
+            "AI explanations need memorable metaphors.",
+            "Workflows turn knowledge into repeatable action.",
+            "Creator style can make technical concepts stick."
+          ],
+          "core_message": "Teach the pattern people can reuse tomorrow.",
+          "cta": "Turn the next AI idea into a habit.",
+          "tone": "Warm, creator-led, reflective.",
+          "grounded_in": [
+            "User creator context",
+            "workflow design research"
+          ],
+          "why_this_works": "It is strongly aligned to Brad's teaching identity, but c1 has a sharper first-video hook."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "User selected number one after seeing the three personalized no-key options.",
+        "modifications": [
+          "Use local no-key TTS",
+          "Use Remotion as originally requested when available"
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animated-explainer",
+        "playbook": "custom-answerai-neon",
+        "stages": [
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "Write a 30-second founder-educator script around the prompt-to-predict shift."
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [],
+            "approach": "Use Remotion-native component scenes so no image/video API keys are required."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "tts_selector",
+                "provider": "macos_say",
+                "role": "Generate local narration",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "No-key local narration via macOS say."
+              },
+              {
+                "tool_name": "pixabay_music",
+                "provider": "pixabay_music",
+                "role": "Download no-key stock music bed",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Free stock music without API key."
+              }
+            ],
+            "approach": "Generate one full narration file and one stock music bed; visuals are component-rendered."
+          },
+          {
+            "stage": "edit",
+            "tools": [],
+            "approach": "Map script sections to five Remotion cuts with captions and audio timing."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "provider": "ffmpeg/remotion",
+                "role": "Render Remotion Explainer composition",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Remotion is available and best fits component motion graphics."
+              }
+            ],
+            "approach": "Render a 1920x1080 MP4 with local narration, music, and burned-in Remotion captions."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "macOS local TTS vs premium API TTS",
+            "recommendation": "Use local TTS for this no-key draft",
+            "quality_impact": "Voice is less expressive but free, private, and reliable."
+          },
+          {
+            "tradeoff": "Remotion component graphics vs AI-generated video clips",
+            "recommendation": "Use Remotion",
+            "quality_impact": "Crisp explanatory motion without paid video generation."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Premium narration with ElevenLabs/OpenAI TTS",
+            "total_cost_usd": 0.05,
+            "quality_level": "standard",
+            "what_changes": "More natural voice, still Remotion visuals."
+          },
+          {
+            "description": "Generated video/music treatment",
+            "total_cost_usd": 1.5,
+            "quality_level": "premium",
+            "what_changes": "More cinematic motion, requires configured video/music API providers."
+          },
+          {
+            "description": "Current no-key path",
+            "total_cost_usd": 0,
+            "quality_level": "free",
+            "what_changes": "Local narration, no-key stock music, Remotion component visuals."
+          }
+        ],
+        "delivery_promise": {
+          "promise_type": "teacher_explainer",
+          "motion_required": false,
+          "source_required": false,
+          "tone_mode": "educational-kinetic",
+          "quality_floor": "presentable",
+          "approved_fallback": null
+        },
+        "renderer_family": "explainer-teacher",
+        "render_runtime": "remotion",
+        "music_source": {
+          "source_type": "stock",
+          "track_path": "/Users/bradtaylor/Documents/GitHub/OpenMontage/projects/stop-prompting-start-predicting/assets/music/background_music.mp3",
+          "provider": "pixabay_music",
+          "mood_direction": "Upbeat tech/corporate pulse under narration",
+          "estimated_cost_usd": 0
+        },
+        "voice_selection": {
+          "provider": "macos_say",
+          "voice_id": "Samantha",
+          "rationale": "No-key local macOS voice with clear English delivery.",
+          "estimated_cost_usd": 0
+        },
+        "decision_log_ref": "pipelines/stop-prompting-start-predicting/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0,
+        "line_items": [
+          {
+            "tool": "tts_selector",
+            "operation": "Local macOS narration",
+            "quantity": 1,
+            "estimated_usd": 0,
+            "notes": "Runs locally via macOS say."
+          },
+          {
+            "tool": "pixabay_music",
+            "operation": "No-key stock music download",
+            "quantity": 1,
+            "estimated_usd": 0,
+            "notes": "Pixabay Content License."
+          },
+          {
+            "tool": "video_compose",
+            "operation": "Remotion render",
+            "quantity": 1,
+            "estimated_usd": 0,
+            "notes": "Local render."
+          }
+        ],
+        "budget_cap_usd": 0,
+        "budget_verdict": "within_budget"
+      },
+      "approval": {
+        "status": "approved_with_changes",
+        "user_notes": "User chose concept #1; original request specified local TTS and Remotion when available.",
+        "approved_budget_usd": 0
+      },
+      "metadata": {
+        "preflight": "ffmpeg/remotion/hyperframes available; macos_say_tts added and verified for local TTS"
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "stop-prompting-start-predicting",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "First video concept",
+          "options_considered": [
+            {
+              "option_id": "c1",
+              "label": "Stop Prompting. Start Predicting.",
+              "score": 0.94,
+              "reason": "Sharpest fit for AI educator plus AnswerAI founder positioning."
+            },
+            {
+              "option_id": "c2",
+              "label": "The Agent Hype Filter",
+              "score": 0.78,
+              "reason": "Strong but more contrarian than the requested first-video feel.",
+              "rejected_because": "Less personal to the user's teaching/music-video identity."
+            },
+            {
+              "option_id": "c3",
+              "label": "The AI Teacher's Loop",
+              "score": 0.82,
+              "reason": "Good educator framing but softer hook.",
+              "rejected_because": "Less immediate than c1."
+            }
+          ],
+          "selected": "c1",
+          "reason": "User selected number one.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.92
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Technical render runtime",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.93,
+              "reason": "Best fit for component scenes, captions, charts, and local render."
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.82,
+              "reason": "Strong for GSAP kinetic typography.",
+              "rejected_because": "Less aligned to the existing explainer scene stack for this quick first render."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.42,
+              "reason": "Available and local.",
+              "rejected_because": "Would reduce the piece to simpler cuts and subtitle burn."
+            }
+          ],
+          "selected": "remotion",
+          "reason": "The original request specified Remotion when available, and Remotion is available.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "renderer_family_selection",
+          "subject": "Creative render grammar",
+          "options_considered": [
+            {
+              "option_id": "explainer-teacher",
+              "label": "Explainer Teacher",
+              "score": 0.9,
+              "reason": "Matches Brad's AI teaching role and short lesson format."
+            },
+            {
+              "option_id": "explainer-data",
+              "label": "Explainer Data",
+              "score": 0.76,
+              "reason": "Works for stats, but this video is more conceptual than data-led."
+            }
+          ],
+          "selected": "explainer-teacher",
+          "reason": "The deliverable is an AI teaching micro-explainer with founder voice.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.86
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "assets",
+          "category": "voice_selection",
+          "subject": "Narration provider and voice",
+          "options_considered": [
+            {
+              "option_id": "macos_say",
+              "label": "macOS say Samantha",
+              "score": 0.86,
+              "reason": "Local, no-key, available, intelligible."
+            },
+            {
+              "option_id": "openai_tts",
+              "label": "OpenAI TTS",
+              "score": 0.78,
+              "reason": "More expressive but API-backed.",
+              "rejected_because": "Would violate the no-key/local TTS constraint."
+            },
+            {
+              "option_id": "elevenlabs_tts",
+              "label": "ElevenLabs TTS",
+              "score": 0.82,
+              "reason": "High-quality narration but API-backed.",
+              "rejected_because": "Would violate the no-key/local TTS constraint."
+            }
+          ],
+          "selected": "macos_say",
+          "reason": "Meets local TTS and no-key requirement.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.84
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "assets",
+          "category": "music_source",
+          "subject": "Background music source",
+          "options_considered": [
+            {
+              "option_id": "pixabay_music",
+              "label": "Pixabay stock music",
+              "score": 0.84,
+              "reason": "No-key, available, and gives the short explainer a creator/video feel."
+            },
+            {
+              "option_id": "music_library",
+              "label": "User music library",
+              "score": 0.2,
+              "reason": "No usable tracks were present.",
+              "rejected_because": "music_library only contained .DS_Store."
+            },
+            {
+              "option_id": "none",
+              "label": "No music",
+              "score": 0.35,
+              "reason": "Would keep output simple.",
+              "rejected_because": "The user's music-video background makes a light music bed valuable."
+            }
+          ],
+          "selected": "pixabay_music",
+          "reason": "Free no-key stock music supports the requested first-video draft.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.78
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Visual identity",
+          "options_considered": [
+            {
+              "option_id": "custom-answerai-neon",
+              "label": "AnswerAI neon classroom",
+              "score": 0.9,
+              "reason": "Charcoal base with cyan, amber, and coral accents suits AI education plus music-video energy."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "Flat motion graphics",
+              "score": 0.72,
+              "reason": "Good motion default but too generic and purple-heavy."
+            },
+            {
+              "option_id": "clean-professional",
+              "label": "Clean professional",
+              "score": 0.65,
+              "reason": "Readable but too corporate for the user's creator style."
+            }
+          ],
+          "selected": "custom-answerai-neon",
+          "reason": "Creates a distinct first-video look without relying on image generation.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.84
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "assets",
+          "category": "capability_extension",
+          "subject": "No-key local TTS provider",
+          "options_considered": [
+            {
+              "option_id": "macos_say_tts",
+              "label": "Add macOS say TTS provider",
+              "score": 0.88,
+              "reason": "Makes local TTS available inside tts_selector on this Mac."
+            },
+            {
+              "option_id": "piper_install",
+              "label": "Install Piper",
+              "score": 0.55,
+              "reason": "Good local option, but the project venv lacked pip and setup was not one-command."
+            }
+          ],
+          "selected": "macos_say_tts",
+          "reason": "Small local provider closes the no-key TTS gap and keeps pipeline routing honest.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.82
+        }
+      ]
+    }
+  },
+  "style_playbook": "custom-answerai-neon",
+  "review": {
+    "decision": "PASS",
+    "findings": []
+  },
+  "cost_snapshot": {
+    "spent_usd": 0,
+    "estimated_remaining_usd": 0
+  }
+}

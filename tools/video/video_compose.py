@@ -24,10 +24,13 @@ from __future__ import annotations
 
 import json
 import logging
+import hashlib
+import shutil
 import subprocess
 import time
 from pathlib import Path
 from typing import Any, Optional
+from urllib.parse import unquote, urlparse
 
 from tools.base_tool import (
     BaseTool,
@@ -1018,8 +1021,14 @@ class VideoCompose(BaseTool):
 
         # --- Explicit Remotion path (render_runtime == 'remotion') ---
         if self._needs_remotion(resolved_cuts):
+            remotion_edit_decisions = self._build_remotion_props(
+                edit_decisions=edit_decisions,
+                asset_manifest=asset_manifest,
+                resolved_cuts=resolved_cuts,
+                inputs=inputs,
+            )
             remotion_inputs: dict[str, Any] = {
-                "edit_decisions": dict(edit_decisions, cuts=resolved_cuts),
+                "edit_decisions": remotion_edit_decisions,
                 "output_path": str(output_path),
             }
             if profile:
@@ -1097,6 +1106,150 @@ class VideoCompose(BaseTool):
                 )
 
         return render_result
+
+    @staticmethod
+    def _resolve_asset_path(asset: dict[str, Any] | None) -> str | None:
+        """Return an asset path if an asset lookup entry exists."""
+        if not asset:
+            return None
+        path = asset.get("path")
+        return str(path) if path else None
+
+    def _stage_remotion_asset(self, src: str | None) -> str | None:
+        """Copy a local asset into Remotion's public dir and return a staticFile path.
+
+        Chromium blocks some local file:// audio/video reads during Remotion
+        renders. Assets inside remotion-composer/public are served by Remotion
+        itself, so public-relative paths are the most portable handoff.
+        """
+        if not src:
+            return src
+        if src.startswith(("http://", "https://", "data:")):
+            return src
+
+        repo_root = Path(__file__).resolve().parent.parent.parent
+        public_dir = repo_root / "remotion-composer" / "public"
+
+        if src.startswith("file://"):
+            parsed = urlparse(src)
+            local_path = Path(unquote(parsed.path))
+        else:
+            local_path = Path(src)
+
+        if not local_path.is_absolute():
+            public_candidate = public_dir / src
+            if public_candidate.exists():
+                return src
+
+            repo_candidate = repo_root / src
+            if repo_candidate.exists():
+                local_path = repo_candidate
+            else:
+                return src
+
+        if not local_path.exists():
+            return src
+
+        resolved = local_path.resolve()
+        projects_root = repo_root / "projects"
+        try:
+            rel = resolved.relative_to(projects_root)
+            dest_rel = Path("generated") / rel
+        except ValueError:
+            digest = hashlib.sha1(str(resolved).encode("utf-8")).hexdigest()[:10]
+            dest_rel = Path("generated") / "external" / digest / resolved.name
+
+        dest_path = public_dir / dest_rel
+        dest_path.parent.mkdir(parents=True, exist_ok=True)
+
+        if (
+            not dest_path.exists()
+            or dest_path.stat().st_size != resolved.stat().st_size
+            or dest_path.stat().st_mtime < resolved.stat().st_mtime
+        ):
+            shutil.copy2(resolved, dest_path)
+
+        return dest_rel.as_posix()
+
+    def _build_remotion_props(
+        self,
+        *,
+        edit_decisions: dict[str, Any],
+        asset_manifest: dict[str, Any],
+        resolved_cuts: list[dict],
+        inputs: dict[str, Any],
+    ) -> dict[str, Any]:
+        """Adapt schema-valid edit decisions into Remotion Explainer props.
+
+        The canonical edit_decisions schema stores audio as asset IDs
+        (`audio.narration.segments[].asset_id`, `audio.music.asset_id`).
+        The Remotion Explainer component expects concrete `audio.*.src`
+        paths plus optional top-level `captions`. Keep the checkpoint
+        artifact schema-valid and do this runtime-only adaptation here.
+        """
+        props = json.loads(json.dumps(dict(edit_decisions, cuts=resolved_cuts)))
+        asset_lookup = {a["id"]: a for a in asset_manifest.get("assets", [])}
+
+        for cut in props.get("cuts", []):
+            source = cut.get("source")
+            if source:
+                cut["source"] = self._stage_remotion_asset(str(source))
+
+        source_audio = props.get("audio") or {}
+        remotion_audio: dict[str, Any] = {}
+
+        narration_cfg = source_audio.get("narration") or {}
+        existing_narration_src = narration_cfg.get("src")
+        if existing_narration_src:
+            remotion_audio["narration"] = {
+                "src": self._stage_remotion_asset(existing_narration_src),
+                "volume": narration_cfg.get("volume", 1),
+            }
+        else:
+            segments = narration_cfg.get("segments") or []
+            if segments:
+                first_segment = segments[0]
+                asset_id = first_segment.get("asset_id")
+                src = self._resolve_asset_path(asset_lookup.get(asset_id))
+                if src:
+                    remotion_audio["narration"] = {
+                        "src": self._stage_remotion_asset(src),
+                        "volume": first_segment.get("volume", 1),
+                    }
+
+        music_cfg = source_audio.get("music") or props.get("music") or {}
+        existing_music_src = music_cfg.get("src")
+        if existing_music_src:
+            remotion_audio["music"] = {
+                "src": self._stage_remotion_asset(existing_music_src),
+                "volume": music_cfg.get("volume", 0.1),
+                "fadeInSeconds": music_cfg.get("fade_in_seconds", music_cfg.get("fadeInSeconds", 1.5)),
+                "fadeOutSeconds": music_cfg.get("fade_out_seconds", music_cfg.get("fadeOutSeconds", 2.5)),
+                "loop": music_cfg.get("loop", True),
+            }
+        elif music_cfg.get("asset_id"):
+            src = self._resolve_asset_path(asset_lookup.get(music_cfg["asset_id"]))
+            if src:
+                remotion_audio["music"] = {
+                    "src": self._stage_remotion_asset(src),
+                    "volume": music_cfg.get("volume", 0.1),
+                    "fadeInSeconds": music_cfg.get("fade_in_seconds", 1.5),
+                    "fadeOutSeconds": music_cfg.get("fade_out_seconds", 2.5),
+                    "loop": True,
+                }
+
+        if remotion_audio:
+            props["audio"] = remotion_audio
+
+        captions = (
+            inputs.get("captions")
+            or props.get("metadata", {}).get("captions")
+            or []
+        )
+        if captions:
+            props["captions"] = captions
+
+        return props
 
     def _render_via_hyperframes(
         self,
